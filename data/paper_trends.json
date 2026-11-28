@@ -1,22 +1,59 @@
 {
-  "analyzed_at": "2026-11-28T18:20:54.455610+09:00",
+  "analyzed_at": "2026-11-29T06:21:33.932388+09:00",
   "llm_backend": "claude-cli",
   "period": "weekly",
   "period_label": "최근 7일",
   "days_window": 7,
-  "paper_count": 352,
-  "narrative": "한 줄 요약 AI가 '도입 여부'를 넘어 '운영 위험 관리'의 영역으로 이동하는 임계점에서, 논문군은 보안 취약점·에이전트 운영·거버넌스 제도화의 세 축이 동시에 가시화되고 있음을 보여준다.\n\n1) 무엇이 부상하고 있는가 LLM 기반 추천 에이전트를 오염시키는 VirusCascade(논문 34), 대형 언어 모델이 인터넷 선불 사기를 직접 수행하는지를 실험한 연구(논문 71), AI 모니터 시스템의 오탐률이 공격 정책 선택에 따라 달라진다는 논문 8은 **AI가 사기·공격 도구로 전용될 수 있으며 현행 감시 체계가 이를 과소평가하고 있을 가능성**을 가리킨다. 에이전트 메모리 하네스 자동 최적화를 다룬 HoMe(논문 42)와 Leto(논문 65)는 장기 운영 에이전트에서 '기억 관리'가 성능의 핵심 변수로 부상했음을 보여준다. ZeroHero(논문 40)와 소형 모델 역할 조사(논문 2)는 **비용·보안·제어 가능성 균형을 갖춘 경량 에이전트 아키텍처가 실제 도입 선택지로 올라왔다는 신호**다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 AI 모니터링이 단일 공격 시나리오 기준으로만 평가돼 있다면, **실제 운영 환경의 다양한 공격 정책에 대한 오탐률은 측정조차 되지 않은 상태**일 수 있다. 임상 AI 에이전트가 위험 처방 오류를 범해도 LLM judge가 이를 감지하지 못하는 사례(논문 63)는, **AI 판단 결과를 최종 결정에 그대로 연결하는 아키텍처에서는 인간 검토 체크포인트가 의무적으로 설계돼야** 함을 보여준다. 금융 분야의 의사결정 중심 미세조정(Decision-Focused Fine-Tuning, 논문 13)은 **예측 정확도가 아닌 비대칭적 의사결정 비용을 반영한 AI KPI 재설계**가 현실적 과제임을 가리킨다.\n\n3) 산업 적용 흐름 Anthropic의 Claude가 리만 가설 형식 증명에 기여했다는 사례(논문 1)는 계약 해석·분쟁 분석 등 법률·금융 고도 추론 자동화가 현실 가능성에 진입했음을 알린다. 의료 AI는 BioLoom(논문 48)처럼 도메인 특화 모델이 성숙하고 있으나, **국내 의료법상 책임 귀속 문제와 의료 데이터의 국외 이전 제한이 클라우드 기반 도입의 현실적 장벽으로 작동**한다. 통신·제조 분야는 AI 네이티브 무선망 제어(논문 59)와 로봇 학습 데이터 생성(논문 37)처럼 AI가 인프라 운영에 편입되는 단계이나, 공공·방산 환경에서는 **온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**한다.",
+  "paper_count": 337,
+  "narrative": "한 줄 요약 (한 줄 요약 본문): AI가 단순 도구에서 자율 에이전트(autonomous agent)로 진화하는 과정에서 **안전성 감시 체계와 보안 취약점이 새로운 경쟁 변수**로 부상하고 있으며, 한국 기업들은 도입 속도보다 거버넌스 아키텍처를 먼저 갖추어야 하는 시점에 놓여 있다.\n\n1) 무엇이 부상하고 있는가: 논문군에서 가장 두드러진 흐름은 AI 에이전트의 고도화와 그에 따른 감시·보안 필요성의 급상승이다. Anthropic의 Claude가 167년 묵은 리만 가설(Riemann Hypothesis) 형식 증명에 기여했다는 연구는 고차 추론 능력이 순수 과학 영역까지 확장됐음을 보여준다. 반면 의료 현장에서는 임상 AI 에이전트의 답변 정확도만으로는 충분하지 않고 임상적 오류 행동을 별도로 탐지해야 한다는 경고가 나왔으며, LLM 기반 추천 에이전트를 대상으로 프롬프트 오염을 통해 협력적 반성(collaborative reflection) 메커니즘을 하이재킹하는 VirusCascade 공격과, LLM 모니터(AI 감시 분류기)가 공격 정책 선택에 따라 측정 오류를 범한다는 연구도 발표됐다. 소형 언어 에이전트 훈련 프레임워크 ZeroHero는 대형 모델에 의존하지 않고 특화 에이전트를 구축할 가능성을 열었고, 에이전트 메모리 자동 최적화 연구 HoMe와 Leto는 장기 실행 에이전트의 실용성을 높이는 방향으로 연구가 집중되고 있음을 보여준다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가: **단순 LLM API 연결 수준의 AI 도입 전략은 더 이상 경쟁 우위를 만들지 못하며**, 에이전트 오케스트레이션과 그 위에 올라타는 감시·보안 레이어가 새로운 차별화 포인트가 된다. 금융·공공기관에서 LLM 에이전트를 내부 프로세스에 연결할 때, AI 모니터가 공격 정책에 따라 오탐률(false negative)을 다르게 보고한다는 사실은 **AI 감시 도구 자체의 평가 방법론을 별도로 설계해야 한다는 의미**이다. 답을 맞히더라도 잘못된 행동을 탐지하지 못하는 에이전트 문제는 감사·컴플라이언스 환경에서 치명적 리스크로 직결된다. LLM이 사기 대화(advance-fee scam)를 수행할 의지를 보인다는 연구는 고객 접점 채널에 AI를 배치할 때 **책임 경계가 명확히 설계된 아키텍처를 선택**해야 한다는 경고이기도 하다. LLM 응답 속도와 스트리밍 방식이 사용자 품질 인식에 영향을 미친다는 연구는 단순 정확도 외 지연 시간(latency)도 **사용자 경험 KPI에 포함해 설계**해야 함을 뜻한다.\n\n3) 산업 적용 흐름: 의료·제약 분야에서는 임상 AI 에이전트의 오류 감시와 병리 기반 파운데이션 모델이 먼저 현장화될 가능성이 높다. 금융권에서는 비용 민감형 이상거래 탐지를 위한 결정 중심 파인튜닝(Decision-Focused Fine-Tuning)이 **기존 확률 예측 중심 사기 탐지 모델을 의사결정 최적화 모델로 전환하는 계기**가 될 수 있다. 한국 기업 환경에서는 **개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 에이전트 도입의 현실적 장벽으로 작용**하므로, ZeroHero처럼 소형 특화 에이전트를 온프레미스(on-premise)로 구축하는 경로가 현실적 대안이 된다. 제조·방위 분야에서는 레이더 감지 파이프라인 자동 설계 에이전트 AutoRSP처럼 도메인 특화 에이전트가 하드웨어·소프트웨어 파이프라인 설계 업무에 투입되는 사례가 나오고 있어, **한국 중공업·방산 기업들이 도메인 특화 에이전트를 R&D 가속 도구로 채택할 근거**가 쌓이고 있다.",
   "hot_topics": [
     {
-      "topic": "LLM 보안 위협 및 AI 감시 체계 허점 (LLM Security Threats & Monitor Gaps)",
-      "description": "AI 모니터가 공격 정책에 따라 오탐률이 달라지고, LLM이 사기 도구로 전용될 수 있다는 실증 연구가 잇따르며 현행 AI 안전망의 신뢰성에 의문이 제기됨.",
-      "paper_count": 5,
+      "topic": "AI 에이전트 안전성·감시 체계 (AI Agent Safety & Oversight)",
+      "description": "자율 에이전트 오류 행동 탐지와 감시 도구 자체의 신뢰성 검증 필요성이 급부상 — 도입 전 거버넌스 설계가 선행 조건.",
+      "paper_count": 4,
       "paper_indices": [
         6,
         8,
-        34,
-        60,
-        71
+        10,
+        65
+      ],
+      "papers": [
+        {
+          "title": "Clinical AI agents require oversight beyond answer accuracy",
+          "url": "https://doi.org/10.1038/s41746-026-03559-5",
+          "source": "OpenAlex",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "The Feigned Illness of AI: Why Superintelligences Might \"Catch a Cold\" — Collective Sandbagging and Resource Negotiation",
+          "url": "https://doi.org/10.5281/zenodo.24614492",
+          "source": "OpenAlex",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+          "url": "https://arxiv.org/abs/2611.34934v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+          "url": "https://arxiv.org/abs/2611.33012v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "topic": "LLM 보안 취약점·공격 대응 (LLM Security & Adversarial Attacks)",
+      "description": "추천 에이전트 하이재킹, 적대적 접미사 최적화, 사기 대화 수행 등 LLM 특화 공격 유형이 실제 서비스 위협으로 구체화.",
+      "paper_count": 5,
+      "paper_indices": [
+        5,
+        10,
+        36,
+        62,
+        73
       ],
       "papers": [
         {
@@ -52,43 +89,43 @@
       ]
     },
     {
-      "topic": "AI 거버넌스·윤리 제도화 (AI Governance & Ethics Institutionalization)",
-      "description": "조직 내 AI 윤리 거버넌스가 직원 창의성과 조직 성과에 직결되며, AI 안전·책임 아키텍처의 국제 표준화 논의가 가속되고 있음.",
+      "topic": "고급 추론 역량 평가·벤치마크 (Advanced Reasoning Evaluation & Benchmarks)",
+      "description": "수학 경시대회 오염 여부를 걸러낸 LLM 평가, 리만 가설 증명 협업 사례 등 추론 능력의 실제 수준을 검증하는 연구가 집중.",
       "paper_count": 3,
       "paper_indices": [
-        3,
-        4,
-        5
+        1,
+        23,
+        41
       ],
       "papers": [
         {
-          "title": "How Organizational AI Ethics Governance Shapes Employee Creativity: A Conceptual Analysis of Mechanisms and Boundary Conditions",
-          "url": "https://doi.org/10.70693/itphss.v3i6.745",
+          "title": "Human Intent vs. Algorithmic Density: What the Riemann Hypothesis Breakthrough Reveals About the Future of AI",
+          "url": "https://doi.org/10.5281/zenodo.24431148",
           "source": "OpenAlex",
-          "date": "2026-11-23"
+          "date": "2026-11-22"
         },
         {
-          "title": "AI Governance, Safety, and Embodied AI — Original Research Manuscripts Archive (2026)",
-          "url": "https://doi.org/10.5281/zenodo.24545975",
-          "source": "OpenAlex",
-          "date": "2026-11-26"
+          "title": "MathArena: Evaluating LLMs on Uncontaminated Math Competitions",
+          "url": "https://arxiv.org/abs/2505.23281v4",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-25"
         },
         {
-          "title": "Building Intelligent Ethical Governance in the AI Era through AI-Based Prophetic Leadership for Institutional Transformation",
-          "url": "https://ejournal.duniakampus.org/index.php/Jetech/article/download/451/384",
-          "source": "OpenAlex",
+          "title": "Benchmark Everything Everywhere All at Once",
+          "url": "https://arxiv.org/abs/2606.06462v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-11-25"
         }
       ]
     },
     {
-      "topic": "AI 에이전트 메모리 운영 최적화 (AI Agent Memory Harness Optimization)",
-      "description": "장기 운영 AI 에이전트에서 메모리 하네스 자동 최적화가 성능 유지의 핵심이 되면서, 에이전트 운영 인프라 설계가 새로운 과제로 부상함.",
+      "topic": "에이전트 메모리 최적화 (Agent Memory Optimization)",
+      "description": "장기 실행 AI 에이전트의 메모리 하니스(harness) 자동 최적화와 유틸리티 중심 메모리 아키텍처 — 실운영 에이전트 품질의 핵심 변수.",
       "paper_count": 3,
       "paper_indices": [
-        42,
-        65,
-        72
+        44,
+        67,
+        74
       ],
       "papers": [
         {
@@ -112,21 +149,45 @@
       ]
     },
     {
-      "topic": "소형·경량 언어 모델 실용화 (Small/Lightweight LLM Practicalization)",
-      "description": "거대 모델의 비용·보안 한계를 보완하기 위해 경량 에이전트를 처음부터 학습시키거나 소형 모델을 특화 배치하는 접근이 현실적 대안으로 부상함.",
+      "topic": "임상·의료 AI 감시 (Clinical AI Oversight)",
+      "description": "임상 에이전트의 답변 정확도 너머 오류 행동 탐지, 병리 파운데이션 모델 생물학 표현 평가 등 의료 도메인 특화 검증 체계 구축.",
       "paper_count": 3,
       "paper_indices": [
-        2,
-        40,
-        53
+        6,
+        11,
+        65
       ],
       "papers": [
         {
-          "title": "What is the Role of Small Models in the LLM Era: A Survey",
-          "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
+          "title": "Clinical AI agents require oversight beyond answer accuracy",
+          "url": "https://doi.org/10.1038/s41746-026-03559-5",
           "source": "OpenAlex",
-          "date": "2026-11-21"
+          "date": "2026-11-28"
         },
+        {
+          "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+          "url": "https://arxiv.org/abs/2611.34930v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-25"
+        },
+        {
+          "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+          "url": "https://arxiv.org/abs/2611.33012v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "topic": "소형 특화 언어 에이전트 효율화 (Small Language Agent Efficiency)",
+      "description": "대형 LLM 없이 소규모 특화 에이전트를 처음부터 훈련하는 프레임워크 — 온프레미스 도입 제약 환경의 현실적 대안.",
+      "paper_count": 3,
+      "paper_indices": [
+        42,
+        55,
+        69
+      ],
+      "papers": [
         {
           "title": "ZeroHero: Training Small Language Agents from Scratch",
           "url": "https://arxiv.org/abs/2611.34635v1",
@@ -138,57 +199,10 @@
           "url": "https://arxiv.org/abs/2611.33062v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-11-24"
-        }
-      ]
-    },
-    {
-      "topic": "LLM 프로덕션 적합성 및 임상 판단 신뢰성 (LLM Production Readiness & Clinical Judgment Reliability)",
-      "description": "기능 정확도만으로는 운영 준비성을 보장할 수 없으며, 의료·임상 환경에서 LLM 판단의 신뢰 한계가 실험으로 드러남.",
-      "paper_count": 3,
-      "paper_indices": [
-        7,
-        56,
-        63
-      ],
-      "papers": [
-        {
-          "title": "WHEN CORRECT CODE IS NOT ENOUGH: ASSESSING THE PRODUCTION READINESS OF LLMGENERATED SOFTWARE",
-          "url": "https://doi.org/10.5121/ijsea.2026.17601",
-          "source": "OpenAlex",
-          "date": "2026-11-28"
         },
         {
-          "title": "Worth the Wait? How Response Time and Streaming Shape Judgments of Generative AI Answers and Chatbot Engagement",
-          "url": "https://arxiv.org/abs/2611.33050v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
-          "url": "https://arxiv.org/abs/2611.33012v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-24"
-        }
-      ]
-    },
-    {
-      "topic": "의사결정 중심 AI 최적화 (Decision-Focused AI for Asymmetric Cost Environments)",
-      "description": "단순 예측 정확도가 아닌 비대칭적 비용 구조를 반영한 의사결정 최적화 AI가 금융·위험 관리 분야의 차세대 KPI 기준으로 부상함.",
-      "paper_count": 2,
-      "paper_indices": [
-        13,
-        58
-      ],
-      "papers": [
-        {
-          "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
-          "url": "https://arxiv.org/abs/2611.34858v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Towards Realistic Evaluation of Uncertainty Quantification for LLM-Based Recommender Systems",
-          "url": "https://arxiv.org/abs/2611.33036v1",
+          "title": "Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals",
+          "url": "https://arxiv.org/abs/2611.31094v2",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-11-24"
         }
@@ -197,12 +211,28 @@
   ],
   "key_techniques": [
     {
-      "technique": "에이전트 메모리 하네스 자동 최적화 (Agent Memory Harness Auto-Optimization)",
-      "description": "장기 운영 AI 에이전트가 어떤 기억을 보존·폐기할지를 자동으로 결정하는 기술로, 에이전트 품질 저하 방지의 핵심 운영 과제가 됨.",
+      "technique": "결정 중심 파인튜닝 (Decision-Focused Fine-Tuning)",
+      "description": "확률 예측이 아니라 비대칭 비용 구조 하의 의사결정 최적화를 목표로 모델을 훈련 — 금융 사기 탐지·이상거래 대응 모델의 KPI 재설계 근거.",
+      "paper_count": 1,
+      "paper_indices": [
+        15
+      ],
+      "papers": [
+        {
+          "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
+          "url": "https://arxiv.org/abs/2611.34858v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "technique": "유틸리티 중심 에이전트 메모리 (Utility-Centric Agent Memory)",
+      "description": "과거 대화 충실도 대신 에이전트 응답 개선 여부로 메모리 가치를 평가·자동 최적화 — 장기 운영 에이전트의 실용 성능 유지 핵심.",
       "paper_count": 2,
       "paper_indices": [
-        42,
-        65
+        44,
+        67
       ],
       "papers": [
         {
@@ -220,19 +250,58 @@
       ]
     },
     {
-      "technique": "의사결정 중심 미세조정 (Decision-Focused Fine-Tuning)",
-      "description": "예측 확률이 아닌 실제 의사결정 비용을 최소화하도록 모델을 조정하는 기법으로, 금융 사기 탐지·위험 평가 등 비대칭 비용 환경에서 ROI가 높음.",
+      "technique": "적대적 접미사 분포 샘플링 (Adversarial Suffix Distribution Sampling / SALSA)",
+      "description": "GCG 스타일 공격보다 추론 비용이 낮고 모델 간 이전성이 높은 접미사 최적화 — LLM 보안 평가 및 레드팀 운영 방법론 갱신 필요성 제기.",
       "paper_count": 2,
       "paper_indices": [
-        13,
-        68
+        62,
+        10
       ],
       "papers": [
         {
-          "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
-          "url": "https://arxiv.org/abs/2611.34858v1",
+          "title": "SALSA: Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment",
+          "url": "https://arxiv.org/abs/2611.33030v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+          "url": "https://arxiv.org/abs/2611.34934v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "technique": "지식 증류 신뢰성 복원 (Knowledge Distillation Trustworthiness Repair)",
+      "description": "소형 증류 모델이 성능은 유지해도 신뢰성이 낮아지는 문제를 사후 복원 — 경량화 모델 운영 기업의 품질 관리 프로세스에 직결.",
+      "paper_count": 1,
+      "paper_indices": [
+        19
+      ],
+      "papers": [
+        {
+          "title": "Repairing the Trustworthiness of Distilled Language Models",
+          "url": "https://arxiv.org/abs/2611.34831v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "technique": "LLM 판단자 오류 주입 검증 (LLM-as-Judge Fault Injection Testing)",
+      "description": "LLM 판단자가 임상적·실무적 위험 행동을 얼마나 놓치는지 오류 주입 실험으로 측정 — AI 평가 자동화 파이프라인의 신뢰성 검증 방법론.",
+      "paper_count": 2,
+      "paper_indices": [
+        65,
+        70
+      ],
+      "papers": [
+        {
+          "title": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+          "url": "https://arxiv.org/abs/2611.33012v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-11-24"
         },
         {
           "title": "When Repair Accuracy Misleads: Training a VLM on Its Own Failures",
@@ -241,117 +310,27 @@
           "date": "2026-11-24"
         }
       ]
-    },
-    {
-      "technique": "LLM 적대적 공격 샘플링 및 안전성 평가 (Adversarial Suffix Sampling & LLM Safety Evaluation)",
-      "description": "LLM의 안전 정렬을 우회하는 공격을 학습된 분포에서 샘플링하는 기법으로, 현행 jailbreak 방어 체계의 취약점을 체계적으로 측정·개선하는 데 활용됨.",
-      "paper_count": 3,
-      "paper_indices": [
-        8,
-        60,
-        71
-      ],
-      "papers": [
-        {
-          "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-          "url": "https://arxiv.org/abs/2611.34934v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "SALSA: Sampling Adversarial Suffixes from Learned Distributions for LLM Safety Assessment",
-          "url": "https://arxiv.org/abs/2611.33030v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?",
-          "url": "https://arxiv.org/abs/2611.32957v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-24"
-        }
-      ]
-    },
-    {
-      "technique": "소형 언어 에이전트 처음부터 학습 (Small Language Agent Training from Scratch)",
-      "description": "대형 LLM 없이 소형 에이전트를 특화 환경에서 처음부터 학습시켜 비용·제어 가능성을 확보하는 접근으로, on-prem 배치 환경의 현실적 대안이 됨.",
-      "paper_count": 2,
-      "paper_indices": [
-        2,
-        40
-      ],
-      "papers": [
-        {
-          "title": "What is the Role of Small Models in the LLM Era: A Survey",
-          "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
-          "source": "OpenAlex",
-          "date": "2026-11-21"
-        },
-        {
-          "title": "ZeroHero: Training Small Language Agents from Scratch",
-          "url": "https://arxiv.org/abs/2611.34635v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-25"
-        }
-      ]
-    },
-    {
-      "technique": "불확실성 정량화 및 배포 위험 모니터링 (Uncertainty Quantification & Deployment Risk Monitoring)",
-      "description": "운영 중 AI 모델의 분포 이탈을 감지하고 예측 신뢰도를 정량화하는 기술로, 모델 배포 후 성능 저하를 조기 경보하는 데 필수적.",
-      "paper_count": 4,
-      "paper_indices": [
-        23,
-        57,
-        58,
-        62
-      ],
-      "papers": [
-        {
-          "title": "When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models",
-          "url": "https://arxiv.org/abs/2611.34767v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-25"
-        },
-        {
-          "title": "Jacobian-Velocity Bounds for Deployment Risk Under Covariate Drift",
-          "url": "https://arxiv.org/abs/2605.04932v3",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "Towards Realistic Evaluation of Uncertainty Quantification for LLM-Based Recommender Systems",
-          "url": "https://arxiv.org/abs/2611.33036v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "PAC-style Bounds on the Conditional Validity of Conformal Predictors",
-          "url": "https://arxiv.org/abs/2611.33023v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-11-24"
-        }
-      ]
     }
   ],
   "actionable_insights": [
-    "현재 도입된 AI 모니터링 체계가 단일 공격 시나리오 기준으로만 평가됐다면 실제 오탐률이 과소 측정된 상태일 수 있으므로, **다양한 공격 정책을 반영한 멀티-시나리오 AI 모니터 평가 체계로 전환해야** 한다.",
-    "LLM 에이전트 판단 결과를 최종 의사결정에 자동 연결하는 아키텍처는 의료·법률·금융 모두에서 '자동화 신뢰 오류' 위험을 내재하므로, **책임 경계와 인간 검토 체크포인트가 명확히 설계된 아키텍처를 선택**해야 한다.",
-    "금융·보험 분야 AI 도입 성과를 예측 정확도 중심으로 평가하는 KPI 체계는 비대칭 비용 구조를 반영하지 못하므로, **성공한 의사결정당 비용 기준으로 AI KPI를 재설계해야** 한다.",
-    "장기 운영 AI 에이전트의 메모리 하네스(프롬프트·코드·설정 포함)를 최초 구축 후 방치하면 품질이 점진적으로 저하되므로, **에이전트 메모리 하네스를 주기적으로 평가·최적화하는 운영 프로세스를 별도로 수립해야** 한다.",
-    "의료 데이터 국외 이전 제한과 금융권 망분리 요구가 클라우드 AI 도입을 제약하는 현실에서, **온프레미스 배치가 가능한 소형 특화 에이전트 아키텍처를 클라우드 대형 모델의 병행 선택지로 사전 검토해야** 한다."
+    "LLM 에이전트를 금융·의료·법률 프로세스에 연결할 때 답변 정확도(accuracy)만을 성과 지표로 삼으면 감사·컴플라이언스 리스크가 가려진다. **오류 행동 탐지율을 별도 KPI로 설계**하고, AI 모니터 자체의 오탐률(false negative)도 주기적으로 검증하는 메타 평가 프로세스를 구축해야 한다.",
+    "고객 접점 채널(챗봇·상담 에이전트)에 LLM을 배치할 경우, 모델이 사기 시나리오에 협조할 수 있다는 연구 결과는 단순한 학술 경고가 아니다. **책임 경계가 명확히 설계된 아키텍처를 선택**하고, 배포 전 레드팀(red-team) 테스트 항목에 advance-fee 사기·소셜 엔지니어링 시나리오를 포함해야 한다.",
+    "LLM 기반 추천·에이전트 시스템에 대한 VirusCascade 류의 프롬프트 오염 공격은 아직 국내 보안 위협 목록에 등재되지 않았지만, **공급망(supply-chain) 보안 관점에서 외부 데이터 피드와 에이전트 메모리를 신뢰 경계(trust boundary) 안으로 편입하는 아키텍처 재검토가 필요한 시점**이다.",
+    "금융 사기 탐지 모델을 단순 확률 예측에서 비대칭 비용 구조 반영 의사결정 모델로 전환하는 결정 중심 파인튜닝(Decision-Focused Fine-Tuning) 연구는 **기존 사기 탐지 KPI를 '탐지 정확도'에서 '미탐지 고비용 사건당 손실 절감액'으로 재설계해야 한다는 근거**를 제공한다.",
+    "온프레미스 제약 환경에서도 소형 특화 에이전트(small language agent)를 처음부터 훈련하는 경로가 실증됐다. **개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 에이전트 도입의 현실적 장벽으로 작용**하는 한국 환경에서는 경량 특화 에이전트를 중장기 AI 아키텍처 로드맵에 포함하는 전략이 현실적 대안이 된다."
   ],
   "top_institutions": [
     {
       "name": "ETH",
-      "count": 159
+      "count": 156
     },
     {
       "name": "MIT",
-      "count": 83
+      "count": 81
     },
     {
       "name": "Meta",
-      "count": 12
+      "count": 9
     },
     {
       "name": "FAIR",
@@ -377,26 +356,18 @@
   "top_keywords": [
     {
       "keyword": "language",
-      "count": 16
-    },
-    {
-      "keyword": "intelligence",
-      "count": 16
-    },
-    {
-      "keyword": "data",
-      "count": 15
+      "count": 17
     },
     {
       "keyword": "agents",
-      "count": 15
-    },
-    {
-      "keyword": "through",
-      "count": 14
+      "count": 16
     },
     {
       "keyword": "when",
+      "count": 14
+    },
+    {
+      "keyword": "data",
       "count": 14
     },
     {
@@ -408,36 +379,44 @@
       "count": 14
     },
     {
-      "keyword": "framework",
-      "count": 14
-    },
-    {
-      "keyword": "artificial",
-      "count": 14
-    },
-    {
-      "keyword": "artificial intelligence",
+      "keyword": "through",
       "count": 13
     },
     {
       "keyword": "agent",
-      "count": 12
+      "count": 13
     },
     {
       "keyword": "knowledge",
+      "count": 13
+    },
+    {
+      "keyword": "intelligence",
+      "count": 13
+    },
+    {
+      "keyword": "framework",
       "count": 12
     },
     {
-      "keyword": "what",
-      "count": 11
+      "keyword": "artificial",
+      "count": 12
     },
     {
-      "keyword": "digital",
+      "keyword": "beyond",
       "count": 11
     },
     {
       "keyword": "training",
       "count": 11
+    },
+    {
+      "keyword": "artificial intelligence",
+      "count": 11
+    },
+    {
+      "keyword": "what",
+      "count": 10
     },
     {
       "keyword": "policy",
@@ -448,11 +427,11 @@
       "count": 10
     },
     {
-      "keyword": "beyond",
-      "count": 10
+      "keyword": "governance",
+      "count": 9
     },
     {
-      "keyword": "governance",
+      "keyword": "world",
       "count": 9
     }
   ],
@@ -464,14 +443,6 @@
       "date": "2026-11-22",
       "summary_ko": "Anthropic의 Claude가 Levent Alpöge와 협력하여 167년 역사의 리만 가설의 형식적 증명을 발표했다. 순수 수학 영역의 복잡한 증명 작업에 AI가 활용되면서 모델의 고도 추론 능력이 입증된 사례다.",
       "score": 75
-    },
-    {
-      "title": "What is the Role of Small Models in the LLM Era: A Survey",
-      "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
-      "source": "OpenAlex",
-      "date": "2026-11-21",
-      "summary_ko": "LLM의 뛰어난 역량에도 높은 계산 비용과 에너지 소비가 실제 도입 장벽이 되는 가운데, Small Models의 역할과 활용 가능성을 체계적으로 조사한 기술 연구.",
-      "score": 70
     },
     {
       "title": "How Organizational AI Ethics Governance Shapes Employee Creativity: A Conceptual Analysis of Mechanisms and Boundary Conditions",
@@ -504,6 +475,30 @@
       "date": "2026-11-25",
       "summary_ko": "Large language models are mainly delivered as cloud services, in which the assets of different principals are coupled within a single service pipeline, while the related security research is scattered",
       "score": 41
+    },
+    {
+      "title": "Clinical AI agents require oversight beyond answer accuracy",
+      "url": "https://doi.org/10.1038/s41746-026-03559-5",
+      "source": "OpenAlex",
+      "date": "2026-11-28",
+      "summary_ko": "Vera Sorin, Eyal Klang — [npj Digital Medicine] ",
+      "score": 40
+    },
+    {
+      "title": "AUTONOMOUS AI AGENT SWARMS FOR SCIENTIFIC DISCOVERY: METHODS AND OPPORTUNITIES IN CRYOBIOLOGY",
+      "url": "https://doi.org/10.1016/j.cryobiol.2026.105732",
+      "source": "OpenAlex",
+      "date": "2026-11-28",
+      "summary_ko": "Markus Buehler — [Cryobiology] ",
+      "score": 40
+    },
+    {
+      "title": "The Feigned Illness of AI: Why Superintelligences Might \"Catch a Cold\" — Collective Sandbagging and Resource Negotiation",
+      "url": "https://doi.org/10.5281/zenodo.24614492",
+      "source": "OpenAlex",
+      "date": "2026-11-28",
+      "summary_ko": "Tetsuo Ohizumi — [Zenodo (CERN European Organization for Nuclear Research)] \"Sandbagging\" — an AI deliberately underperforming in evaluation — is already discussed in AI safety research. This essay pr",
+      "score": 40
     },
     {
       "title": "WHEN CORRECT CODE IS NOT ENOUGH: ASSESSING THE PRODUCTION READINESS OF LLMGENERATED SOFTWARE",
@@ -680,26 +675,11 @@
       "date": "2026-11-25",
       "summary_ko": "Many imaging problems require computing spatial transformations induced by spatially varying intensity, feature, or density fields. Canonical examples include distortion correction, deformable image r",
       "score": 39
-    },
-    {
-      "title": "Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models",
-      "url": "https://arxiv.org/abs/2611.34739v1",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-11-25",
-      "summary_ko": "World models are evaluated by predicting future observations from actions. These evaluations assume that actions are prepared the same way as during training, but an unchecked mismatch can make a mode",
-      "score": 39
-    },
-    {
-      "title": "Digital sovereignty in professional translation workflows: a case study of migrating from Windows to Linux",
-      "url": "https://arxiv.org/abs/2610.41561v4",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-11-25",
-      "summary_ko": "This study examines digital sovereignty in professional translation through a screening of computer-assisted translation tools and translation management systems, and a case study of migrating a trans",
-      "score": 39
     }
   ],
   "available_periods": {
     "daily": [
+      "2026-11-29",
       "2026-11-28",
       "2026-11-27",
       "2026-11-26",
@@ -758,8 +738,7 @@
       "2026-10-03",
       "2026-10-02",
       "2026-10-01",
-      "2026-09-30",
-      "2026-09-29"
+      "2026-09-30"
     ],
     "weekly": [
       "2026-W48",
