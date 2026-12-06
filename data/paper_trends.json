@@ -1,23 +1,22 @@
 {
-  "analyzed_at": "2026-12-06T18:22:30.217216+09:00",
+  "analyzed_at": "2026-12-07T06:16:42.067693+09:00",
   "llm_backend": "claude-cli",
   "period": "weekly",
   "period_label": "최근 7일",
   "days_window": 7,
-  "paper_count": 551,
-  "narrative": "한 줄 요약 AI가 조언자에서 행위자로 이동하는 변곡점에서, 설명 가능성과 책임 귀속이 법적 의무로 굳어지고 있다.\n\n1) 무엇이 부상하고 있는가 가장 명확한 흐름은 두 갈래다. 하나는 설명가능 AI(XAI)의 법적 의무화다. 유럽사법재판소가 채용 알고리즘 거부 결정에 설명을 요구한 Dun & Bradstreet Austria(C-203/22) 판결을 분석한 논문 10은 현재 XAI 기법이 법원이 원하는 수준의 설명을 실제로 제공할 수 있는지 의문을 던진다. 다른 하나는 에이전트 거버넌스의 공백이다. 논문 4(From Advice to Action)는 AI 에이전트가 직접 행동하는 환경에서 기존 거버넌스 문서가 **책임 귀속 사슬이 명확히 정의되지 않은 채** 운영되고 있다고 지적한다. 컨설팅 9개사의 2019~2026 문서를 분석한 논문 1은 주요 컨설팅 펌들이 공공부문 AI 책임을 발주 기관에 전가하면서 자신들의 역할을 모호하게 유지하는 패턴을 드러냈다. 보안 측면에서는 LLM 기반 로맨스 스캠 비용 연구(논문 51)가 AI 에이전트가 스캠 센터 인력 대비 경제성을 가질 수 있다는 위협을 계량화했고, StageGate-RSI(논문 37)는 LLM 에이전트가 프로덕션 코드베이스를 자율 감사하는 가능성을 실증했다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 금융감독원의 AI 모델 설명 요구는 이미 현실화되어 있다. 채용·여신·보험 심사 AI를 운영하는 기업이라면 Counterfactual Maps(논문 53)처럼 '결과가 바뀌려면 어떤 조건이 달라져야 했는가'를 보여주는 XAI 기법의 도입 여부를 점검할 필요가 있다. **기존 AI 도입 로드맵이 성능·비용 중심으로 설계되어 있다면, 설명 가능성·책임 귀속 항목을 평가 기준에 추가하는 재설계가 필요한 시점이다.** AI 에이전트가 직접 행동하는 자동화 프로세스를 운용 중이라면, **책임 경계가 명확히 설계된 아키텍처를 선택하지 않은 조직은 거버넌스 공백을 안고 운영하는 것**과 같다. USC AIHub(논문 35)가 H100 GPU 4장 위에 오픈소스 스택으로 구축한 공유 AI 인프라 모델은 기업 내 온프레미스 AI 허브의 현실적 레퍼런스가 된다.\n\n3) 산업 적용 흐름 가장 먼저 규제 충격이 도달할 영역은 금융과 공공이다. XAI 의무화 압력은 여신·보험 심사를 시작으로 채용·성과 평가 알고리즘으로 번질 가능성이 높다. 의료 분야에서는 웨어러블 기반 우울증 조기 탐지(논문 12)와 ECG 파운데이션 모델의 현장 기기 이전(논문 60)이 보여주듯 AI가 병원 경계 밖으로 확장되고 있으며, 이는 의료기기 소프트웨어 규제와 충돌 지점을 만든다. **한국 기업 환경에서는 개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용**한다. 소셜미디어 알고리즘 증폭 연구(논문 9)는 선거 전 알고리즘 편향을 분석한 것이지만, 국내 플랫폼 사업자에게는 알고리즘 투명성 규제가 선거·공론장 맥락에서 먼저 현실화될 수 있다는 선행 신호다. **온프레미스 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**하는 환경에서, RAPID(논문 36) 같은 인도메인 경량 증류 기법은 외부 클라우드 의존 없이 현장 추론을 가능하게 하는 현실적 대안이 된다.",
+  "paper_count": 531,
+  "narrative": "한 줄 요약 AI 거버넌스 규제가 선진국에서 법적 의무로 굳어지는 동시에, 멀티에이전트 오케스트레이션이 소프트웨어 아키텍처·보안·정책 시뮬레이션 등 실무 영역으로 급속히 진입하면서, **단일 LLM 선택은 이미 낡은 질문이고, 에이전트 간 신뢰·조정 계층이 새 병목**으로 부상했다.\n\n1) 무엇이 부상하고 있는가 이번 7일 논문군에서 두 흐름이 두드러진다. 첫째, 설명 가능 AI(XAI)가 단순 연구 주제를 넘어 법적 의무로 전환되는 임계점에 도달했다. \"When EU courts ask for explanations, is XAI fit for purpose?\"는 EU 사법재판소의 Dun & Bradstreet 판결을 분석하며, Grad-CAM·SHAP 계열 1세대 도구가 법원이 요구하는 개인화 설명 수준에 미달할 수 있음을 보여준다. AdaptiveDeltaXAI는 데이터센터 모니터링에서 예측값 변화 이유를 연속 추적하는 델타 귀인 방식을 제안하며, 정적 설명을 넘어 동적 설명의 필요성을 제기한다. 한편 컨설팅 기업 9곳의 공공부문 AI 거버넌스 문서를 분석한 연구는 **책임이 공공기관 쪽으로 비대칭적으로 전가되는 담론 구조**를 드러내며, 외부 AI 컨설팅에 의존하는 기업에도 시사하는 바가 크다. 둘째, 멀티에이전트 LLM 오케스트레이션이 연구소를 벗어나 현장으로 이동하고 있다. \"Bridging Requirements and Architecture\"는 소프트웨어 요구사항을 아키텍처 설계로 자동 변환하는 멀티에이전트 파이프라인을 제시하고, \"Towards Adaptive, Scalable, and Robust Coordination of LLM Agents\"는 에드혹 네트워킹 관점에서 에이전트 간 동적 조정 체계를 체계화하며, \"Simulating AI Policy with Multi-Agent LLMs\"는 정책 시나리오 시뮬레이션에 LLM 에이전트 패널을 도입한다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 XAI 규제 압력은 EU에 국한되지 않는다. 국내 개인정보보호법 2차 개정은 자동화 의사결정 거부권을 명문화했고, 금융위·금감원은 AI 모델 설명 가이드라인을 금융권에 적용하는 방향으로 움직이고 있다. 현재 많은 기업이 도입한 SHAP·LIME 기반 설명 체계는 **반사실(counterfactual) 설명 방식이 없다면 규제 감사에서 충분하지 않을 수 있는** 한계를 안고 있다. \"Counterfactual Maps\"는 트리 앙상블에서 최적 반사실 설명을 정확히 계산하는 방법을 제시하며 실무 대안을 구체화한다. 동시에 LLM 파인튜닝 전략에서도 전환점이 왔다. \"Beyond LoRA vs. Full Fine-Tuning\"은 그라디언트 신호 기반 옵티마이저 라우팅으로 두 방식의 중간 경로를 제시하며, **단일 파인튜닝 방법론을 고정하는 접근이 비용·성능 최적화의 병목이 될 수 있음**을 시사한다. AI 에이전트가 사람 대신 직접 행동을 실행하는 구조가 현실화될수록, **책임 경계가 명확히 설계된 아키텍처를 선택**하지 않으면 감사 추적과 내부통제가 불가능해진다는 점도 거버넌스 논문들이 공통으로 경고하는 지점이다.\n\n3) 산업 적용 흐름 금융 분야에서는 사기 탐지 임계값을 거래 금액 비용 구조와 연동하는 비용 의존형 의사결정 ML이 실용화 단계에 들어섰고, StageGate-RSI처럼 LLM 에이전트가 취약점을 스스로 발견·반복 개선하는 자율 감사 파이프라인이 등장하며 **국내 금융·공공 분야의 내부통제 자동화 수요와 직결**되는 흐름이 형성되고 있다. 의료에서는 ECG 파운데이션 모델의 현장 기기 제로샷 이전과 웨어러블 우울증 탐지가 병원 외부 적용 가능성을 확장하고 있다. 대학 AI 인프라 사례인 USC AIHub는 vLLM·Ollama·LiteLLM을 자체 H100 GPU에 통합해 운영하는 구조를 공개하며, 폐쇄 환경에서의 현실적 대안을 보여준다. 단, 이 모든 흐름에서 **개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용**한다는 점은 국내 도입 속도와 아키텍처 선택을 결정짓는 핵심 변수다.",
   "hot_topics": [
     {
-      "topic": "AI 거버넌스·책임 소재 법제화 (AI Governance & Legal Accountability Frameworks)",
-      "description": "AI 에이전트가 직접 행동하는 환경에서 기존 거버넌스 체계의 책임 귀속 공백이 드러나고 있으며, 국가·기관별 규제 접근법 차이가 기업의 준법 비용을 높이고 있다.",
-      "paper_count": 6,
+      "topic": "AI 거버넌스·책임 의무화 (AI Governance & Accountability Regulation)",
+      "description": "컨설팅·공공기관·에이전트 행위자 간 책임 귀속 불명확 문제가 법제화 압력으로 전환되고 있으며, 한국 금융·공공 조달 환경에 직접 영향.",
+      "paper_count": 5,
       "paper_indices": [
         1,
         3,
         4,
         5,
-        6,
-        76
+        9
       ],
       "papers": [
         {
@@ -45,10 +44,48 @@
           "date": "2026-12-01"
         },
         {
-          "title": "Beyond Innovation: Governance, Regulation and Accountability (Part I)",
-          "url": "https://doi.org/10.5281/zenodo.24639538",
-          "source": "OpenAlex",
-          "date": "2026-11-29"
+          "title": "When EU courts ask for explanations, is XAI fit for purpose?",
+          "url": "https://arxiv.org/abs/2612.04020v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "topic": "멀티에이전트 LLM 오케스트레이션 (Multi-Agent LLM Orchestration)",
+      "description": "복수 LLM 에이전트가 소프트웨어 설계·보안·정책 시뮬레이션을 자율 수행하는 파이프라인이 실용화 단계로 진입.",
+      "paper_count": 5,
+      "paper_indices": [
+        15,
+        39,
+        49,
+        65,
+        75
+      ],
+      "papers": [
+        {
+          "title": "FireAnt: Efficient on-device agentic phone control",
+          "url": "https://arxiv.org/abs/2612.06285v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Bridging Requirements and Architecture: Multi-Agent Orchestration with External Knowledge and Hierarchical Memory",
+          "url": "https://arxiv.org/abs/2606.01385v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective",
+          "url": "https://arxiv.org/abs/2602.08009v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Enabling Creative Exploration for Vibe Design Agents",
+          "url": "https://arxiv.org/abs/2609.15078v4",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-02"
         },
         {
           "title": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
@@ -59,18 +96,24 @@
       ]
     },
     {
-      "topic": "설명가능 AI의 법적 의무화 (XAI Legal Mandate & Practical Feasibility)",
-      "description": "EU 판례가 XAI를 법적 의무로 굳히고 있으나 현재 기법이 법원 요구 수준을 실제로 충족하는지에 대한 의문이 함께 제기되어, 도입 기업에 기술·법무 양면 검토가 요구된다.",
+      "topic": "설명 가능 AI(XAI) 규제 대응 실무화 (XAI for Regulatory Compliance)",
+      "description": "1세대 히트맵·SHAP 도구의 법적 충분성 한계가 드러나며 반사실 설명·델타 귀인 등 차세대 XAI로 전환 압력 증가.",
       "paper_count": 6,
       "paper_indices": [
-        7,
+        2,
+        6,
         10,
-        11,
-        12,
-        45,
-        53
+        44,
+        52,
+        80
       ],
       "papers": [
+        {
+          "title": "AdaptiveDeltaXAI: Adaptive Online Explanation for Continuous Datacenter Telemetry Monitoring",
+          "url": "https://arxiv.org/abs/2611.40027v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-02"
+        },
         {
           "title": "An Integrated XAI-RL Architecture for Ethical Decision-Making in Autonomous Robots",
           "url": "https://emiratesscholar.com/directory/index.php/ijadt/article/view/1391/845",
@@ -78,22 +121,10 @@
           "date": "2026-12-04"
         },
         {
-          "title": "When EU courts ask for explanations, is XAI fit for purpose?",
-          "url": "https://arxiv.org/abs/2612.04020v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-02"
-        },
-        {
           "title": "Beyond Heatmaps: Evaluating More Effective Feature Interaction Visualizations for Generalized Additive Models",
           "url": "https://arxiv.org/abs/2612.02132v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-01"
-        },
-        {
-          "title": "Early Detection of Depression Using Wearable Sensor Data: A Comparative Study of Machine Learning Models and Explainable AI Techniques",
-          "url": "https://doi.org/10.22214/ijraset.2026.85598",
-          "source": "OpenAlex",
-          "date": "2026-11-30"
         },
         {
           "title": "Explainable Suicide Risk Assessment on Social Media with Multi-Task QLoRA",
@@ -106,17 +137,61 @@
           "url": "https://arxiv.org/abs/2602.09128v3",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-03"
+        },
+        {
+          "title": "Explainable Innovation Engine: Dual-Tree Agent-RAG with Methods-as-Nodes and Verifiable Write-Back",
+          "url": "https://arxiv.org/abs/2603.09192v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-02"
         }
       ]
     },
     {
-      "topic": "에이전트 AI 보안·사기 위협 고도화 (Agentic AI Security & Automated Social Engineering)",
-      "description": "LLM 에이전트가 취약점 자율 탐지와 사회공학 공격 모두에 활용 가능하게 되어, 보안 위협 지형이 AI 에이전트 단위로 재편되고 있다.",
-      "paper_count": 3,
+      "topic": "LLM 경량화·효율 파인튜닝 최적화 (LLM Efficiency & Adaptive Fine-tuning)",
+      "description": "LoRA vs 풀파인튜닝 이분법을 넘어 그라디언트 라우팅·루프 잔차·KV 캐시 압축 등 하이브리드 최적화 접근이 실용 선택지로 부상.",
+      "paper_count": 4,
       "paper_indices": [
-        37,
-        49,
-        51
+        35,
+        40,
+        42,
+        70
+      ],
+      "papers": [
+        {
+          "title": "RAPID: How to distill models in-domain (fast)",
+          "url": "https://arxiv.org/abs/2612.06138v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals",
+          "url": "https://arxiv.org/abs/2611.31094v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "KV$^2$: A Self-Refining KV Cache",
+          "url": "https://arxiv.org/abs/2610.03198v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation",
+          "url": "https://arxiv.org/abs/2605.07111v4",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "topic": "AI 기반 보안·자율 취약점 탐지 (AI-Driven Security & Autonomous Vulnerability Discovery)",
+      "description": "LLM 에이전트가 취약점을 자율 발견·반복 개선하고, 소셜 봇·로맨스 사기 등 AI 악용 비용 구조가 실증 분석되는 단계.",
+      "paper_count": 4,
+      "paper_indices": [
+        36,
+        48,
+        50,
+        63
       ],
       "papers": [
         {
@@ -136,48 +211,24 @@
           "url": "https://arxiv.org/abs/2612.06014v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-03"
-        }
-      ]
-    },
-    {
-      "topic": "멀티에이전트 LLM 오케스트레이션 (Multi-Agent LLM Orchestration)",
-      "description": "소프트웨어 아키텍처 설계, 정책 시뮬레이션 등 복잡한 지식 작업에 LLM 에이전트 협업 체계가 적용되기 시작했으나, 조정 비용과 신뢰성 검증이 새 과제로 부상했다.",
-      "paper_count": 3,
-      "paper_indices": [
-        40,
-        50,
-        76
-      ],
-      "papers": [
-        {
-          "title": "Bridging Requirements and Architecture: Multi-Agent Orchestration with External Knowledge and Hierarchical Memory",
-          "url": "https://arxiv.org/abs/2606.01385v2",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-03"
         },
         {
-          "title": "Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective",
-          "url": "https://arxiv.org/abs/2602.08009v3",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
-          "url": "https://arxiv.org/abs/2609.03553v2",
+          "title": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+          "url": "https://arxiv.org/abs/2612.04292v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-02"
         }
       ]
     },
     {
-      "topic": "의료 AI 현장 기기 확장 (Healthcare AI Edge Deployment)",
-      "description": "웨어러블·현장 의료기기로 AI 추론이 이전되면서 병원 외부에서의 진단 보조가 현실화되고 있으며, 의료기기 소프트웨어 규제와의 충돌이 불가피하다.",
+      "topic": "의료·과학 도메인 AI 현장 적용 (Healthcare & Scientific Domain AI Deployment)",
+      "description": "ECG 파운데이션 모델의 현장 기기 제로샷 이전, 웨어러블 우울증 탐지, 공식 의료 검증 AI 등 병원 외부·현장 적용이 본격화.",
       "paper_count": 4,
       "paper_indices": [
-        12,
-        34,
-        60,
-        70
+        11,
+        33,
+        59,
+        69
       ],
       "papers": [
         {
@@ -205,60 +256,30 @@
           "date": "2026-12-02"
         }
       ]
-    },
-    {
-      "topic": "LLM 경량화·기업 온프레미스 인프라 (LLM Efficiency & On-premise AI Infrastructure)",
-      "description": "외부 클라우드 의존을 줄이고 사내 GPU 인프라에서 LLM을 운용하려는 수요에 맞춰 KV 캐시 최적화, 인도메인 증류, 오픈소스 AI 허브 구축 사례가 성숙 단계에 진입하고 있다.",
-      "paper_count": 4,
-      "paper_indices": [
-        35,
-        36,
-        43,
-        71
-      ],
-      "papers": [
-        {
-          "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
-          "url": "https://arxiv.org/abs/2612.06141v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "RAPID: How to distill models in-domain (fast)",
-          "url": "https://arxiv.org/abs/2612.06138v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "KV$^2$: A Self-Refining KV Cache",
-          "url": "https://arxiv.org/abs/2610.03198v3",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation",
-          "url": "https://arxiv.org/abs/2605.07111v4",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-02"
-        }
-      ]
     }
   ],
   "key_techniques": [
     {
-      "technique": "반사실적 설명 기법 (Counterfactual Explanation Methods)",
-      "description": "'결과가 바뀌려면 무엇이 달라져야 했는가'를 보여주는 XAI 접근법으로, 금융 여신·채용 AI의 법적 설명 의무 충족에 직접 연결된다.",
-      "paper_count": 2,
+      "technique": "반사실 설명 및 변화 귀인 XAI (Counterfactual Explanation & Delta Attribution XAI)",
+      "description": "모델이 '왜 이 결정을 바꿨는가'를 사용자가 이해할 수 있게 설명하는 기법으로, 국내 자동화 의사결정 거부권 대응에 1세대 XAI보다 적합.",
+      "paper_count": 3,
       "paper_indices": [
+        2,
         10,
-        53
+        52
       ],
       "papers": [
         {
-          "title": "When EU courts ask for explanations, is XAI fit for purpose?",
-          "url": "https://arxiv.org/abs/2612.04020v1",
+          "title": "AdaptiveDeltaXAI: Adaptive Online Explanation for Continuous Datacenter Telemetry Monitoring",
+          "url": "https://arxiv.org/abs/2611.40027v2",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-02"
+        },
+        {
+          "title": "Beyond Heatmaps: Evaluating More Effective Feature Interaction Visualizations for Generalized Additive Models",
+          "url": "https://arxiv.org/abs/2612.02132v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-01"
         },
         {
           "title": "Counterfactual Maps: What They Are and How to Find Them",
@@ -269,12 +290,43 @@
       ]
     },
     {
-      "technique": "인도메인 모델 경량 증류 (In-domain Knowledge Distillation)",
-      "description": "대형 파운데이션 모델 역량을 특정 도메인 소형 모델로 압축해 클라우드 의존 없이 온프레미스 배포를 가능하게 하는 기법으로, 망분리 환경에서 현실적 대안이 된다.",
-      "paper_count": 2,
+      "technique": "동적 멀티에이전트 조정 프레임워크 (Dynamic Multi-Agent Coordination Framework)",
+      "description": "복수 LLM 에이전트가 역할을 자율 분담·재조정하는 구조로, 소프트웨어 아키텍처 자동화·정책 시뮬레이션·거버넌스 모델링에 적용.",
+      "paper_count": 3,
       "paper_indices": [
-        36,
-        67
+        39,
+        49,
+        75
+      ],
+      "papers": [
+        {
+          "title": "Bridging Requirements and Architecture: Multi-Agent Orchestration with External Knowledge and Hierarchical Memory",
+          "url": "https://arxiv.org/abs/2606.01385v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Towards Adaptive, Scalable, and Robust Coordination of LLM Agents: A Dynamic Ad-Hoc Networking Perspective",
+          "url": "https://arxiv.org/abs/2602.08009v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Simulating AI Policy with Multi-Agent LLMs: Dated Policy Data, Stakeholder Impacts, and Coalition Dynamics",
+          "url": "https://arxiv.org/abs/2609.03553v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "technique": "그라디언트 라우팅 기반 LLM 적응 (Gradient-Guided LLM Adaptation)",
+      "description": "파라미터별 그라디언트 신호로 풀파인튜닝과 LoRA를 동적으로 혼합해 비용 대비 성능을 최적화하는 하이브리드 파인튜닝 전략.",
+      "paper_count": 3,
+      "paper_indices": [
+        35,
+        40,
+        70
       ],
       "papers": [
         {
@@ -284,41 +336,25 @@
           "date": "2026-12-03"
         },
         {
-          "title": "Self-Distillation of Hidden Layers for Masked Self-Supervised Representation Learning",
-          "url": "https://arxiv.org/abs/2603.15553v3",
+          "title": "Unlocking the Power of Loops in Pretrained LLMs with Loop Residuals",
+          "url": "https://arxiv.org/abs/2611.31094v3",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "technique": "LLM 판단자 기반 평가 (LLM-as-Judge Evaluation)",
-      "description": "인간 평가를 대체해 LLM이 다른 LLM 출력을 평가하는 방식이지만, 판단자가 접근하는 정보에 따라 측정 지표 자체가 왜곡될 수 있다는 위험이 금융 QA 연구에서 실증됐다.",
-      "paper_count": 2,
-      "paper_indices": [
-        61,
-        77
-      ],
-      "papers": [
-        {
-          "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
-          "url": "https://arxiv.org/abs/2612.04322v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         {
-          "title": "AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges",
-          "url": "https://arxiv.org/abs/2612.04124v1",
+          "title": "Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation",
+          "url": "https://arxiv.org/abs/2605.07111v4",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-02"
         }
       ]
     },
     {
-      "technique": "KV 캐시 자가 정제 (KV Cache Self-refinement)",
-      "description": "긴 문맥 처리 시 메모리 병목을 줄이는 캐시 압축 기술로, 하나의 컨텍스트를 여러 쿼리가 재사용하는 RAG·문서 분석 운용 비용 절감에 직결된다.",
-      "paper_count": 1,
+      "technique": "KV 캐시 자기정제 및 장문 추론 최적화 (Self-Refining KV Cache for Long-Context Inference)",
+      "description": "장문 컨텍스트를 여러 쿼리에 재사용할 때 메모리 비용을 줄이면서 품질을 보존하는 기법으로, 사내 LLM 운영 비용 절감과 직결.",
+      "paper_count": 2,
       "paper_indices": [
+        42,
         43
       ],
       "papers": [
@@ -327,15 +363,23 @@
           "url": "https://arxiv.org/abs/2610.03198v3",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-03"
+        },
+        {
+          "title": "Scaling Neural Network Verification with Distributed $αβ$-CROWN",
+          "url": "https://arxiv.org/abs/2612.06067v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
         }
       ]
     },
     {
-      "technique": "LLM 에이전트 기반 자율 보안 감사 (Autonomous LLM-based Security Auditing)",
-      "description": "LLM 에이전트가 프로덕션 코드베이스를 자기 개선 루프로 취약점 감사하는 기법으로, 보안 인력 부족 문제의 대안이 되는 동시에 공격자 오남용 위협이 공존한다.",
-      "paper_count": 1,
+      "technique": "재귀적 자기개선 에이전트 (Recursive Self-Improving LLM Agents)",
+      "description": "에이전트가 자신의 실행 이력에서 학습해 반복 개선하는 구조로, 취약점 탐지·자율 감사 파이프라인의 핵심 메커니즘.",
+      "paper_count": 3,
       "paper_indices": [
-        37
+        36,
+        51,
+        72
       ],
       "papers": [
         {
@@ -343,25 +387,37 @@
           "url": "https://arxiv.org/abs/2612.06134v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-03"
+        },
+        {
+          "title": "Laplacian Flows for Policy Learning",
+          "url": "https://arxiv.org/abs/2612.06006v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models",
+          "url": "https://arxiv.org/abs/2612.04158v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-02"
         }
       ]
     }
   ],
   "actionable_insights": [
-    "채용·여신·보험 심사 AI를 운영 중이라면 반사실적 설명(counterfactual explanation) 기능이 현재 시스템에 존재하는지 점검하라. EU XAI 판례(C-203/22) 흐름이 국내 개인정보보호법 개정으로 연결될 경우, **설명 기능 없이 운영 중인 AI 의사결정 시스템은 법적 준수 요건을 충족하지 못하는 구조적 리스크**가 된다.",
-    "AI 에이전트가 직접 행동을 취하는 자동화 프로세스(문서 처리·계약 검토·주문 실행 등)를 운용 중이라면, **책임 귀속 사슬(answerability chain)이 아키텍처 설계 문서에 명시되어 있는지 거버넌스 위원회 의제로 상정**해야 한다. 에이전트가 행동한 뒤 발생한 오류의 책임 소재가 불명확하면 계약·법적 분쟁에서 불리한 위치에 서게 된다.",
-    "LLM 기반 품질 평가(LLM-as-judge)를 AI 운영 KPI로 활용하고 있다면, 금융 QA 연구(논문 61)가 보여준 것처럼 **판단자 LLM이 접근하는 정보 구조에 따라 측정 지표 자체가 편향될 수 있으므로, 판단 근거 로그를 별도 감사하는 절차 없이는 품질 측정 체계 전반을 신뢰하기 어렵다**.",
-    "외부 클라우드 LLM API 비용이 증가하고 있다면 RAPID(논문 36) 같은 인도메인 경량 증류 기법의 성숙도를 재평가할 필요가 있다. **클라우드 API 단위 비용 대신 온프레미스 경량 모델의 총소유비용(TCO) 비교를 AI 도입 로드맵 평가 기준에 포함**해야 외부 의존성과 비용을 함께 관리할 수 있다.",
-    "컨설팅 펌이 AI 거버넌스 체계 구축을 지원하고 있다면, 논문 1의 분석처럼 **컨설팅사가 제시하는 AI 거버넌스 프레임워크가 책임을 발주 기관에 집중시키고 자신들의 역할은 모호하게 설계되어 있지 않은지를 계약 조건과 함께 명시적으로 검토**해야 한다."
+    "현재 도입된 SHAP·LIME 기반 XAI 체계가 **반사실(counterfactual) 설명 없이는 국내 금융·인사 분야 규제 감사를 통과하기 어려운 구조**이므로, 반사실 설명 모듈 추가를 AI 도입 로드맵에 명시적으로 포함해야 한다 — EU 법원 판례와 국내 개인정보보호법 개정 방향 모두 '왜 거부됐는가'를 사용자가 이해할 수 있는 수준의 설명을 요구하고 있다.",
+    "멀티에이전트 AI 시스템 도입 시 **책임 경계가 명확히 설계된 아키텍처를 선택**해야 한다 — 에이전트가 사람 대신 실행 행위를 취하는 구조에서는 감사 추적(audit trail), 중단 조건, 최종 승인권자를 계약서·내규 수준으로 사전 명문화하지 않으면 내부통제 공백이 발생한다.",
+    "LLM 사내 도입 시 LoRA만 쓰거나 풀파인튜닝만 쓰겠다는 단일 전략보다, **그라디언트 신호 기반 하이브리드 경로를 태스크별로 비교 평가하는 실험 프로세스를 내재화해야** 비용 대비 성능을 지속 최적화할 수 있다 — \"Beyond LoRA vs. Full Fine-Tuning\"이 보여주듯 최적 경로는 모델과 태스크 조합에 따라 달라진다.",
+    "**온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**하는 국내 금융·공공 환경을 감안해, USC AIHub 사례처럼 vLLM·Ollama 기반 자체 GPU 인프라 아키텍처를 사전 평가하는 것이 클라우드 의존 리스크를 줄이는 현실적 대안이다.",
+    "AI 에이전트가 직접 태스크를 실행하는 환경에서는 **기존 API 호출 단위 비용 측정이 다단계 에이전트 오케스트레이션 환경에서는 무의미**해지므로, 목표 완수율 대비 비용(성공한 목표당 비용)으로 AI 운영 KPI를 재설계해야 경영진 보고와 예산 편성이 실제 가치 창출과 연동된다."
   ],
   "top_institutions": [
     {
       "name": "ETH",
-      "count": 226
+      "count": 221
     },
     {
       "name": "MIT",
-      "count": 122
+      "count": 119
     },
     {
       "name": "AWS",
@@ -406,36 +462,32 @@
       "count": 34
     },
     {
-      "keyword": "agents",
-      "count": 31
-    },
-    {
       "keyword": "language",
       "count": 30
     },
     {
+      "keyword": "agents",
+      "count": 29
+    },
+    {
       "keyword": "framework",
-      "count": 26
-    },
-    {
-      "keyword": "data",
-      "count": 25
-    },
-    {
-      "keyword": "multi",
       "count": 24
     },
     {
-      "keyword": "agent",
-      "count": 22
+      "keyword": "data",
+      "count": 23
+    },
+    {
+      "keyword": "multi",
+      "count": 23
     },
     {
       "keyword": "systems",
       "count": 21
     },
     {
-      "keyword": "beyond",
-      "count": 18
+      "keyword": "agent",
+      "count": 20
     },
     {
       "keyword": "reasoning",
@@ -446,8 +498,8 @@
       "count": 17
     },
     {
-      "keyword": "intelligence",
-      "count": 17
+      "keyword": "beyond",
+      "count": 16
     },
     {
       "keyword": "networks",
@@ -458,28 +510,32 @@
       "count": 16
     },
     {
-      "keyword": "agentic",
-      "count": 15
-    },
-    {
-      "keyword": "self",
-      "count": 15
-    },
-    {
       "keyword": "graph",
       "count": 15
     },
     {
-      "keyword": "time",
+      "keyword": "intelligence",
       "count": 15
     },
     {
-      "keyword": "detection",
+      "keyword": "agentic",
       "count": 14
     },
     {
       "keyword": "across",
       "count": 14
+    },
+    {
+      "keyword": "detection",
+      "count": 13
+    },
+    {
+      "keyword": "self",
+      "count": 13
+    },
+    {
+      "keyword": "human",
+      "count": 13
     }
   ],
   "recent_papers": [
@@ -521,14 +577,6 @@
       "source": "OpenAlex",
       "date": "2026-12-01",
       "summary_ko": "Sifiso Vilakazi — [African Journal of Development Studies (formerly AFFRIKA Journal of Politics Economics and Society)] South Africa’s AI innovation is rapidly outstripping the legal safeguards necess",
-      "score": 42
-    },
-    {
-      "title": "Beyond Innovation: Governance, Regulation and Accountability (Part I)",
-      "url": "https://doi.org/10.5281/zenodo.24639538",
-      "source": "OpenAlex",
-      "date": "2026-11-29",
-      "summary_ko": "Janine Aldous Arantes — [Zenodo (CERN European Organization for Nuclear Research)] This publication constitutes Part I of Beyond Innovation: AI Governance, Human Agency and Responsibility in Education",
       "score": 42
     },
     {
@@ -722,6 +770,14 @@
       "date": "2026-12-03",
       "summary_ko": "Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information unav",
       "score": 39
+    },
+    {
+      "title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+      "url": "https://arxiv.org/abs/2612.06170v1",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-03",
+      "summary_ko": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies. A",
+      "score": 39
     }
   ],
   "available_periods": {
@@ -784,10 +840,10 @@
       "2026-10-11",
       "2026-10-10",
       "2026-10-09",
-      "2026-10-08",
-      "2026-10-07"
+      "2026-10-08"
     ],
     "weekly": [
+      "2026-W50",
       "2026-W49",
       "2026-W48",
       "2026-W47",
@@ -813,8 +869,7 @@
       "2026-W27",
       "2026-W26",
       "2026-W25",
-      "2026-W24",
-      "2026-W23"
+      "2026-W24"
     ],
     "monthly": [
       "2026-12",
