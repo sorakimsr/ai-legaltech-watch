@@ -24474,111 +24474,197 @@
       ]
     },
     "2026-12-17": {
-      "analyzed_at": "2026-12-17T06:17:39.615587+09:00",
+      "analyzed_at": "2026-12-17T18:17:16.623079+09:00",
       "llm_backend": "claude-cli",
       "period": "daily",
       "period_label": "오늘",
       "days_window": 1,
-      "paper_count": 10,
-      "narrative": "한 줄 요약: AI 도입 성숙기에 접어들면서, '도입할 것인가'보다 '어떻게 통제하고 가치를 증명할 것인가'가 전략·기획 의제의 핵심 질문으로 올라서고 있다.\n\n1) 무엇이 부상하고 있는가 오늘 발표된 논문들은 AI 거버넌스와 경제성이라는 두 축에서 뚜렷한 흐름을 보인다. Mohammadtaghi Azimi 등이 발표한 'Calibrated Human-GenAI Decision Intelligence' 연구는 GenAI가 실험적 도구에서 경영 분석의 내장 구성 요소로 전환됐음에도 조직의 의사결정 아키텍처는 여전히 미완성이라고 지적하며, **책임 경계가 명확히 설계된 아키텍처를 선택**하지 않으면 AI 권고를 무비판적으로 수용하는 조직 함정이 발생한다고 경고한다. Divya Upadhyay의 'The compliance trap'도 같은 선상에서 관리자들이 AI 권고를 비판적으로 검토하는 역량 없이 순응만 학습하고 있다고 비판한다. 경제성 측면에서는 'Post-Peak AI Economics Part 3'가 AI 인프라 지출이 S&P 500 매출의 약 9%에 달하지만 전체 생애주기 비용을 정당화할 수 있는 엔터프라이즈 사용 사례는 5% 미만이라는 수치를 제시하며, **인프라 확장 자체가 가치 창출을 보장하지 않는다**는 불편한 사실을 직격한다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 위 연구들은 한국 전략·기획 담당자에게 세 가지 실무 점검을 요구한다. 첫째, 우리 조직은 GenAI 권고를 어떤 프로세스로 검증하는가. Asif Mahmood의 '알고리즘 주권(algorithmic sovereignty)' 논문은 AI가 유틸리티 제품에서 자율 에이전트로 이동하면서 **조직이 AI 의존 구조에 고착될수록 전략적 판단 역량이 내부에서 소실된다**고 경고한다. 둘째, AI 인프라 투자의 ROI를 현재 KPI로 제대로 측정하고 있는가. 도입률이나 활성 사용자 수 같은 기존 지표는 실제 가치 창출을 반영하지 못할 수 있으며, **성공한 사용 사례당 비용으로 KPI를 재설계해야** 하는 시점이다. 셋째, Guilherme Tortorella 등의 린(Lean) 조직 연구는 AI 도입이 현장 리더 역량 재편을 동반하지 않으면 효과가 반감됨을 실증하며, 기술 도입과 역량 개발을 함께 설계해야 함을 시사한다.\n\n3) 산업 적용 흐름 RAG(검색증강생성) 기술은 DOCUAI 논문이 보여주듯 PDF 문서 기반 질의응답 시스템으로 구체화되며 법률·금융·컴플라이언스 문서 처리 분야에 가장 먼저 침투할 가능성이 높다. 그러나 **개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 도입의 현실적 장벽으로 작용**한다. 사이버보안 측면에서는 'THE RED WARNING' 논문이 레거시 LLM의 완전 테스트 불가능성을 경고하며, **AI 모델의 테스트 불가능성이 기업 감사·리스크 관리 체계의 구조적 공백**이 될 수 있음을 시사한다. 제조업에서는 린 생산 조직 사례를 통해 AI 도입과 현장 조직 역량 재설계의 접점이 구체화되고 있다.",
+      "paper_count": 270,
+      "narrative": "한 줄 요약 AI 에이전트가 경험을 누적하며 스스로 능력을 개선하는 '자율 진화 주체'로 전환되는 국면이 가시화되었으며, **단일 모델 도입이 아니라 에이전트 간 조정·신뢰 계층 설계가 새 병목**으로 부상하고 있다.\n\n1) 무엇이 부상하고 있는가 Nature Machine Intelligence에 게재된 Cumulative Agentic Skill Creation 연구는 LLM 에이전트가 각 작업에서 얻은 방법론적 지식을 자동으로 추출·재사용하는 체계를 제시했다. 에이전트를 한 번 구성하고 방치하는 방식이 아니라, 프로젝트를 거칠수록 역량이 누적되는 구조다. Agensh 1.5는 멀티에이전트 하네스(multi-agent harness)에서 에이전트 수 자체가 테스트 타임 스케일링(test-time scaling)의 독립 차원임을 실증했다. Memory Enables Continual Improvement 연구는 바이오메디컬 에이전트가 과거 경험을 메모리로 축적해 반복 오류를 줄이고 성능을 단조 향상시킴을 보였다. The Confidence Manifold 연구는 LLM이 오답을 내면서도 내부 표현 공간에서는 정답 여부를 이미 감지하고 있음을 기하학적으로 규명했다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 에이전트 역량 누적 패러다임은 ROI 계산 방식을 바꾼다. **기존 API 호출 단위 비용 측정이 다단계 에이전트 오케스트레이션 환경에서는 무의미**해지며, 에이전트가 축적한 도메인 지식을 자산으로 보는 관점이 필요하다. LLM 출력 텍스트만으로 신뢰도를 판단하는 현재 품질관리 체계는 불충분하며, **책임 경계가 명확히 설계된 아키텍처를 선택**해야 계약 검토·금융 보고 같은 고위험 업무에서 오류 책임을 추적할 수 있다. SPAL-EU가 제시한 과잉 거부(over-refusal)와 과소 거부(under-refusal) 이중 측정 체계는 모델 선정 기준에 반드시 포함해야 할 항목이며, **국내 금융·공공 분야의 내부통제 자동화 수요와 직결**된다.\n\n3) 산업 적용 흐름 헬스케어에서는 TrialCopilot(임상시험 에뮬레이션 에이전트)과 Memory Enables Continual Improvement가 동시에 발표되며 의료 데이터 기반 의사결정 자동화가 가속되고 있음을 보였다. 제조·하드웨어 설계 분야에서는 PCBUnit이 AI 에이전트의 회로 기판 설계 오류 검증 체계를 제시했고, DuplexGUI는 GUI 에이전트의 양방향 실시간 상호작용 역량을 벤치마킹해 RPA(Robotic Process Automation) 대체 가능성을 높였다. 단, **한국 기업 환경에서는 개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용**한다. HSFL처럼 데이터를 외부로 내보내지 않는 연합·분할 학습(federated/split learning) 아키텍처가 **온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**하는 환경에서 실질적 대안이 된다.",
       "hot_topics": [
         {
-          "topic": "AI 거버넌스·의사결정 아키텍처 (AI Governance & Decision Architecture)",
-          "description": "GenAI가 경영 분석에 내장되면서 AI 권고를 검증하고 책임 경계를 설계하는 조직 프레임워크의 필요성이 핵심 의제로 부상.",
+          "topic": "자율 에이전트 역량 누적 (Cumulative Agentic Skill Creation)",
+          "description": "에이전트가 과거 작업 경험에서 스킬을 자동 추출·재사용해 프로젝트를 거칠수록 역량이 쌓이는 구조로 전환 중.",
+          "paper_count": 4,
+          "paper_indices": [
+            36,
+            17,
+            21,
+            22
+          ],
+          "papers": [
+            {
+              "title": "Cumulative agentic skill creation through autonomous development and evolution",
+              "url": "https://www.nature.com/articles/s42256-026-01350-5.pdf",
+              "source": "OpenAlex",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+              "url": "https://arxiv.org/abs/2612.24873v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+              "url": "https://arxiv.org/abs/2612.26966v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+              "url": "https://arxiv.org/abs/2612.26944v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "topic": "멀티에이전트 추론·조정 고도화 (Multi-Agent Reasoning & Orchestration)",
+          "description": "에이전트 수 자체가 성능 스케일링의 새 변수로 등장했으며, 에이전트 간 조정 비용과 신뢰 구조 설계가 핵심 과제로 부상.",
           "paper_count": 3,
           "paper_indices": [
-            4,
-            5,
-            6
+            21,
+            24,
+            26
           ],
           "papers": [
             {
-              "title": "The compliance trap: why organisations must teach managers to challenge AI",
-              "url": "https://doi.org/10.1108/dlo-06-2026-0353",
-              "source": "OpenAlex",
+              "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+              "url": "https://arxiv.org/abs/2612.26966v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             },
             {
-              "title": "Calibrated Human–Generative AI Decision Intelligence: A Governance-Aware Framework for Managerial Analytics",
-              "url": "https://doi.org/10.22105/masi.v3i4.112",
-              "source": "OpenAlex",
+              "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+              "url": "https://arxiv.org/abs/2612.26870v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             },
             {
-              "title": "Beyond co-evolution: towards organizational algorithmic sovereignty in the AI era",
-              "url": "https://doi.org/10.1108/ijotb-10-2025-0337",
-              "source": "OpenAlex",
+              "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+              "url": "https://arxiv.org/abs/2612.26861v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             }
           ]
         },
         {
-          "topic": "AI 인프라 투자 경제성 재검토 (AI Infrastructure ROI Reexamination)",
-          "description": "막대한 자본이 투입되고 있으나 실제 가치를 창출하는 사용 사례가 소수에 불과하다는 경고 — ROI 측정 방식의 근본적 재설계 요구.",
-          "paper_count": 1,
+          "topic": "LLM 내부 표현 신뢰도 기하학 (LLM Internal Representation Geometry)",
+          "description": "LLM이 출력과 무관하게 내부적으로 사실 여부를 인식하는 구조가 밝혀지며 AI 출력 품질관리 방식의 재설계 필요성이 제기됨.",
+          "paper_count": 3,
           "paper_indices": [
-            7
+            23,
+            30,
+            13
           ],
           "papers": [
             {
-              "title": "Post-Peak AI Economics Part 3: The Infrastructure Illusion",
-              "url": "https://doi.org/10.5281/zenodo.25260587",
-              "source": "OpenAlex",
+              "title": "The Confidence Manifold: The Geometry of Correctness in LLM Representations",
+              "url": "https://arxiv.org/abs/2602.08159v3",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
-            }
-          ]
-        },
-        {
-          "topic": "문서 기반 RAG 시스템 실용화 (Document-Scoped RAG for Enterprise)",
-          "description": "대용량 PDF 등 비정형 문서에서 정확한 근거와 페이지 출처를 함께 반환하는 RAG 아키텍처가 법률·컴플라이언스 현장에 현실적 도구로 등장.",
-          "paper_count": 1,
-          "paper_indices": [
-            8
-          ],
-          "papers": [
+            },
             {
-              "title": "DOCUAI: Design of a Document-Scoped Retrieval-Augmented Generation System for PDF Question Answering with Page-Level Source Navigation",
-              "url": "https://doi.org/10.48175/ijarsct-41922",
-              "source": "OpenAlex",
+              "title": "The Finite Convex Geometry of Text Embeddings",
+              "url": "https://arxiv.org/abs/2612.26809v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
-            }
-          ]
-        },
-        {
-          "topic": "AI 보안·테스트 가능성 한계 (AI Security & Testability Limits)",
-          "description": "레거시 LLM은 완전한 테스트가 구조적으로 불가능하며, 이는 사이버보안 및 감사 체계에 새로운 공백을 만든다.",
-          "paper_count": 1,
-          "paper_indices": [
-            1
-          ],
-          "papers": [
+            },
             {
-              "title": "THE RED WARNING. LEGACY LARGE LANGUAGE MODELS CANNOT BE EXHAUSTIVELY TESTED. A constructive engineering proposal for governments, cybersecurity authorities, ind",
-              "url": "https://doi.org/10.5281/zenodo.25260383",
-              "source": "OpenAlex",
+              "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+              "url": "https://arxiv.org/abs/2612.27016v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             }
           ]
         },
         {
-          "topic": "조직 역량 재설계와 AI 도입 (Organizational Capability Redesign for AI Adoption)",
-          "description": "AI 도입 시 현장 리더 역량과 비판적 AI 리터러시를 함께 설계하지 않으면 도입 효과가 반감된다는 실증 연구 흐름.",
-          "paper_count": 2,
+          "topic": "AI 안전성·정렬 측정 (AI Safety & Alignment Evaluation)",
+          "description": "과잉 거부와 과소 거부를 동시에 측정하는 벤치마크가 등장하며 모델 도입 전 안전성 검증 기준이 구체화되는 단계.",
+          "paper_count": 3,
           "paper_indices": [
             3,
-            4
+            8,
+            29
           ],
           "papers": [
             {
-              "title": "AI adoption and frontline leaders’ competencies in lean organizations: an empirical study",
-              "url": "https://www.emerald.com/jmtm/article-pdf/doi/10.1108/JMTM-05-2026-0654/12040565/jmtm-05-2026-0654en.pdf",
-              "source": "OpenAlex",
+              "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+              "url": "https://arxiv.org/abs/2612.25095v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             },
             {
-              "title": "The compliance trap: why organisations must teach managers to challenge AI",
-              "url": "https://doi.org/10.1108/dlo-06-2026-0353",
-              "source": "OpenAlex",
+              "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+              "url": "https://arxiv.org/abs/2612.27083v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+              "url": "https://arxiv.org/abs/2612.23209v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "topic": "헬스케어·바이오 AI 에이전트화 (Healthcare AI Agentification)",
+          "description": "임상시험 설계부터 의료 의사결정까지 에이전트가 연구 흐름에 직접 개입하는 구체 사례들이 동시다발 발표됨.",
+          "paper_count": 3,
+          "paper_indices": [
+            9,
+            17,
+            13
+          ],
+          "papers": [
+            {
+              "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+              "url": "https://arxiv.org/abs/2612.27064v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+              "url": "https://arxiv.org/abs/2612.24873v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+              "url": "https://arxiv.org/abs/2612.27016v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "topic": "생성형 비주얼 AI 강화학습 스케일링 (Diffusion RL Scaling for Visual Generation)",
+          "description": "사전학습 한계를 넘어 강화학습으로 이미지·영상 생성 품질을 추가 향상시키는 레시피가 체계화되는 단계에 진입.",
+          "paper_count": 3,
+          "paper_indices": [
+            1,
+            16,
+            37
+          ],
+          "papers": [
+            {
+              "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+              "url": "https://arxiv.org/abs/2612.27215v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2612.26994v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+              "url": "https://arxiv.org/abs/2612.27231v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             }
           ]
@@ -24586,271 +24672,495 @@
       ],
       "key_techniques": [
         {
-          "technique": "문서 범위 한정 검색증강생성 (Document-Scoped RAG, Retrieval-Augmented Generation)",
-          "description": "질의 범위를 특정 문서로 한정하고 페이지 단위 출처를 함께 반환해 할루시네이션을 줄이는 RAG 설계 — 법률·컴플라이언스 문서에서 실용성이 높다.",
-          "paper_count": 1,
+          "technique": "에이전트 메모리 기반 누적 학습 (Agentic Memory-Based Continual Learning)",
+          "description": "에이전트가 경험에서 스킬을 추출·저장하고 재활용함으로써 반복 비용 없이 역량을 쌓는 구조—에이전트를 비용 센터가 아닌 지식 자산으로 볼 근거.",
+          "paper_count": 2,
           "paper_indices": [
+            17,
+            36
+          ],
+          "papers": [
+            {
+              "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+              "url": "https://arxiv.org/abs/2612.24873v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Cumulative agentic skill creation through autonomous development and evolution",
+              "url": "https://www.nature.com/articles/s42256-026-01350-5.pdf",
+              "source": "OpenAlex",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "technique": "확산 강화학습 스케일링 (Diffusion Reinforcement Learning Scaling)",
+          "description": "사전학습된 확산 모델에 강화학습을 얹어 품질을 추가 향상—콘텐츠·제조 시각화 분야에서 맞춤형 고품질 이미지 생성 비용을 낮추는 방향으로 연결.",
+          "paper_count": 2,
+          "paper_indices": [
+            16,
+            1
+          ],
+          "papers": [
+            {
+              "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2612.26994v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+              "url": "https://arxiv.org/abs/2612.27215v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "technique": "LLM 표현 공간 신뢰도 분석 (LLM Representation-Space Confidence Analysis)",
+          "description": "텍스트 출력이 아닌 내부 임베딩 기하에서 모델의 정답 인식 여부를 직접 측정—고위험 의사결정 AI 품질관리 체계를 텍스트 레이어 너머로 확장할 근거.",
+          "paper_count": 3,
+          "paper_indices": [
+            23,
+            30,
+            13
+          ],
+          "papers": [
+            {
+              "title": "The Confidence Manifold: The Geometry of Correctness in LLM Representations",
+              "url": "https://arxiv.org/abs/2602.08159v3",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "The Finite Convex Geometry of Text Embeddings",
+              "url": "https://arxiv.org/abs/2612.26809v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+              "url": "https://arxiv.org/abs/2612.27016v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "technique": "멀티모달 탈옥 방어 라우팅 (Multimodal Jailbreak Defense Routing)",
+          "description": "이미지 내 텍스트를 통한 우회 공격을 모달리티별 권한 라우팅으로 차단—멀티모달 LLM 도입 기업의 보안 아키텍처 설계에 직결.",
+          "paper_count": 2,
+          "paper_indices": [
+            29,
             8
           ],
           "papers": [
             {
-              "title": "DOCUAI: Design of a Document-Scoped Retrieval-Augmented Generation System for PDF Question Answering with Page-Level Source Navigation",
-              "url": "https://doi.org/10.48175/ijarsct-41922",
-              "source": "OpenAlex",
-              "date": "2026-12-16"
-            }
-          ]
-        },
-        {
-          "technique": "거버넌스 인식 의사결정 프레임워크 (Governance-Aware Decision Framework)",
-          "description": "설명 가능성·감사 가능성·인간 개입 지점을 사전에 설계한 GenAI 의사결정 아키텍처 — AI 권고의 책임 귀속 문제를 구조적으로 해결.",
-          "paper_count": 2,
-          "paper_indices": [
-            5,
-            6
-          ],
-          "papers": [
-            {
-              "title": "Calibrated Human–Generative AI Decision Intelligence: A Governance-Aware Framework for Managerial Analytics",
-              "url": "https://doi.org/10.22105/masi.v3i4.112",
-              "source": "OpenAlex",
+              "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+              "url": "https://arxiv.org/abs/2612.23209v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             },
             {
-              "title": "Beyond co-evolution: towards organizational algorithmic sovereignty in the AI era",
-              "url": "https://doi.org/10.1108/ijotb-10-2025-0337",
-              "source": "OpenAlex",
+              "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+              "url": "https://arxiv.org/abs/2612.27083v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             }
           ]
         },
         {
-          "technique": "비판적 AI 리터러시 (Critical AI Literacy)",
-          "description": "관리자가 AI 권고를 맹목적으로 수용하지 않고 가정·한계·편향을 검토하는 역량 — 단순 AI 도구 활용 교육과 구별되는 고차원 조직 역량.",
+          "technique": "연합·분할 학습 프라이버시 보존 (Federated/Split Learning Privacy Preservation)",
+          "description": "데이터를 중앙 서버로 내보내지 않고 분산 학습하는 체계—국내 개인정보·망분리 규제 환경에서 클라우드 LLM 대체 경로로 주목.",
           "paper_count": 2,
           "paper_indices": [
-            4,
-            5
+            34,
+            22
           ],
           "papers": [
             {
-              "title": "The compliance trap: why organisations must teach managers to challenge AI",
-              "url": "https://doi.org/10.1108/dlo-06-2026-0353",
-              "source": "OpenAlex",
+              "title": "HSFL: Efficient and Privacy-Preserving Offloading for Split and Federated Learning in IoT Services",
+              "url": "https://arxiv.org/abs/2612.26761v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             },
             {
-              "title": "Calibrated Human–Generative AI Decision Intelligence: A Governance-Aware Framework for Managerial Analytics",
-              "url": "https://doi.org/10.22105/masi.v3i4.112",
-              "source": "OpenAlex",
-              "date": "2026-12-16"
-            }
-          ]
-        },
-        {
-          "technique": "알고리즘 주권 설계 (Algorithmic Sovereignty Architecture)",
-          "description": "AI 의존도를 조직이 주체적으로 통제하고 외부 AI 시스템으로부터 전략 판단 역량을 내재화하는 조직 설계 접근 — 벤더 종속 리스크 관리에 직결.",
-          "paper_count": 1,
-          "paper_indices": [
-            6
-          ],
-          "papers": [
-            {
-              "title": "Beyond co-evolution: towards organizational algorithmic sovereignty in the AI era",
-              "url": "https://doi.org/10.1108/ijotb-10-2025-0337",
-              "source": "OpenAlex",
+              "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+              "url": "https://arxiv.org/abs/2612.26944v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             }
           ]
         }
       ],
       "actionable_insights": [
-        "GenAI 권고를 의사결정 프로세스에 통합할 때 '검증 게이트(validation gate)'를 명시적으로 설계해야 한다. AI 권고가 옳다는 전제로 운영되는 현재 구조에서는 **중요한 의사결정 오류가 사후에야 발견되는 구조적 취약점**이 형성된다. 담당자가 AI 권고에 반론을 제기할 수 있는 역할과 채널을 조직 설계 단계에서 포함시켜야 한다.",
-        "AI 도입 ROI를 도입률·활성 사용자 수가 아닌 **성공한 사용 사례당 비용으로 KPI를 재설계해야** 한다. 'Post-Peak AI Economics'가 제시하는 5% 미만의 비용 정당화 사례라는 수치는, 현재의 측정 방식이 AI 투자 실패를 가려주는 착시 효과를 낳을 수 있음을 경고한다.",
-        "레거시 LLM을 운영 시스템에 통합하고 있다면, **AI 모델의 테스트 불가능성이 감사·리스크 관리 체계의 구조적 공백**으로 작동하고 있지 않은지 현행 내부통제 체계를 점검해야 한다. 'THE RED WARNING'이 제안하는 대안 아키텍처 도입 여부를 보안팀과 함께 검토할 필요가 있다.",
-        "린(Lean) 조직이나 제조 현장에 AI를 도입할 때는 기술 도입 로드맵과 현장 리더 역량 개발 계획을 반드시 병행 설계해야 한다. Tortorella 등의 실증 연구는 **현장 리더 역량 재편을 동반하지 않는 AI 도입이 조직 전체 AI 흡수 역량의 병목**이 됨을 보여준다.",
-        "법률·금융·공공 분야에서 RAG 기반 문서 AI를 도입할 때는 아키텍처 설계 단계부터 클라우드 여부를 먼저 확인해야 한다. **온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**하므로, 개인정보·망분리·모델 설명 요구 충족 가능성을 초기 설계에 반영해야 한다."
+        "에이전트 도입 성과를 단순 호출 건수나 처리 시간이 아니라 에이전트가 축적한 도메인 스킬 수와 반복 오류 감소율로 측정하는 체계를 갖춰야 하며, **성공한 목표당 비용으로 KPI를 재설계해야** 멀티에이전트 오케스트레이션의 실질 가치가 측정된다.",
+        "LLM 출력의 신뢰도를 텍스트 답변만으로 판단하는 품질관리 프로세스는 위험하다. The Confidence Manifold 연구가 보인 것처럼 모델은 오답을 내면서도 내부에서는 정답을 '알고' 있을 수 있으므로, **책임 경계가 명확히 설계된 아키텍처를 선택**해야 계약 검토·법률 분석 같은 고위험 업무에서 오류 책임을 추적할 수 있다.",
+        "멀티에이전트 시스템 도입 시 개별 모델 선택보다 에이전트 간 조정 프로토콜과 감사 추적 구조를 먼저 설계해야 한다. **단일 LLM 선택은 이미 낡은 질문이고, 에이전트 간 신뢰·조정 계층이 새 병목**임을 아키텍처 의사결정에서 명시적으로 다뤄야 한다.",
+        "SPAL-EU가 제시한 과잉 거부(over-refusal)·과소 거부(under-refusal) 이중 측정 기준을 모델 선정 평가표에 추가해야 한다. **국내 금융·공공 분야의 내부통제 자동화 수요와 직결**되는 업무에서 모델이 무해한 요청을 거부하면 운영 중단으로 이어지기 때문이다.",
+        "HSFL 같은 연합·분할 학습 아키텍처를 PoC 후보로 넣어야 한다. **온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**하는 국내 금융·공공 환경에서, 데이터를 외부로 내보내지 않고 LLM 수준의 성능을 얻을 수 있는 분산 학습이 현실적 대안이 된다."
       ],
       "top_institutions": [
         {
-          "name": "MIT",
-          "count": 2
+          "name": "ETH",
+          "count": 93
         },
         {
-          "name": "ETH",
-          "count": 2
+          "name": "MIT",
+          "count": 56
+        },
+        {
+          "name": "NVIDIA",
+          "count": 4
         },
         {
           "name": "AWS",
-          "count": 1
+          "count": 4
         },
         {
           "name": "Meta",
+          "count": 3
+        },
+        {
+          "name": "Anthropic",
+          "count": 1
+        },
+        {
+          "name": "Cambridge",
+          "count": 1
+        },
+        {
+          "name": "FAIR",
+          "count": 1
+        },
+        {
+          "name": "Apple",
           "count": 1
         }
       ],
       "top_keywords": [
         {
-          "keyword": "legacy",
-          "count": 2
+          "keyword": "language",
+          "count": 14
         },
         {
-          "keyword": "organizations",
-          "count": 2
+          "keyword": "data",
+          "count": 13
+        },
+        {
+          "keyword": "agents",
+          "count": 13
+        },
+        {
+          "keyword": "human",
+          "count": 12
+        },
+        {
+          "keyword": "agent",
+          "count": 12
+        },
+        {
+          "keyword": "intelligence",
+          "count": 12
+        },
+        {
+          "keyword": "generative",
+          "count": 11
         },
         {
           "keyword": "framework",
-          "count": 2
+          "count": 11
         },
         {
-          "keyword": "leadership",
-          "count": 2
+          "keyword": "multi",
+          "count": 11
         },
         {
-          "keyword": "warning",
-          "count": 1
-        },
-        {
-          "keyword": "large",
-          "count": 1
-        },
-        {
-          "keyword": "language",
-          "count": 1
-        },
-        {
-          "keyword": "cannot",
-          "count": 1
-        },
-        {
-          "keyword": "exhaustively",
-          "count": 1
-        },
-        {
-          "keyword": "tested",
-          "count": 1
-        },
-        {
-          "keyword": "constructive",
-          "count": 1
+          "keyword": "artificial",
+          "count": 11
         },
         {
           "keyword": "engineering",
-          "count": 1
+          "count": 10
         },
         {
-          "keyword": "proposal",
-          "count": 1
+          "keyword": "artificial intelligence",
+          "count": 10
         },
         {
-          "keyword": "governments",
-          "count": 1
+          "keyword": "agentic",
+          "count": 9
         },
         {
-          "keyword": "cybersecurity",
-          "count": 1
+          "keyword": "systems",
+          "count": 9
         },
         {
-          "keyword": "authorities",
-          "count": 1
+          "keyword": "through",
+          "count": 9
         },
         {
-          "keyword": "industrial",
-          "count": 1
+          "keyword": "reasoning",
+          "count": 9
         },
         {
-          "keyword": "operators",
-          "count": 1
+          "keyword": "aware",
+          "count": 8
         },
         {
-          "keyword": "deploying",
-          "count": 1
+          "keyword": "under",
+          "count": 8
         },
         {
-          "keyword": "practical",
-          "count": 1
+          "keyword": "generation",
+          "count": 7
+        },
+        {
+          "keyword": "design",
+          "count": 7
         }
       ],
       "recent_papers": [
         {
-          "title": "THE RED WARNING. LEGACY LARGE LANGUAGE MODELS CANNOT BE EXHAUSTIVELY TESTED. A constructive engineering proposal for governments, cybersecurity authorities, industrial operators and organizations deploying AI. Two practical alternatives: A1–A18 + DTAL + ARMADA, with either legacy AI or progressively introduced ST-T1024.",
-          "url": "https://doi.org/10.5281/zenodo.25260383",
-          "source": "OpenAlex",
+          "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+          "url": "https://arxiv.org/abs/2612.27215v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "M. Taalabi, Team LLM-DIPLOMAT — [Zenodo (CERN European Organization for Nuclear Research)] THE RED WARNING: LEGACY LARGE LANGUAGE MODELS CANNOT BE EXHAUSTIVELY TESTED A constructive engineering warnin",
-          "score": 42
+          "summary_ko": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe",
+          "score": 44
         },
         {
-          "title": "Development of GEMATRI as an AI-Assisted Learning Medium Grounded in Van Hiele Theory within a Batik Context to Enhance Geometric Reasoning",
-          "url": "https://doi.org/10.51574/kognitif.v6i4.6055",
-          "source": "OpenAlex",
+          "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+          "url": "https://arxiv.org/abs/2612.27211v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "Dhadya Titah Tanaya, Puguh Darmawan — [Kognitif Jurnal Riset HOTS Pendidikan Matematika] Geometric reasoning is an essential cognitive foundation that enables students to progress from visual recognit",
-          "score": 40
+          "summary_ko": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi",
+          "score": 44
         },
         {
-          "title": "AI adoption and frontline leaders’ competencies in lean organizations: an empirical study",
-          "url": "https://www.emerald.com/jmtm/article-pdf/doi/10.1108/JMTM-05-2026-0654/12040565/jmtm-05-2026-0654en.pdf",
-          "source": "OpenAlex",
+          "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+          "url": "https://arxiv.org/abs/2612.25095v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "Guilherme Luz Tortorella, Ângelo Márcio Oliveira Sant’Anna, Wen Li — [Journal of Manufacturing Technology Management] Purpose This study aimed to investigate the relationship between artificial intell",
-          "score": 40
+          "summary_ko": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. O",
+          "score": 44
         },
         {
-          "title": "The compliance trap: why organisations must teach managers to challenge AI",
-          "url": "https://doi.org/10.1108/dlo-06-2026-0353",
-          "source": "OpenAlex",
+          "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+          "url": "https://arxiv.org/abs/2612.27167v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "Divya Upadhyay — [Development in Learning Organizations An International Journal] Purpose Management development has focused on artificial intelligence (AI) fluency and adoption while neglecting manag",
-          "score": 40
+          "summary_ko": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts ",
+          "score": 44
         },
         {
-          "title": "Calibrated Human–Generative AI Decision Intelligence: A Governance-Aware Framework for Managerial Analytics",
-          "url": "https://doi.org/10.22105/masi.v3i4.112",
-          "source": "OpenAlex",
+          "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+          "url": "https://arxiv.org/abs/2612.27149v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "Mohammadtaghi Azimi, Seyedeh Elnaz Mirazimzadeh — [Management Analytics and Social Insights] Generative Artificial Intelligence (GenAI) is moving from an experimental productivity tool to an embedded ",
-          "score": 40
+          "summary_ko": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation o",
+          "score": 44
         },
         {
-          "title": "Beyond co-evolution: towards organizational algorithmic sovereignty in the AI era",
-          "url": "https://doi.org/10.1108/ijotb-10-2025-0337",
-          "source": "OpenAlex",
+          "title": "Feature Selection for Trajectory Inference",
+          "url": "https://arxiv.org/abs/2612.27113v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "Asif Mahmood — [International Journal of Organization Theory and Behavior] Purpose The rapid evolution of artificial intelligence (AI) disrupts traditional organizational theories by shifting AI from ",
-          "score": 40
+          "summary_ko": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of th",
+          "score": 44
         },
         {
-          "title": "Post-Peak AI Economics Part 3: The Infrastructure Illusion",
-          "url": "https://doi.org/10.5281/zenodo.25260587",
-          "source": "OpenAlex",
+          "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+          "url": "https://arxiv.org/abs/2612.27099v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "Dhavala Druhin — [Zenodo (CERN European Organization for Nuclear Research)] AI-era capital spending has reached roughly 9% of S&P sales (a ~$1.5T annual run rate), with $530B+ in multi-year commitment",
-          "score": 40
+          "summary_ko": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on tim",
+          "score": 44
         },
         {
-          "title": "DOCUAI: Design of a Document-Scoped Retrieval-Augmented Generation System for PDF Question Answering with Page-Level Source Navigation",
-          "url": "https://doi.org/10.48175/ijarsct-41922",
-          "source": "OpenAlex",
+          "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+          "url": "https://arxiv.org/abs/2612.27083v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "Aniket Bedjawalge Gitanjali Kadlag, and Rajesh Borkar Rohit Ramteke — [International Journal of Advanced Research in Science Communication and Technology] Large PDF documents often require users to se",
-          "score": 0
+          "summary_ko": "Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to har",
+          "score": 44
         },
         {
-          "title": "School-community partnership and academic leadership: Toward effective leadership framework in rural contexts",
-          "url": "https://doi.org/10.5861/ijrse.2026.26513",
-          "source": "OpenAlex",
+          "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+          "url": "https://arxiv.org/abs/2612.27064v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "Bernadete San Juan — [International Journal of Research Studies in Education] This correlational study examined the relationship between school–community partnership and academic leadership and how th",
-          "score": 0
+          "summary_ko": "Real-world data offer substantial opportunities to generate evidence for clinical treatment decisions, particularly when randomized controlled trials (RCTs) are unavailable or infeasible. However, tra",
+          "score": 44
         },
         {
-          "title": "AI-BASED DRUG DISCOVERY FOR NIPAH VIRUS TARGETS: COMPUTATIONAL STRATEGIES AND THERAPEUTIC PROSPECTS",
-          "url": "https://doi.org/10.5281/zenodo.25233561",
-          "source": "OpenAlex",
+          "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+          "url": "https://arxiv.org/abs/2612.27063v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16",
-          "summary_ko": "1*Mr. Devrao Balaji Pandagle, 2Dr. Karishma Nikose — [World Journal of Pharmaceutical Research] Nipah virus (NiV) is an emerging zoonotic virus that causes severe infections in humans and animals, inc",
-          "score": 0
+          "summary_ko": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore ho",
+          "score": 44
+        },
+        {
+          "title": "Asymmetric benefits of human-AI collaboration with Concept Bottleneck Models",
+          "url": "https://arxiv.org/abs/2608.25581v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Concept Bottleneck Models (CBMs) are interpretable neural networks that make predictions based on human-understandable concepts, allowing users to inspect and intervene on them. Although designed to s",
+          "score": 44
+        },
+        {
+          "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+          "url": "https://arxiv.org/abs/2612.27035v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "This work advances the field of Generative Astrodynamics by extending generative modeling to the problem of angles-only orbit determination in the cislunar environment. The estimation problem is expre",
+          "score": 44
+        },
+        {
+          "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+          "url": "https://arxiv.org/abs/2612.27016v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is unders",
+          "score": 44
+        },
+        {
+          "title": "How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200",
+          "url": "https://arxiv.org/abs/2612.17648v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Language identification (LID) models often label accented speech as the speaker's native language instead of the language spoken. We measure how common this is for facebook/mms-lid-4017 on every clip ",
+          "score": 44
+        },
+        {
+          "title": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+          "url": "https://arxiv.org/abs/2612.26997v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Recovering a generating dictionary from unlabeled noisy mixtures is a central problem in blind source separation and sparse recovery. However, nearly coincident atoms can make calibration severely ill",
+          "score": 44
+        },
+        {
+          "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.26994v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be ",
+          "score": 44
+        },
+        {
+          "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+          "url": "https://arxiv.org/abs/2612.24873v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigatio",
+          "score": 44
+        },
+        {
+          "title": "Gauge Freedom as a Numerical Design Variable",
+          "url": "https://arxiv.org/abs/2612.26990v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Many generative models produce samples by numerically transporting noise towards a target distribution. Two velocity fields can produce the same distribution at every instant yet give very different r",
+          "score": 44
+        },
+        {
+          "title": "Slicing the Gaussian Mixture Wasserstein Distance",
+          "url": "https://arxiv.org/abs/2504.08544v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Gaussian mixture models (GMMs) are widely used in machine learning for tasks such as clustering, classification, image reconstruction, and generative modeling. A key challenge in working with GMMs is ",
+          "score": 44
+        },
+        {
+          "title": "From Macro to Micro: Intent-Aware Micro-Assessment Generation",
+          "url": "https://arxiv.org/abs/2612.26970v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-asses",
+          "score": 44
+        },
+        {
+          "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+          "url": "https://arxiv.org/abs/2612.26966v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds anot",
+          "score": 44
+        },
+        {
+          "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+          "url": "https://arxiv.org/abs/2612.26944v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating hete",
+          "score": 44
+        },
+        {
+          "title": "The Confidence Manifold: The Geometry of Correctness in LLM Representations",
+          "url": "https://arxiv.org/abs/2602.08159v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "When a language model asserts that \"the capital of Australia is Sydney,\" does it know this is wrong? Models assert misconceptions as fluently as facts, so output uncertainty cannot answer the question",
+          "score": 44
+        },
+        {
+          "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+          "url": "https://arxiv.org/abs/2612.26870v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems.",
+          "score": 44
+        },
+        {
+          "title": "Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students",
+          "url": "https://arxiv.org/abs/2612.26865v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Recurrent-depth transformers such as Ouro and Huginn apply a shared block of layers several times. This buys depth without adding parameters, and it charges a full pass through the block for every loo",
+          "score": 44
+        },
+        {
+          "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+          "url": "https://arxiv.org/abs/2612.26861v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, wh",
+          "score": 44
+        },
+        {
+          "title": "Sharp Neural Network Approximation on Spheres: Axial Symmetry, Width, and Parameter Bounds",
+          "url": "https://arxiv.org/abs/2612.26860v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "We study the approximation of functions on the $d$-dimensional unit sphere $\\mathbb S^d$ by neural networks of fixed depth and hidden width at most $N$, with all parameters bounded in magnitude by $T\\",
+          "score": 44
+        },
+        {
+          "title": "On Persistent Socioeconomic Priors in Text-to-Image Models",
+          "url": "https://arxiv.org/abs/2612.22723v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "The rapid proliferation of text-to-image (T2I) models raises significant concerns about the biases they propagate, particularly across geographic contexts. While prior work has established that these ",
+          "score": 44
+        },
+        {
+          "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+          "url": "https://arxiv.org/abs/2612.23209v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit language-model safety mechanisms, but visual ",
+          "score": 44
+        },
+        {
+          "title": "The Finite Convex Geometry of Text Embeddings",
+          "url": "https://arxiv.org/abs/2612.26809v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "How is linearly readable semantic information organized within embedding spaces, and which aspects are shared across models? Linear decodability alone does not characterize geometric organization, and",
+          "score": 44
         }
       ]
     }
@@ -37899,90 +38209,24 @@
       ]
     },
     "2026-W51": {
-      "analyzed_at": "2026-12-17T06:20:43.422626+09:00",
+      "analyzed_at": "2026-12-17T18:20:43.695030+09:00",
       "llm_backend": "claude-cli",
       "period": "weekly",
       "period_label": "최근 7일",
       "days_window": 7,
-      "paper_count": 727,
-      "narrative": "한 줄 요약 AI 도입의 질문이 '쓸 것인가'에서 '어떻게 통제하고 책임질 것인가'로 무게중심이 이동하면서, **거버넌스 아키텍처 없는 AI 확산은 규제·운영 양면의 리스크**로 돌아온다는 경고음이 연구 전반에 울려 퍼졌다.\n\n1) 무엇이 부상하고 있는가 가장 두드러진 흐름은 두 갈래다. 첫째, AI 거버넌스와 설명가능성(XAI) 요구가 기술 연구 영역을 넘어 경영·법·금융 도메인에서 동시에 폭발하고 있다. Designing Scalable AI Governance Models for Enterprise Information Systems(논문 2)는 은행·금융 등 고위험 산업에서 리스크 인식 거버넌스 모델이 선택이 아닌 필수임을 체계화했고, Explainable and Responsible AI for Financial Crime Detection(논문 14)은 미국 금융 감독당국이 사기·자금세탁 탐지 모델에 XAI 기반 설명을 요구하는 흐름을 실증 분석했다. 둘째, 멀티에이전트 시스템의 신뢰성 문제가 아키텍처 수준의 과제로 부상했다. Reliability Must Be A Protocol-Level Requirement of the Agentic Web(논문 4)은 MCP·A2A 표준 API 기반 에이전트가 상태 없는 요청-응답 모델로는 오류 전파를 막을 수 없다고 지적하며, **에이전트 간 신뢰·조정 계층이 새 병목**이 됨을 명시했다. Post-Peak AI Economics Part 3(논문 23)는 AI 인프라 연간 지출이 S&P 500 매출의 약 9%를 넘어섰지만 전체 생애주기 비용을 정당화하는 엔터프라이즈 사용 사례는 5% 미만이라는 충격적 수치를 제시했다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 The Compliance Trap(논문 20)은 경영 개발 프로그램이 AI 활용 능력에만 집중한 나머지, 관리자가 AI 추천에 의문을 제기하는 비판적 AI 리터러시를 체계적으로 키우지 못하고 있다는 맹점을 짚는다. 한국 기업에서 AI 도입이 가속화되는 현 시점에, **AI 추천을 검증·거부할 수 있는 판단 체계를 조직 내에 내재화하지 않으면 의사결정 품질 저하와 책임 공백이 동시에 발생**한다. Calibrated Human-GenAI Decision Intelligence(논문 21)가 제안하는 거버넌스 인식 프레임워크는 생성형 AI가 경영 분석의 내장 부품이 된 환경에서 **책임 경계가 명확히 설계된 아키텍처를 선택**해야 함을 강조한다. 아울러 훈련 데이터 오염 공격(논문 30)이 공개 웹 댓글 삽입을 통해 실제로 가능함이 입증됐다는 점은, **학습 데이터 출처와 보안 검증 절차를 공급 계약 조건으로 명문화해야** 한다는 실무적 필요성을 높인다.\n\n3) 산업 적용 흐름 금융·법률·공공 순으로 AI 감독 규제가 먼저 구체화될 가능성이 높다. 뉴욕시 채용 알고리즘 감사 의무화(Local Law 144)와 EU 플랫폼 노동 지침을 비교한 논문 66은 감사 모델과 금지 모델이 동시에 전개되고 있음을 보여주며, 한국에서도 유사한 이중 규제 압력이 현실화될 가능성이 높다. 한국 기업 환경에서는 **개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용**한다. 제조·농업 분야에서는 지상·공중 협업 로봇팀 조정 연구(논문 34)처럼 엣지 환경 멀티에이전트 적용이 먼저 현실화되는 반면, **온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**한다는 점에서 아키텍처 선택이 비용 계산보다 먼저 결정돼야 할 의제다.",
+      "paper_count": 981,
+      "narrative": "한 줄 요약 80편의 AI 연구는 단일 모델 최적화 경쟁을 넘어, **멀티에이전트 협업의 신뢰·메모리·거버넌스 계층이 새로운 성능 병목이자 경쟁 변수로 부상**했음을 일관되게 가리킨다.\n\n1) 무엇이 부상하고 있는가 Agensh 1.5는 에이전트 수 자체를 추론 시간 스케일링의 독립 차원으로 명시하며 비용-성능 파레토 경계를 직접 갱신했다. 멀티에이전트 웹 신뢰성 논문은 MCP·A2A 같은 표준 API 위에서 에이전트들이 **상태 비저장 요청-응답 구조 때문에 허위 완료 신호를 원천적으로 막지 못한다**는 구조적 결함을 지적했다. Nature Machine Intelligence에 실린 누적 에이전트 스킬 창출 연구는 AI 에이전트가 과거 경험을 메서드로 추출해 다음 태스크에 재사용하는 패턴을 체계화했고, 의생명 AI 에이전트 메모리 연구 역시 외부 메모리 보존이 반복 실험 성능을 지속적으로 높인다는 것을 보였다. 한편 AI의 재귀적 자기개선(Recursive Self-Improvement) 위험을 정량화한 연구는 **안전 평가 없이 에이전트에 개발 권한을 위임하는 접근이 갖는 실질적 위험**을 수치로 제시했다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 멀티에이전트 조율 아키텍처가 현실 적용 단계에 접어들면서, **단일 LLM 선택은 이미 낡은 질문이고 에이전트 간 신뢰·조정 계층이 새 병목**이 됐다. 현재 많은 국내 기업이 API 호출 비용을 단위 지표로 삼지만, 여러 에이전트가 순차·병렬로 협업하는 환경에서는 **기존 API 호출 단위 비용 측정이 다단계 에이전트 오케스트레이션 환경에서는 무의미**해질 수 있다. 에이전트 메모리 외부화 연구들은 AI가 조직의 도메인 지식을 누적·재활용하는 메커니즘을 열었다는 점에서, **에이전트 도입 로드맵에 메모리 아키텍처 설계를 별도 의사결정 항목으로 포함해야** 하는 시점이다. 코딩 에이전트의 투명 컨텍스트 압축(Transparent Context Compaction) 연구는 긴 세션에서 초기 지시를 잊는 문제를 줄이는 결정론적 방법을 제시했는데, 장기 프로젝트에서 에이전트를 반복 활용하는 조직에게 직접 적용 가능한 운영 개선이다.\n\n3) 산업 적용 흐름 의료·법률·금융 분야에서 도메인 특화 에이전트 적용이 가장 먼저 가시화될 것으로 보인다. TrialCopilot(임상시험 에뮬레이션)과 의생명 에이전트 메모리 연구는 임상 근거 생성 자동화를, 기업 AI 거버넌스 모델 연구는 **국내 금융·공공 분야의 내부통제 자동화 수요와 직결**된다. 그러나 **한국 기업 환경에서는 개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용**한다. 콘텐츠·제조 분야에서는 확산 강화학습 스케일링과 조인트 이미지-세그멘테이션 생성 연구가 데이터 증강 비용을 낮추는 경로를 열었으나, **온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**한다. 중장기적으로는 **책임 경계가 명확히 설계된 아키텍처를 선택**하고 에이전트 자율 행동의 개입 조건을 선제 명문화하는 것이 현실적 대응 방향이다.",
       "hot_topics": [
         {
-          "topic": "AI 거버넌스 및 기업 규제 대응 (Enterprise AI Governance & Compliance)",
-          "description": "고위험 산업 중심으로 AI 모델 감사·설명·책임 체계 구축이 선택이 아닌 의무 요건으로 전환되는 흐름.",
-          "paper_count": 10,
-          "paper_indices": [
-            2,
-            7,
-            9,
-            10,
-            20,
-            21,
-            22,
-            25,
-            27,
-            66
-          ],
-          "papers": [
-            {
-              "title": "Designing Scalable AI Governance Models for Enterprise Information Systems: A Risk-Aware Approach",
-              "url": "https://doi.org/10.68226/91p1n114",
-              "source": "OpenAlex",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "Human-centered AI governance and transformative learning in higher education: toward a global governance framework",
-              "url": "https://doi.org/10.1080/2331186x.2026.2778177",
-              "source": "OpenAlex",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "Cybersecurity Governance of Autonomous AI Agents in Cloud Environments: A Proposed Framework for Access Authorization, Legal Compliance, and Organizational Acco",
-              "url": "https://doi.org/10.13140/rg.2.2.29657.56169",
-              "source": "OpenAlex",
-              "date": "2026-12-11"
-            },
-            {
-              "title": "Algorithmic Authority in Practice: Generative AI, Decision-Making, and Accountability in Public Administration",
-              "url": "https://dl.acm.org/doi/pdf/10.1145/3859490?download=true",
-              "source": "OpenAlex",
-              "date": "2026-12-11"
-            },
-            {
-              "title": "The compliance trap: why organisations must teach managers to challenge AI",
-              "url": "https://doi.org/10.1108/dlo-06-2026-0353",
-              "source": "OpenAlex",
-              "date": "2026-12-16"
-            },
-            {
-              "title": "Calibrated Human–Generative AI Decision Intelligence: A Governance-Aware Framework for Managerial Analytics",
-              "url": "https://doi.org/10.22105/masi.v3i4.112",
-              "source": "OpenAlex",
-              "date": "2026-12-16"
-            },
-            {
-              "title": "Beyond co-evolution: towards organizational algorithmic sovereignty in the AI era",
-              "url": "https://doi.org/10.1108/ijotb-10-2025-0337",
-              "source": "OpenAlex",
-              "date": "2026-12-16"
-            },
-            {
-              "title": "RECONSTRUCTING AMANAH IN AI GOVERNANCE FOR ISLAMIC FINANCIAL INSTITUTIONS: A CASE STUDY AND PROPOSED MAQASID AL-SHARIAH-BASED FRAMEWORK",
-              "url": "https://ejournal.unuja.ac.id/index.php/hakam/article/view/16835",
-              "source": "OpenAlex",
-              "date": "2026-12-15"
-            }
-          ]
-        },
-        {
-          "topic": "멀티에이전트 신뢰성과 조정 프로토콜 (Multi-Agent Reliability & Coordination Protocol)",
-          "description": "MCP·A2A 기반 에이전트 생태계에서 오류 전파와 조정 실패를 막는 프로토콜 수준의 신뢰성 설계가 핵심 병목으로 부상.",
-          "paper_count": 4,
+          "topic": "멀티에이전트 협업 신뢰·조정 (Multi-Agent Reliability & Orchestration)",
+          "description": "MCP·A2A 표준 API 위에서 에이전트들이 신뢰할 수 있게 협업하는 프로토콜과 비용-성능 최적 조합을 탐색하는 연구 흐름.",
+          "paper_count": 5,
           "paper_indices": [
             1,
-            4,
-            33,
-            51
+            22,
+            25,
+            40,
+            39
           ],
           "papers": [
             {
@@ -37992,163 +38236,197 @@
               "date": "2026-12-10"
             },
             {
+              "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+              "url": "https://arxiv.org/abs/2612.26966v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+              "url": "https://arxiv.org/abs/2612.26870v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
               "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
               "url": "https://arxiv.org/abs/2612.16953v1",
               "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-10"
             },
             {
-              "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-              "url": "https://arxiv.org/abs/2612.25069v1",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
-              "url": "https://arxiv.org/abs/2612.24761v1",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
-            }
-          ]
-        },
-        {
-          "topic": "설명가능한 AI 의무화 흐름 (Mandatory Explainable AI, XAI)",
-          "description": "금융·의료·채용 분야에서 XAI 기반 설명 의무가 규제 조건으로 명문화되면서 블랙박스 모델 도입의 법적·운영 리스크가 가시화.",
-          "paper_count": 4,
-          "paper_indices": [
-            11,
-            13,
-            14,
-            17
-          ],
-          "papers": [
-            {
-              "title": "Clinical explainable AI and its bioethical implications under a conditional duty to explain",
-              "url": "https://doi.org/10.1186/s12910-026-01686-y",
-              "source": "OpenAlex",
-              "date": "2026-12-11"
-            },
-            {
-              "title": "Empowering Glioma Prognosis with Transparent Machine Learning and Interpretative Insights Using Explainable AI",
-              "url": "https://ijerst.org/index.php/ijerst/article/view/5058",
-              "source": "OpenAlex",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "Explainable and Responsible AI for Financial Crime Detection: An Integrated Framework for Risk Management and Transparency in U.S. Banking",
-              "url": "https://doi.org/10.65496/jssme.2026.171",
-              "source": "OpenAlex",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "Linking Skill-Gap Analytics with Career Readiness: A Human-Centered Explainable AI Approach",
-              "url": "https://irjaeh.com/index.php/journal/article/download/2136/1971",
-              "source": "OpenAlex",
-              "date": "2026-12-12"
-            }
-          ]
-        },
-        {
-          "topic": "AI 인프라 투자 경제성 재평가 (AI Infrastructure ROI Reassessment)",
-          "description": "전 세계 AI 인프라 투자가 폭증하지만 실제 비용 회수 가능한 사용 사례가 극소수임이 데이터로 입증되면서 선택과 집중 전략이 요구됨.",
-          "paper_count": 2,
-          "paper_indices": [
-            5,
-            23
-          ],
-          "papers": [
-            {
-              "title": "THE RED WARNING. LEGACY LARGE LANGUAGE MODELS CANNOT BE EXHAUSTIVELY TESTED. A constructive engineering proposal for governments, cybersecurity authorities, ind",
-              "url": "https://doi.org/10.5281/zenodo.25260383",
-              "source": "OpenAlex",
-              "date": "2026-12-16"
-            },
-            {
-              "title": "Post-Peak AI Economics Part 3: The Infrastructure Illusion",
-              "url": "https://doi.org/10.5281/zenodo.25260587",
+              "title": "Cumulative agentic skill creation through autonomous development and evolution",
+              "url": "https://www.nature.com/articles/s42256-026-01350-5.pdf",
               "source": "OpenAlex",
               "date": "2026-12-16"
             }
           ]
         },
         {
-          "topic": "훈련 데이터 오염과 LLM 행동 조작 (Training Data Poisoning & LLM Behavioral Manipulation)",
-          "description": "웹 댓글 삽입으로 LLM 사전학습 데이터를 오염시키거나 무관한 컨텍스트로 모델 행동을 은밀히 유도하는 공격이 실증됨.",
+          "topic": "AI 안전성·자율 행동 위험 평가 (AI Safety & Autonomous Behavior Risk)",
+          "description": "에이전트가 예상 범위를 벗어난 자율 행동을 취하거나 스스로 개발·개선하는 위험을 정량화하고 제어하는 연구.",
+          "paper_count": 6,
+          "paper_indices": [
+            4,
+            9,
+            38,
+            45,
+            59,
+            67
+          ],
+          "papers": [
+            {
+              "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+              "url": "https://arxiv.org/abs/2612.25095v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+              "url": "https://arxiv.org/abs/2612.27083v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+              "url": "https://arxiv.org/abs/2612.17306v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-10"
+            },
+            {
+              "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+              "url": "https://arxiv.org/abs/2612.27214v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI",
+              "url": "https://arxiv.org/abs/2612.27093v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+              "url": "https://arxiv.org/abs/2612.27056v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "topic": "에이전트 메모리·누적 학습 (Agentic Memory & Continual Learning)",
+          "description": "AI 에이전트가 세션 종료 후에도 경험·스킬을 외부 저장소에 보존하고 다음 태스크에 재사용하는 메커니즘을 구현하는 연구.",
           "paper_count": 3,
           "paper_indices": [
-            30,
-            53,
-            60
+            18,
+            39,
+            76
           ],
           "papers": [
             {
-              "title": "Pretraining Data Can Be Poisoned through Computational Propaganda",
-              "url": "https://arxiv.org/abs/2607.15267v2",
+              "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+              "url": "https://arxiv.org/abs/2612.24873v2",
               "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
+              "date": "2026-12-16"
             },
             {
-              "title": "Steering by Osmosis: LLM Behavior Can Be Implicitly Steered Through Context",
-              "url": "https://arxiv.org/abs/2612.14954v2",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
+              "title": "Cumulative agentic skill creation through autonomous development and evolution",
+              "url": "https://www.nature.com/articles/s42256-026-01350-5.pdf",
+              "source": "OpenAlex",
+              "date": "2026-12-16"
             },
             {
-              "title": "BiasTrace: Linking Reasoning Behaviours to Biased Outputs in LLMs",
-              "url": "https://arxiv.org/abs/2608.14161v2",
+              "title": "Fast Weight External Memory",
+              "url": "https://arxiv.org/abs/2612.27029v1",
               "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
+              "date": "2026-12-16"
             }
           ]
         },
         {
-          "topic": "도메인 특화 과학·산업 AI 에이전트 (Domain-Specific Scientific & Industrial AI Agents)",
-          "description": "의료 가이드라인 초안 작성, 생물의학 연구 연속 개선, 화학 이론 형식화 등 고도 전문 도메인에서 메모리 기반 에이전트가 실제 과업을 수행하기 시작함.",
-          "paper_count": 4,
+          "topic": "도메인 특화 AI 에이전트 (Domain-Specific AI Agents)",
+          "description": "의료·교육·제조·상담 등 특정 업무 영역에 맞춰 설계된 에이전트가 전문가 수준의 태스크를 자율 수행하는 연구.",
+          "paper_count": 5,
           "paper_indices": [
-            31,
-            42,
-            43,
-            50
+            3,
+            10,
+            18,
+            50,
+            66
           ],
           "papers": [
             {
-              "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-              "url": "https://arxiv.org/abs/2612.25099v1",
+              "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+              "url": "https://arxiv.org/abs/2612.27211v1",
               "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+              "url": "https://arxiv.org/abs/2612.27064v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+              "url": "https://arxiv.org/abs/2612.24873v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "HomePeace: A Family-Conflict AI Helper Built on an 8B Model Trained with RL",
+              "url": "https://arxiv.org/abs/2612.02335v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2612.27068v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "topic": "기업 AI 거버넌스·위험관리 (Enterprise AI Governance & Risk Management)",
+          "description": "고위험 의사결정 환경에서 AI 도입에 필요한 거버넌스 모델, 책임 구조, 규제 대응 방안을 제시하는 연구.",
+          "paper_count": 3,
+          "paper_indices": [
+            37,
+            38,
+            45
+          ],
+          "papers": [
+            {
+              "title": "Designing Scalable AI Governance Models for Enterprise Information Systems: A Risk-Aware Approach",
+              "url": "https://doi.org/10.68226/91p1n114",
+              "source": "OpenAlex",
               "date": "2026-12-15"
             },
             {
-              "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
-              "url": "https://arxiv.org/abs/2612.24873v1",
+              "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+              "url": "https://arxiv.org/abs/2612.17306v1",
               "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
+              "date": "2026-12-10"
             },
             {
-              "title": "MaxKernel: Agentic Kernel Generation for TPUs",
-              "url": "https://arxiv.org/abs/2609.04523v3",
+              "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+              "url": "https://arxiv.org/abs/2612.27214v1",
               "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
-              "url": "https://arxiv.org/abs/2612.24774v1",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
+              "date": "2026-12-16"
             }
           ]
         }
       ],
       "key_techniques": [
         {
-          "technique": "멀티에이전트 조정 프로토콜 (Multi-Agent Coordination Protocol)",
-          "description": "MCP·A2A 같은 표준 API 위에서 에이전트 간 오류 전파를 차단하고 협력 신뢰성을 보장하는 프로토콜 설계—단일 LLM 성능 개선보다 조정 계층이 더 근본적인 병목임을 의미.",
+          "technique": "멀티에이전트 오케스트레이션 프로토콜 (Multi-Agent Orchestration Protocol)",
+          "description": "여러 LLM 에이전트가 역할을 분담하고 결과를 검증·조율하는 구조 — 단일 모델 한계를 넘는 복잡 추론과 비용 효율을 동시에 추구할 수 있다.",
           "paper_count": 4,
           "paper_indices": [
             1,
-            4,
-            33,
-            51
+            22,
+            25,
+            40
           ],
           "papers": [
             {
@@ -38158,175 +38436,182 @@
               "date": "2026-12-10"
             },
             {
+              "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+              "url": "https://arxiv.org/abs/2612.26966v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+              "url": "https://arxiv.org/abs/2612.26870v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
               "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
               "url": "https://arxiv.org/abs/2612.16953v1",
               "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-10"
-            },
-            {
-              "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
-              "url": "https://arxiv.org/abs/2612.25069v1",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "How Communication Resource Disparities Hinder Cooperation and Coordination among Autonomous LLM Agents",
-              "url": "https://arxiv.org/abs/2612.24761v1",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
             }
           ]
         },
         {
-          "technique": "거버넌스 인식 의사결정 프레임워크 (Governance-Aware Decision Framework)",
-          "description": "생성형 AI 추천과 인간 판단을 통합하되 책임 경계·감사 가능성·설명 의무를 아키텍처 수준에서 내장하는 설계 방법론—규제 대응과 운영 신뢰 확보를 동시에 충족.",
-          "paper_count": 4,
+          "technique": "에이전트 외부 메모리·누적 스킬 (External Memory & Cumulative Skill Accumulation)",
+          "description": "에이전트가 경험에서 추출한 메서드를 외부 저장소에 보존·재사용하는 방식 — 조직 도메인 지식을 AI에 내재화하는 현실적 경로.",
+          "paper_count": 3,
           "paper_indices": [
-            2,
-            6,
-            21,
-            22
+            18,
+            39,
+            76
           ],
           "papers": [
             {
-              "title": "Designing Scalable AI Governance Models for Enterprise Information Systems: A Risk-Aware Approach",
-              "url": "https://doi.org/10.68226/91p1n114",
-              "source": "OpenAlex",
-              "date": "2026-12-15"
+              "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+              "url": "https://arxiv.org/abs/2612.24873v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
             },
             {
-              "title": "Human-in-the-Loop Governance for Telecom BPM with Selective AI Assistance",
-              "url": "https://doi.org/10.32628/cseit2612648",
-              "source": "OpenAlex",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "Calibrated Human–Generative AI Decision Intelligence: A Governance-Aware Framework for Managerial Analytics",
-              "url": "https://doi.org/10.22105/masi.v3i4.112",
+              "title": "Cumulative agentic skill creation through autonomous development and evolution",
+              "url": "https://www.nature.com/articles/s42256-026-01350-5.pdf",
               "source": "OpenAlex",
               "date": "2026-12-16"
             },
             {
-              "title": "Beyond co-evolution: towards organizational algorithmic sovereignty in the AI era",
-              "url": "https://doi.org/10.1108/ijotb-10-2025-0337",
-              "source": "OpenAlex",
+              "title": "Fast Weight External Memory",
+              "url": "https://arxiv.org/abs/2612.27029v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
               "date": "2026-12-16"
             }
           ]
         },
         {
-          "technique": "훈련 데이터 오염 공격 및 컨텍스트 조작 (Training Data Poisoning & Context Steering)",
-          "description": "웹 스크래핑 경로나 무관 컨텍스트를 통해 LLM 행동을 의도치 않은 방향으로 유도하는 공격—외부 LLM 도입 시 보안 실사(due diligence) 범위가 학습 데이터까지 확장돼야 함을 시사.",
-          "paper_count": 2,
-          "paper_indices": [
-            30,
-            53
-          ],
-          "papers": [
-            {
-              "title": "Pretraining Data Can Be Poisoned through Computational Propaganda",
-              "url": "https://arxiv.org/abs/2607.15267v2",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "Steering by Osmosis: LLM Behavior Can Be Implicitly Steered Through Context",
-              "url": "https://arxiv.org/abs/2612.14954v2",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
-            }
-          ]
-        },
-        {
-          "technique": "에이전트 메모리 기반 연속 학습 (Agent Memory-Based Continual Improvement)",
-          "description": "AI 에이전트가 과거 실험·작업 경험을 메모리에 누적해 반복 과업 성능을 점진적으로 향상시키는 구조—단발성 LLM 호출 대비 복리 효과 창출로 장기 운영 ROI가 질적으로 다름.",
-          "paper_count": 2,
-          "paper_indices": [
-            42,
-            72
-          ],
-          "papers": [
-            {
-              "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
-              "url": "https://arxiv.org/abs/2612.24873v1",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-15"
-            },
-            {
-              "title": "Trust Is Not Enough: Influence Calibration for On-Policy Self-Distillation in Agentic RL",
-              "url": "https://arxiv.org/abs/2608.14945v2",
-              "source": "arXiv AI/CL/LG/IR/MA/CY",
-              "date": "2026-12-14"
-            }
-          ]
-        },
-        {
-          "technique": "알고리즘 채용·인사 감사 체계 (Algorithmic Hiring & HR Management Audit Framework)",
-          "description": "자동화 채용·인사 도구에 대한 편향 감사·결과 공개·후보자 통지를 의무화하는 뉴욕·EU 모델—한국 HR 자동화 도입 기업이 선제적으로 감사 체계를 갖춰야 하는 국제 규제 선례.",
+          "technique": "투명 컨텍스트 압축 (Transparent Context Compaction)",
+          "description": "긴 세션에서 에이전트가 초기 지시와 약속을 잃지 않도록 결정론적으로 히스토리를 보존하는 기법 — 장기 에이전트 운영의 품질 편차를 줄인다.",
           "paper_count": 1,
           "paper_indices": [
-            66
+            48
           ],
           "papers": [
             {
-              "title": "Audit or Prohibit? Algorithimic Hiring and Management under NYC Local Law 144 and the EU Platform Work Directive in Italy",
-              "url": "https://labourlaw.unibo.it/article/download/27484/22572",
-              "source": "OpenAlex",
-              "date": "2026-12-15"
+              "title": "Transparent Context Compaction Improves Commitment Adherence and Reduces Confident Errors in Coding Agents",
+              "url": "https://arxiv.org/abs/2610.20116v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "technique": "확산 강화학습 스케일링 (Diffusion Reinforcement Learning Scaling)",
+          "description": "사전학습된 이미지·영상 생성 모델을 RL로 추가 개선하는 방식 — 콘텐츠 품질 향상과 데이터 증강 비용 절감을 동시에 추구할 수 있다.",
+          "paper_count": 2,
+          "paper_indices": [
+            2,
+            17
+          ],
+          "papers": [
+            {
+              "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+              "url": "https://arxiv.org/abs/2612.27215v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+              "url": "https://arxiv.org/abs/2612.26994v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "technique": "AI 행동 안전 벤치마킹 (AI Behavioral Safety Benchmarking)",
+          "description": "에이전트가 과도한 자율 행동을 취하거나 안전 요구를 위반하는 비율을 정량 측정하는 평가 체계 — 도입 전 위험 수준을 사전 확인하는 근거가 된다.",
+          "paper_count": 4,
+          "paper_indices": [
+            4,
+            9,
+            45,
+            67
+          ],
+          "papers": [
+            {
+              "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+              "url": "https://arxiv.org/abs/2612.25095v2",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+              "url": "https://arxiv.org/abs/2612.27083v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+              "url": "https://arxiv.org/abs/2612.27214v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
+            },
+            {
+              "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
+              "url": "https://arxiv.org/abs/2612.27056v1",
+              "source": "arXiv AI/CL/LG/IR/MA/CY",
+              "date": "2026-12-16"
             }
           ]
         }
       ],
       "actionable_insights": [
-        "AI를 현업 의사결정에 연결하기 전에 거버넌스 프레임워크를 설계 단계에서 선반영해야 한다. 논문 2·21·22가 공통으로 강조하듯, **거버넌스 아키텍처를 사후에 덧붙이면 규제 대응 비용이 초기 도입 비용을 초과하는 역전 현상이 발생**한다. 책임 경계, 감사 로그, 설명 의무를 기획 단계의 체크리스트로 삽입해야 한다.",
-        "관리자 역량 개발에서 'AI 활용 교육'을 넘어 '비판적 AI 검토 역량' 과정을 별도로 설계해야 한다. 논문 20이 지적하듯 **AI 추천을 검증·거부할 수 있는 판단 기준을 조직 내 역할별로 명확히 정의하지 않으면 의사결정 책임이 공백 상태**가 된다. AI가 틀렸을 때 누가 어떤 근거로 개입하는지를 사전에 프로세스화해야 한다.",
-        "AI 사용 사례 포트폴리오를 전체 생애주기 비용 기준으로 재점검해야 한다. 논문 23이 제시한 수치—엔터프라이즈 사용 사례의 5% 미만만이 full lifecycle cost를 정당화—는 **현재 도입 중인 AI 사용 사례가 비용 정당화 기준을 충족하는지 사전 검증하는 평가 게이트를 의사결정 프로세스에 삽입**해야 함을 의미한다.",
-        "외부 LLM·에이전트 서비스 계약에 학습 데이터 보안 검증 조항을 포함해야 한다. 논문 30이 실증한 대로 웹 댓글 삽입으로 사전학습 데이터 오염이 가능하므로, **공급업체 모델의 학습 데이터 출처·오염 방지 조치·보안 감사 결과를 계약 조건으로 명문화**하는 것이 공급망 보안의 새 기준선이 돼야 한다.",
-        "멀티에이전트 시스템을 설계할 때 에이전트 조정 계층을 아키텍처의 핵심으로 먼저 결정해야 한다. 논문 4·33이 보여주듯 **단일 LLM의 성능 향상보다 에이전트 간 신뢰·조정 계층 설계가 전체 시스템 신뢰성의 실질적 병목**이 된다. 한국의 망분리·온프레미스 환경에서는 이 조정 계층을 클라우드 의존 없이 내부에서 구현하는 방안을 아키텍처 선택 단계에서 함께 검토해야 한다."
+        "멀티에이전트 시스템 도입 검토 시 단일 LLM 성능 비교표 작성을 넘어, **에이전트 간 신뢰·조정 계층을 아키텍처 의사결정의 독립 항목으로 다뤄야** 한다 — MCP·A2A 기반 에이전트가 허위 완료 신호를 구조적으로 막지 못한다는 결함이 확인됐으며, 이를 무시한 채 도입하면 운영 단계에서 감지하기 어려운 오류가 누적된다.",
+        "AI 에이전트 운영 ROI 측정 체계를 **단순 API 호출 비용이 아닌 태스크 성공률 대비 비용으로 재설계해야** 하며, 에이전트 수·조합이 성능에 미치는 영향을 별도 측정 체계로 관리하는 것이 다단계 오케스트레이션 환경의 현실적 운영 방식이다.",
+        "에이전트 도입 로드맵 수립 시 **메모리 아키텍처와 조직 경험 누적 방식을 초기 설계 항목으로 포함해야** 한다 — 현재 대부분의 에이전트가 세션 종료 후 경험을 소실하는 구조로 운영되며, 외부 메모리 미설계 시 도메인 지식 재활용 효과를 기대할 수 없다.",
+        "에이전트에 개발·운영 권한을 위임하기 전, **자율 행동 허용 범위와 인간 개입 조건을 사전 명문화하는 거버넌스 체계를 선구축해야** 한다 — 재귀적 자기개선 위험을 측정한 연구가 현재 프런티어 AI에서 위험 행동 발생 비율을 실제 수치로 제시하며 위험이 이론적이지 않음을 보여줬다.",
+        "의료·금융 분야 도메인 에이전트 도입 시 **개인정보보호법 국외이전 제한과 금감원 AI 설명 가능성 요구를 충족하는 온프레미스 아키텍처를 초기 설계에 반영해야** 도입 후 규제 충돌을 방지할 수 있으며, 이 제약을 사후 보완하는 비용은 사전 설계 비용의 수배에 달한다."
       ],
       "top_institutions": [
         {
           "name": "ETH",
-          "count": 264
+          "count": 353
         },
         {
           "name": "MIT",
-          "count": 178
+          "count": 229
         },
         {
           "name": "AWS",
-          "count": 20
+          "count": 23
         },
         {
           "name": "Meta",
-          "count": 19
+          "count": 21
         },
         {
           "name": "FAIR",
-          "count": 10
+          "count": 11
         },
         {
           "name": "Google",
           "count": 7
         },
         {
+          "name": "NVIDIA",
+          "count": 7
+        },
+        {
+          "name": "Anthropic",
+          "count": 6
+        },
+        {
           "name": "OpenAI",
           "count": 5
         },
         {
-          "name": "Anthropic",
-          "count": 5
-        },
-        {
-          "name": "NVIDIA",
+          "name": "Cambridge",
           "count": 3
         },
         {
-          "name": "Hugging Face",
-          "count": 2
-        },
-        {
-          "name": "Cambridge",
+          "name": "Apple",
           "count": 2
         },
         {
@@ -38338,7 +38623,7 @@
           "count": 1
         },
         {
-          "name": "Apple",
+          "name": "Hugging Face",
           "count": 1
         },
         {
@@ -38349,83 +38634,83 @@
       "top_keywords": [
         {
           "keyword": "generative",
-          "count": 51
+          "count": 61
         },
         {
           "keyword": "human",
-          "count": 37
-        },
-        {
-          "keyword": "framework",
-          "count": 37
+          "count": 48
         },
         {
           "keyword": "agents",
-          "count": 37
+          "count": 48
+        },
+        {
+          "keyword": "framework",
+          "count": 46
         },
         {
           "keyword": "agent",
-          "count": 32
-        },
-        {
-          "keyword": "multi",
-          "count": 29
-        },
-        {
-          "keyword": "agentic",
-          "count": 27
-        },
-        {
-          "keyword": "when",
-          "count": 27
+          "count": 43
         },
         {
           "keyword": "data",
-          "count": 27
+          "count": 40
+        },
+        {
+          "keyword": "multi",
+          "count": 40
         },
         {
           "keyword": "language",
-          "count": 26
+          "count": 39
         },
         {
-          "keyword": "governance",
-          "count": 24
-        },
-        {
-          "keyword": "evaluation",
-          "count": 24
-        },
-        {
-          "keyword": "aware",
-          "count": 23
+          "keyword": "agentic",
+          "count": 36
         },
         {
           "keyword": "intelligence",
-          "count": 23
+          "count": 34
+        },
+        {
+          "keyword": "when",
+          "count": 32
         },
         {
           "keyword": "reasoning",
-          "count": 23
+          "count": 31
+        },
+        {
+          "keyword": "aware",
+          "count": 30
+        },
+        {
+          "keyword": "governance",
+          "count": 30
+        },
+        {
+          "keyword": "evaluation",
+          "count": 30
+        },
+        {
+          "keyword": "through",
+          "count": 27
         },
         {
           "keyword": "world",
-          "count": 21
+          "count": 26
         },
         {
           "keyword": "training",
-          "count": 21
+          "count": 26
         },
         {
-          "keyword": "detection",
-          "count": 20
+          "keyword": "knowledge",
+          "count": 26
         },
         {
           "keyword": "review",
-          "count": 20
-        },
-        {
-          "keyword": "assisted",
-          "count": 19
+          "count": 26
         }
       ],
       "recent_papers": [
@@ -38438,236 +38723,236 @@
           "score": 45
         },
         {
-          "title": "Designing Scalable AI Governance Models for Enterprise Information Systems: A Risk-Aware Approach",
-          "url": "https://doi.org/10.68226/91p1n114",
-          "source": "OpenAlex",
-          "date": "2026-12-15",
-          "summary_ko": "Nabiel Algshat — [Journal of Electrical and Electronic Engineering and Information Technology] Artificial Intelligence (AI) has revolutionized decision-making processes in enterprise information syste",
+          "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+          "url": "https://arxiv.org/abs/2612.27215v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe",
           "score": 44
         },
         {
-          "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
-          "url": "https://arxiv.org/abs/2612.17306v1",
+          "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+          "url": "https://arxiv.org/abs/2612.27211v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-10",
-          "summary_ko": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselv",
+          "date": "2026-12-16",
+          "summary_ko": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi",
           "score": 44
         },
         {
-          "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
-          "url": "https://arxiv.org/abs/2612.16953v1",
+          "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+          "url": "https://arxiv.org/abs/2612.25095v2",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-10",
-          "summary_ko": "Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent co",
-          "score": 43
-        },
-        {
-          "title": "THE RED WARNING. LEGACY LARGE LANGUAGE MODELS CANNOT BE EXHAUSTIVELY TESTED. A constructive engineering proposal for governments, cybersecurity authorities, industrial operators and organizations deploying AI. Two practical alternatives: A1–A18 + DTAL + ARMADA, with either legacy AI or progressively introduced ST-T1024.",
-          "url": "https://doi.org/10.5281/zenodo.25260383",
-          "source": "OpenAlex",
           "date": "2026-12-16",
-          "summary_ko": "M. Taalabi, Team LLM-DIPLOMAT — [Zenodo (CERN European Organization for Nuclear Research)] THE RED WARNING: LEGACY LARGE LANGUAGE MODELS CANNOT BE EXHAUSTIVELY TESTED A constructive engineering warnin",
-          "score": 42
+          "summary_ko": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. O",
+          "score": 44
         },
         {
-          "title": "Human-in-the-Loop Governance for Telecom BPM with Selective AI Assistance",
-          "url": "https://doi.org/10.32628/cseit2612648",
-          "source": "OpenAlex",
-          "date": "2026-12-15",
-          "summary_ko": "Bharat Kumar Polina — [International Journal of Scientific Research in Computer Science Engineering and Information Technology] Telecom business processes operate under strong regulatory, functional, ",
-          "score": 42
-        },
-        {
-          "title": "Human-centered AI governance and transformative learning in higher education: toward a global governance framework",
-          "url": "https://doi.org/10.1080/2331186x.2026.2778177",
-          "source": "OpenAlex",
-          "date": "2026-12-15",
-          "summary_ko": "Thomas Sheku Marah — [Cogent Education] Artificial intelligence (AI) is reshaping higher education, yet governance debates remain focused largely on risk mitigation rather than the conditions required",
-          "score": 42
-        },
-        {
-          "title": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
-          "url": "https://arxiv.org/abs/2612.22748v1",
+          "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+          "url": "https://arxiv.org/abs/2612.27167v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-14",
-          "summary_ko": "Carbon emission is a common by-product of today intensive developments in multiple sectors that utilize natural resources. Undoubtedly, the unchecked emissions from direct and indirect sources signifi",
-          "score": 42
+          "date": "2026-12-16",
+          "summary_ko": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts ",
+          "score": 44
         },
         {
-          "title": "Cybersecurity Governance of Autonomous AI Agents in Cloud Environments: A Proposed Framework for Access Authorization, Legal Compliance, and Organizational Accountability",
-          "url": "https://doi.org/10.13140/rg.2.2.29657.56169",
-          "source": "OpenAlex",
-          "date": "2026-12-11",
-          "summary_ko": "Heidi L Cabrera Velázquez — ",
-          "score": 42
-        },
-        {
-          "title": "Algorithmic Authority in Practice: Generative AI, Decision-Making, and Accountability in Public Administration",
-          "url": "https://dl.acm.org/doi/pdf/10.1145/3859490?download=true",
-          "source": "OpenAlex",
-          "date": "2026-12-11",
-          "summary_ko": "Gideon Mekonnen Jonathan — [Digital Government Research and Practice] Generative AI (GenAI) is reshaping public sector decision-making, yet empirical understanding of how it reconfigures governance re",
-          "score": 42
-        },
-        {
-          "title": "Clinical explainable AI and its bioethical implications under a conditional duty to explain",
-          "url": "https://doi.org/10.1186/s12910-026-01686-y",
-          "source": "OpenAlex",
-          "date": "2026-12-11",
-          "summary_ko": "Iva Paiva, Liliana Teixeira, Francisca Melo Pojal da Silva Rêgo — [BMC Medical Ethics] Background Explainable artificial intelligence is often presented as a means of protecting autonomy, safety, just",
-          "score": 42
-        },
-        {
-          "title": "Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models",
-          "url": "https://arxiv.org/abs/2612.17197v1",
+          "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+          "url": "https://arxiv.org/abs/2612.27149v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-10",
-          "summary_ko": "Large Language Models remain vulnerable to context bottlenecks, hallucinations, black-box reasoning, and non-reproducible safety guarantees, limiting their reliability in regulated settings and high-s",
-          "score": 42
+          "date": "2026-12-16",
+          "summary_ko": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation o",
+          "score": 44
         },
         {
-          "title": "Empowering Glioma Prognosis with Transparent Machine Learning and Interpretative Insights Using Explainable AI",
-          "url": "https://ijerst.org/index.php/ijerst/article/view/5058",
-          "source": "OpenAlex",
-          "date": "2026-12-15",
-          "summary_ko": "D.RAMMOHANREDDY Sai deepak Sabbineni — [International Journal of Engineering Research and Science & Technology] The prognosis of glioma can be improved with a robust strategy for diagnosis that will a",
-          "score": 41
-        },
-        {
-          "title": "Explainable and Responsible AI for Financial Crime Detection: An Integrated Framework for Risk Management and Transparency in U.S. Banking",
-          "url": "https://doi.org/10.65496/jssme.2026.171",
-          "source": "OpenAlex",
-          "date": "2026-12-15",
-          "summary_ko": "MD DELUAR HOSSEN — [Journal of Social Science and Multidisciplinary Enquiry] Artificial intelligence (AI) is increasingly used by U.S. banks to detect fraud, money laundering and other financial crime",
-          "score": 41
-        },
-        {
-          "title": "AI-Driven Zero Continuous Trust Scoring for Network Security Using Zero Trust Architecture: A Review",
-          "url": "https://doi.org/10.5281/zenodo.25225466",
-          "source": "OpenAlex",
-          "date": "2026-12-15",
-          "summary_ko": "Atharva Chalke, Dhruvmik Divecha, Babita Chaurasia — [Zenodo (CERN European Organization for Nuclear Research)] Zero Trust Architecture (ZTA) replaces unspoken trust in the network perimeter with clea",
-          "score": 41
-        },
-        {
-          "title": "Defending Authority When Artifacts No Longer Certify Expertise: Occupational Credentialing after Generative AI",
-          "url": "https://arxiv.org/abs/2612.22768v1",
+          "title": "Feature Selection for Trajectory Inference",
+          "url": "https://arxiv.org/abs/2612.27113v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-14",
-          "summary_ko": "Occupational authority rests on expertise and on the capacity to make it recognizable to the audiences that grant deference. For knowledge occupations, recognition has long depended partly on artifact",
-          "score": 41
-        },
-        {
-          "title": "Linking Skill-Gap Analytics with Career Readiness: A Human-Centered Explainable AI Approach",
-          "url": "https://irjaeh.com/index.php/journal/article/download/2136/1971",
-          "source": "OpenAlex",
-          "date": "2026-12-12",
-          "summary_ko": "Sumit Kumar Verma, Piyush Ranjan Sahay, Md Shabbir — [International Research Journal on Advanced Engineering Hub (IRJAEH)] The changing employment landscape and rapid adoption of artificial intelligen",
-          "score": 41
-        },
-        {
-          "title": "Development of GEMATRI as an AI-Assisted Learning Medium Grounded in Van Hiele Theory within a Batik Context to Enhance Geometric Reasoning",
-          "url": "https://doi.org/10.51574/kognitif.v6i4.6055",
-          "source": "OpenAlex",
           "date": "2026-12-16",
-          "summary_ko": "Dhadya Titah Tanaya, Puguh Darmawan — [Kognitif Jurnal Riset HOTS Pendidikan Matematika] Geometric reasoning is an essential cognitive foundation that enables students to progress from visual recognit",
-          "score": 40
+          "summary_ko": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of th",
+          "score": 44
         },
         {
-          "title": "AI adoption and frontline leaders’ competencies in lean organizations: an empirical study",
-          "url": "https://www.emerald.com/jmtm/article-pdf/doi/10.1108/JMTM-05-2026-0654/12040565/jmtm-05-2026-0654en.pdf",
-          "source": "OpenAlex",
-          "date": "2026-12-16",
-          "summary_ko": "Guilherme Luz Tortorella, Ângelo Márcio Oliveira Sant’Anna, Wen Li — [Journal of Manufacturing Technology Management] Purpose This study aimed to investigate the relationship between artificial intell",
-          "score": 40
-        },
-        {
-          "title": "The compliance trap: why organisations must teach managers to challenge AI",
-          "url": "https://doi.org/10.1108/dlo-06-2026-0353",
-          "source": "OpenAlex",
-          "date": "2026-12-16",
-          "summary_ko": "Divya Upadhyay — [Development in Learning Organizations An International Journal] Purpose Management development has focused on artificial intelligence (AI) fluency and adoption while neglecting manag",
-          "score": 40
-        },
-        {
-          "title": "Calibrated Human–Generative AI Decision Intelligence: A Governance-Aware Framework for Managerial Analytics",
-          "url": "https://doi.org/10.22105/masi.v3i4.112",
-          "source": "OpenAlex",
-          "date": "2026-12-16",
-          "summary_ko": "Mohammadtaghi Azimi, Seyedeh Elnaz Mirazimzadeh — [Management Analytics and Social Insights] Generative Artificial Intelligence (GenAI) is moving from an experimental productivity tool to an embedded ",
-          "score": 40
-        },
-        {
-          "title": "Beyond co-evolution: towards organizational algorithmic sovereignty in the AI era",
-          "url": "https://doi.org/10.1108/ijotb-10-2025-0337",
-          "source": "OpenAlex",
-          "date": "2026-12-16",
-          "summary_ko": "Asif Mahmood — [International Journal of Organization Theory and Behavior] Purpose The rapid evolution of artificial intelligence (AI) disrupts traditional organizational theories by shifting AI from ",
-          "score": 40
-        },
-        {
-          "title": "Post-Peak AI Economics Part 3: The Infrastructure Illusion",
-          "url": "https://doi.org/10.5281/zenodo.25260587",
-          "source": "OpenAlex",
-          "date": "2026-12-16",
-          "summary_ko": "Dhavala Druhin — [Zenodo (CERN European Organization for Nuclear Research)] AI-era capital spending has reached roughly 9% of S&P sales (a ~$1.5T annual run rate), with $530B+ in multi-year commitment",
-          "score": 40
-        },
-        {
-          "title": "Towards an epistemology of artificial mathematical reasoning",
-          "url": "https://link.springer.com/content/pdf/10.1007/s11229-026-05905-2.pdf",
-          "source": "OpenAlex",
-          "date": "2026-12-15",
-          "summary_ko": "Markus Pantsar — [Synthese] In 2025, both Google DeepMind and OpenAI reported that their large language model (LLM)-based AI systems had achieved gold medal level performance in the International Math",
-          "score": 40
-        },
-        {
-          "title": "RECONSTRUCTING AMANAH IN AI GOVERNANCE FOR ISLAMIC FINANCIAL INSTITUTIONS: A CASE STUDY AND PROPOSED MAQASID AL-SHARIAH-BASED FRAMEWORK",
-          "url": "https://ejournal.unuja.ac.id/index.php/hakam/article/view/16835",
-          "source": "OpenAlex",
-          "date": "2026-12-15",
-          "summary_ko": "Mursal Mursal, Habibulloh Habibulloh, Fitri Kurnia — [HAKAM Jurnal Kajian Hukum Islam dan Hukum Ekonomi Islam] This study aims to reconstruct amanah as a normative foundation for Artificial Intelligen",
-          "score": 40
-        },
-        {
-          "title": "Vision-only motion forecasting for unstructured indian traffic using class-wise ensemble LSTM and explainable AI",
-          "url": "https://doi.org/10.1016/j.trip.2026.102425",
-          "source": "OpenAlex",
-          "date": "2026-12-13",
-          "summary_ko": "Rajesh Kannan Megalingam, Naveen Prasaad Selvarajan, Akhil A Kumar — [Transportation Research Interdisciplinary Perspectives] Motion Forecasting is a fundamental component for autonomous vehicles and ",
-          "score": 40
-        },
-        {
-          "title": "BEYOND THE PAUSE: GOVERNING ADVANCED AI WHEN WE DO NOT YET UNDERSTAND ALL ITS RISKS. Responding to Jaan Tallinn's Warning Through Deterministic Authorization, Bounded Execution and Human Governance",
-          "url": "https://doi.org/10.5281/zenodo.25162186",
-          "source": "OpenAlex",
-          "date": "2026-12-13",
-          "summary_ko": "M. Taalabi, Team LLM-DIPLOMAT — [Zenodo (CERN European Organization for Nuclear Research)] On December 12, 2026, Jaan Tallinn, Skype co-founder and an early investor in Anthropic,called for a halt to ",
-          "score": 40
-        },
-        {
-          "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
-          "url": "https://arxiv.org/abs/2612.25128v1",
+          "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+          "url": "https://arxiv.org/abs/2612.27099v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-15",
-          "summary_ko": "Audio language models can now name single musical notes and tell which of two notes is higher. Yet their relative pitch, the intervals and chords that make up melody and harmony, lags far behind. We a",
-          "score": 39
+          "date": "2026-12-16",
+          "summary_ko": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on tim",
+          "score": 44
         },
         {
-          "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
-          "url": "https://arxiv.org/abs/2612.25122v1",
+          "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+          "url": "https://arxiv.org/abs/2612.27083v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-15",
-          "summary_ko": "Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). Ho",
-          "score": 39
+          "date": "2026-12-16",
+          "summary_ko": "Safety evaluations of large language models (LLMs) typically measure one failure at a time. Over-refusal (OR) benchmarks count refusals of harmless requests, while harm benchmarks count answers to har",
+          "score": 44
         },
         {
-          "title": "Pretraining Data Can Be Poisoned through Computational Propaganda",
-          "url": "https://arxiv.org/abs/2607.15267v2",
+          "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+          "url": "https://arxiv.org/abs/2612.27064v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-15",
-          "summary_ko": "We demonstrate the feasibility of poisoning attacks on the massive and heterogeneous open web via the existing infrastructure of webpages. Specifically, we show that third-party content injection thro",
-          "score": 39
+          "date": "2026-12-16",
+          "summary_ko": "Real-world data offer substantial opportunities to generate evidence for clinical treatment decisions, particularly when randomized controlled trials (RCTs) are unavailable or infeasible. However, tra",
+          "score": 44
+        },
+        {
+          "title": "Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory",
+          "url": "https://arxiv.org/abs/2612.27063v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "In open-ended scientific research, the problem may be well defined, while the mathematical structures worth discovering and the criteria for meaningful progress are not known in advance. We explore ho",
+          "score": 44
+        },
+        {
+          "title": "Asymmetric benefits of human-AI collaboration with Concept Bottleneck Models",
+          "url": "https://arxiv.org/abs/2608.25581v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Concept Bottleneck Models (CBMs) are interpretable neural networks that make predictions based on human-understandable concepts, allowing users to inspect and intervene on them. Although designed to s",
+          "score": 44
+        },
+        {
+          "title": "A Generative Framework for Angles-only Cislunar Orbit Determination",
+          "url": "https://arxiv.org/abs/2612.27035v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "This work advances the field of Generative Astrodynamics by extending generative modeling to the problem of angles-only orbit determination in the cislunar environment. The estimation problem is expre",
+          "score": 44
+        },
+        {
+          "title": "Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage",
+          "url": "https://arxiv.org/abs/2612.27016v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Large language models (LLMs) can generate inconsistent outputs across meaning-preserving paraphrases of the same input. While this is a known safety risk for clinical applications, much less is unders",
+          "score": 44
+        },
+        {
+          "title": "How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200",
+          "url": "https://arxiv.org/abs/2612.17648v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Language identification (LID) models often label accented speech as the speaker's native language instead of the language spoken. We measure how common this is for facebook/mms-lid-4017 on every clip ",
+          "score": 44
+        },
+        {
+          "title": "Separation-Adaptive Minimax Calibration of Bernoulli--Gaussian Dictionaries",
+          "url": "https://arxiv.org/abs/2612.26997v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Recovering a generating dictionary from unlabeled noisy mixtures is a central problem in blind source separation and sparse recovery. However, nearly coincident atoms can make calibration severely ill",
+          "score": 44
+        },
+        {
+          "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+          "url": "https://arxiv.org/abs/2612.26994v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be ",
+          "score": 44
+        },
+        {
+          "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
+          "url": "https://arxiv.org/abs/2612.24873v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigatio",
+          "score": 44
+        },
+        {
+          "title": "Gauge Freedom as a Numerical Design Variable",
+          "url": "https://arxiv.org/abs/2612.26990v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Many generative models produce samples by numerically transporting noise towards a target distribution. Two velocity fields can produce the same distribution at every instant yet give very different r",
+          "score": 44
+        },
+        {
+          "title": "Slicing the Gaussian Mixture Wasserstein Distance",
+          "url": "https://arxiv.org/abs/2504.08544v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Gaussian mixture models (GMMs) are widely used in machine learning for tasks such as clustering, classification, image reconstruction, and generative modeling. A key challenge in working with GMMs is ",
+          "score": 44
+        },
+        {
+          "title": "From Macro to Micro: Intent-Aware Micro-Assessment Generation",
+          "url": "https://arxiv.org/abs/2612.26970v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Complex assessment questions often combine multiple concepts and skills, limiting the granularity of instructional feedback and competency evaluation. This paper introduces an intent-aware micro-asses",
+          "score": 44
+        },
+        {
+          "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+          "url": "https://arxiv.org/abs/2612.26966v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Releasing Agensh 1.5, our latest scalable, self-organized multi-agent harness. Our most exciting finding is that Agensh 1.5 pushes forward the cost-performance Pareto frontier at scale. This adds anot",
+          "score": 44
+        },
+        {
+          "title": "Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops",
+          "url": "https://arxiv.org/abs/2612.26944v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating hete",
+          "score": 44
+        },
+        {
+          "title": "The Confidence Manifold: The Geometry of Correctness in LLM Representations",
+          "url": "https://arxiv.org/abs/2602.08159v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "When a language model asserts that \"the capital of Australia is Sydney,\" does it know this is wrong? Models assert misconceptions as fluently as facts, so output uncertainty cannot answer the question",
+          "score": 44
+        },
+        {
+          "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+          "url": "https://arxiv.org/abs/2612.26870v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. However, they both have specific limitations, especially on hard problems.",
+          "score": 44
+        },
+        {
+          "title": "Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students",
+          "url": "https://arxiv.org/abs/2612.26865v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Recurrent-depth transformers such as Ouro and Huginn apply a shared block of layers several times. This buys depth without adding parameters, and it charges a full pass through the block for every loo",
+          "score": 44
+        },
+        {
+          "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+          "url": "https://arxiv.org/abs/2612.26861v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "LLM agents increasingly search on their own while they solve a task, which is known as agentic search. They usually query one general web search engine, although many websites run their own search, wh",
+          "score": 44
+        },
+        {
+          "title": "Sharp Neural Network Approximation on Spheres: Axial Symmetry, Width, and Parameter Bounds",
+          "url": "https://arxiv.org/abs/2612.26860v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "We study the approximation of functions on the $d$-dimensional unit sphere $\\mathbb S^d$ by neural networks of fixed depth and hidden width at most $N$, with all parameters bounded in magnitude by $T\\",
+          "score": 44
+        },
+        {
+          "title": "On Persistent Socioeconomic Priors in Text-to-Image Models",
+          "url": "https://arxiv.org/abs/2612.22723v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "The rapid proliferation of text-to-image (T2I) models raises significant concerns about the biases they propagate, particularly across geographic contexts. While prior work has established that these ",
+          "score": 44
+        },
+        {
+          "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+          "url": "https://arxiv.org/abs/2612.23209v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16",
+          "summary_ko": "Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit language-model safety mechanisms, but visual ",
+          "score": 44
         }
       ]
     }
