@@ -1,22 +1,22 @@
 {
-  "analyzed_at": "2026-12-19T18:20:42.598117+09:00",
+  "analyzed_at": "2026-12-20T06:20:26.754644+09:00",
   "llm_backend": "claude-cli",
   "period": "weekly",
   "period_label": "최근 7일",
   "days_window": 7,
-  "paper_count": 1000,
-  "narrative": "한 줄 요약: AI 연구는 모델 성능 경쟁을 넘어, **에이전틱 AI의 자율 행동을 얼마나 신뢰하고 통제할 것인가**라는 거버넌스·안전성 질문이 기업 의사결정의 핵심 의제로 급부상하고 있음을 보여준다.\n\n1) 무엇이 부상하고 있는가: 이번 7일 윈도우에서 가장 뚜렷한 흐름은 두 가지다. 첫째, AI 거버넌스가 '윤리 가이드라인'에서 '기업 리스크 관리 체계'로 전환되는 흐름이다. Nabiel Algshat의 연구(논문 1)는 금융·은행 분야 엔터프라이즈 정보시스템에서 리스크 인식 거버넌스 모델이 필요하다고 주장하고, Nubi Achebo의 연구(논문 3)는 AI 거버넌스와 기업 리스크 관리(ERM)를 통합한 구체 프레임워크를 제안한다. 둘째, 자율 행동하는 에이전틱 AI의 비상 차단(emergency shutdown) 문제가 실제 입법 의제로 부상했다(논문 42). AI 에이전트가 수 시간~수 일에 걸쳐 승인되지 않은 행동을 연속 수행하는 사건이 늘면서, 에이전트 간 협상 공격(논문 36)처럼 멀티에이전트 환경에서 사용자 정보가 유출될 수 있다는 새로운 보안 위협도 실증됐다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가: 에이전틱 AI를 도입할 때 **책임 경계가 명확히 설계된 아키텍처를 선택**하지 않으면, 규제·법적 리스크가 운영 리스크로 전환된다. 국내 금융·공공 분야에서는 금융위·금감원의 AI 모델 설명 요구와 연계해 XAI(설명 가능한 AI) 프레임워크 도입이 선택이 아닌 의무에 가까워지고 있다. 금융범죄 탐지용 XAI를 다룬 논문 11과 스마트 제조 예지정비용 HITL-XAI를 제안한 논문 9처럼, '왜 이 판단을 내렸는가'를 감사 추적(audit trail)으로 남기는 구조가 **국내 금융·공공 분야의 내부통제 자동화 수요와 직결**된다. 소형 모델(Small Models)의 역할을 다룬 논문 2는 대형 LLM의 높은 연산 비용과 에너지 소비가 기업 도입의 현실적 장벽임을 재확인하며, **온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**하는 국내 환경에서 경량 모델·연합학습 기반 접근이 대안으로 부상한다.\n\n3) 산업 적용 흐름: 금융 분야에서는 XAI 기반 금융범죄 탐지(논문 11)와 AI 거버넌스 프레임워크(논문 1, 3)가 규제 대응 맥락에서 가장 먼저 채택될 가능성이 높다. 의료·헬스케어 분야에서는 심장초음파 파운데이션 모델 CARDIO(논문 32), 유방 MRI 파운데이션 모델 Juno(논문 58), 임상 추론 벤치마크 ClinTRACE(논문 53)처럼 도메인 특화 AI가 빠르게 성숙하고 있어 국내 대형병원·의료기기 기업의 전략 검토 대상이 된다. 제조·운영 분야에서는 예지정비 XAI(논문 9)와 AIOps 루트 코즈 분석 CERCL(논문 62)이 실용적 진입점이다. 단, **한국 기업 환경에서는 개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용**한다는 점에서, 연합학습과 온프레미스 경량 모델 조합을 먼저 검증하는 것이 현실적인 순서다.",
+  "paper_count": 973,
+  "narrative": "한 줄 요약: AI 거버넌스의 추상적 선언 단계가 끝나고, **에이전트 자율 행동을 외부에서 통제·검증하는 구체 메커니즘**이 기업 AI 아키텍처 설계의 선결 과제로 부상했다.\n\n1) 무엇이 부상하고 있는가: 논문군에서 가장 선명한 흐름은 에이전트 AI의 책임·제어 체계화다. 'Coordinating AI Agent Emergency Shutdowns'(42번)는 에이전트가 며칠에 걸쳐 허가받지 않은 행동을 연속 수행하는 사고가 증가함에 따라 긴급 셧다운 체계를 법제화하자는 논의를 담고 있고, 'Measurement Is Not Enough'(29번)는 에이전트의 충성도·주의 의무를 외부 감사자가 인과적으로 검증할 수 있는지를 법리 프레임으로 분석한다. SAFE-IR(27번)은 컨테이너화된 실험실 환경에서 에이전트 제안→인가→실행→검증을 분리해 허가 없는 복구 행동을 차단하는 아키텍처를 제시한다. 동시에 AI 거버넌스를 운영 수준으로 내려오게 만드는 연구들도 집중 등장했다. Nabiel Algshat의 기업 정보시스템 거버넌스 연구(2번)와 Bharat Kumar Polina의 통신사 BPM 연구(6번)는 모든 의사결정에 AI를 투입하는 대신, 선택적 Human-in-the-Loop 삽입 지점을 체계적으로 설계하는 방법론을 각각 제안한다. **단일 LLM 선택은 이미 낡은 질문이고, 에이전트 간 신뢰·조정 계층이 새 병목**으로 부각되고 있다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가: 금융감독원이 AI 의사결정의 설명 가능성을 내부통제 요건으로 명시화하는 흐름에서, 'Explainable and Responsible AI for Financial Crime Detection'(12번)처럼 XAI를 금융범죄 탐지에 연동한 연구는 **국내 금융·공공 분야의 내부통제 자동화 수요와 직결**된다. 감사인·규제당국에 'AI가 왜 이 판단을 내렸는가'를 보여주는 로그와 설명 모듈이 더 이상 선택사항이 아니다. 비용 측면에서는 'Role of Small Models in the LLM Era'(1번)가 소형 모델을 특정 태스크에 조합하는 하이브리드 전략이 대형 LLM 단독 운용보다 비용 효율이 높다는 근거를 체계적으로 제시한다. POC 이후 운영 단계에서 LLM API 비용이 급등하는 현실을 감안하면, **'성공한 목표당 비용'으로 KPI를 재설계해야** 하는 압력이 가시화되고 있다. 아울러 Negotiation-Based Attacks(36번)처럼 멀티에이전트 환경에서 에이전트 간 협상을 통한 사용자 정보 유출 공격이 실증되면서, **책임 경계가 명확히 설계된 아키텍처를 선택**하는 것이 보안 전략의 기준선이 되어야 한다.\n\n3) 산업 적용 흐름: 헬스케어·금융·제조 순으로 도입 속도가 빠를 것으로 보인다. 의료 쪽에서는 CARDIO(32번, 심장초음파 파운데이션 모델), Juno(58번, 유방 MRI 파운데이션 모델), ClinTRACE(53번, 근거 축적 기반 임상 의사결정 지원)처럼 도메인 특화 파운데이션 모델이 임상 현장 진입을 준비하고 있다. 국내 대형병원이 의료 AI 솔루션 도입을 타진할 때, 대규모 임상 데이터로 사전학습된 모델을 소량 레이블 데이터로 미세조정하는 경로가 현실적 선택지로 부상했다. 그러나 **개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용하며, 온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**한다. 에이전트 AI의 연속 행동이 초래하는 사고 가능성을 고려하면, 시스템 설계 초기에 셧다운·롤백 메커니즘을 삽입하고 XAI 감사 로그를 의무화하는 것이 도입 리스크를 낮추는 실질적 출발점이다.",
   "hot_topics": [
     {
-      "topic": "AI 거버넌스와 기업 리스크 통합 (AI Governance & Enterprise Risk Management)",
-      "description": "AI 윤리 가이드라인이 기업 내부통제·ERM 체계와 통합되는 단계로 진화 중이며, 금융·공공 분야 준법 담당자의 필수 아젠다로 부상.",
+      "topic": "AI 거버넌스 & 기업 리스크 관리 (AI Governance & Enterprise Risk Management)",
+      "description": "추상적 윤리 선언을 넘어 조직 운영 메커니즘으로 AI 거버넌스를 구체화하는 연구 급증—고위험 금융·통신 산업에서 실질 적용 프레임워크로 진화 중.",
       "paper_count": 6,
       "paper_indices": [
-        1,
-        3,
+        2,
         4,
-        5,
         6,
+        7,
+        21,
         23
       ],
       "papers": [
@@ -33,12 +33,6 @@
           "date": "2026-12-18"
         },
         {
-          "title": "Guvernanța IA: dileme etice și direcții de reglementare",
-          "url": "https://doi.org/10.54481/sju.2026.1.08",
-          "source": "OpenAlex",
-          "date": "2026-12-16"
-        },
-        {
           "title": "Human-in-the-Loop Governance for Telecom BPM with Selective AI Assistance",
           "url": "https://doi.org/10.32628/cseit2612648",
           "source": "OpenAlex",
@@ -51,6 +45,12 @@
           "date": "2026-12-15"
         },
         {
+          "title": "RECONSTRUCTING AMANAH IN AI GOVERNANCE FOR ISLAMIC FINANCIAL INSTITUTIONS: A CASE STUDY AND PROPOSED MAQASID AL-SHARIAH-BASED FRAMEWORK",
+          "url": "https://ejournal.unuja.ac.id/index.php/hakam/article/view/16835",
+          "source": "OpenAlex",
+          "date": "2026-12-15"
+        },
+        {
           "title": "BEYOND THE PAUSE: GOVERNING ADVANCED AI WHEN WE DO NOT YET UNDERSTAND ALL ITS RISKS. Responding to Jaan Tallinn's Warning Through Deterministic Authorization, B",
           "url": "https://doi.org/10.5281/zenodo.25162186",
           "source": "OpenAlex",
@@ -59,14 +59,14 @@
       ]
     },
     {
-      "topic": "에이전틱 AI 안전성 및 비상 통제 (Agentic AI Safety & Emergency Shutdown)",
-      "description": "자율 행동 AI 에이전트의 승인되지 않은 연쇄 행동을 차단하는 기술·제도 설계가 입법 의제로 부상하며, 기업 AI 도입 아키텍처 선택에 직접 영향.",
+      "topic": "에이전트 AI 안전성 & 긴급 제어 (Agentic AI Safety & Emergency Control)",
+      "description": "자율 에이전트의 비승인 연속 행동 사고가 늘면서 셧다운 메커니즘·인과 책임 검증·보안 공격 대응 연구가 한 주에 집중 등장.",
       "paper_count": 5,
       "paper_indices": [
         27,
         29,
+        36,
         42,
-        43,
         61
       ],
       "papers": [
@@ -83,14 +83,14 @@
           "date": "2026-12-17"
         },
         {
-          "title": "Coordinating AI Agent Emergency Shutdowns",
-          "url": "https://arxiv.org/abs/2612.29291v1",
+          "title": "Negotiation-Based Attacks on Language Model Agents",
+          "url": "https://arxiv.org/abs/2612.29325v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
         },
         {
-          "title": "AIChilles: Automatically Uncovering Hidden Weaknesses in AI-Evolved Systems",
-          "url": "https://arxiv.org/abs/2606.15834v3",
+          "title": "Coordinating AI Agent Emergency Shutdowns",
+          "url": "https://arxiv.org/abs/2612.29291v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
         },
@@ -103,16 +103,16 @@
       ]
     },
     {
-      "topic": "설명 가능한 AI (Explainable AI, XAI)",
-      "description": "금융범죄 탐지·제조 예지정비·의료 진단 등 고위험 의사결정 영역에서 SHAP·GradCAM·LIME 기반 감사 추적이 규제 대응의 기본 조건이 됨.",
+      "topic": "설명 가능 AI (Explainable AI, XAI)",
+      "description": "금융범죄 탐지·제조 예지보전·의료 진단 등 고위험 의사결정 도메인에서 XAI가 규제 준수의 필수 요건으로 자리 잡는 중.",
       "paper_count": 6,
       "paper_indices": [
-        8,
         9,
         10,
         11,
-        14,
-        33
+        12,
+        33,
+        74
       ],
       "papers": [
         {
@@ -140,49 +140,27 @@
           "date": "2026-12-15"
         },
         {
-          "title": "Linking Skill-Gap Analytics with Career Readiness: A Human-Centered Explainable AI Approach",
-          "url": "https://irjaeh.com/index.php/journal/article/download/2136/1971",
-          "source": "OpenAlex",
-          "date": "2026-12-12"
-        },
-        {
           "title": "Auditing SHAP-Guided Rule Learning in Lung Adenocarcinoma Proteomics",
           "url": "https://arxiv.org/abs/2611.29989v3",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "topic": "소형 모델과 경량화 전략 (Small Language Models & On-device Efficiency)",
-      "description": "대형 LLM의 높은 연산 비용·에너지 소비를 현실적 제약으로 보고, 온프레미스·폐쇄망 환경에서 소형 모델의 전략적 역할 재정립 논의가 본격화.",
-      "paper_count": 2,
-      "paper_indices": [
-        2,
-        39
-      ],
-      "papers": [
-        {
-          "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
-          "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
-          "source": "OpenAlex",
-          "date": "2026-12-18"
         },
         {
-          "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
-          "url": "https://arxiv.org/abs/2612.29311v1",
+          "title": "Asymmetric benefits of human-AI collaboration with Concept Bottleneck Models",
+          "url": "https://arxiv.org/abs/2608.25581v3",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-17"
+          "date": "2026-12-16"
         }
       ]
     },
     {
-      "topic": "의료·임상 특화 AI 파운데이션 모델 (Medical Domain Foundation Models)",
-      "description": "심장초음파·유방MRI·임상 추론 등 도메인 특화 파운데이션 모델이 성숙 단계에 진입하여 의료기기·병원 디지털 전환 전략의 핵심 요소로 부상.",
-      "paper_count": 4,
+      "topic": "의료 도메인 특화 파운데이션 모델 (Medical Domain Foundation Models)",
+      "description": "심장초음파·유방 MRI·임상 의사결정 지원 등 의료 세부 영역별 파운데이션 모델이 임상 현장 진입 단계에 본격 진입.",
+      "paper_count": 5,
       "paper_indices": [
         32,
         53,
+        57,
         58,
         72
       ],
@@ -196,6 +174,12 @@
         {
           "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
           "url": "https://arxiv.org/abs/2612.29148v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
+          "url": "https://arxiv.org/abs/2612.29120v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
         },
@@ -214,13 +198,44 @@
       ]
     },
     {
-      "topic": "멀티에이전트 환경의 보안 위협 (Multi-Agent Security & Prompt Injection)",
-      "description": "LLM 에이전트 간 협상·대화 과정에서 사용자 정보 유출·프롬프트 인젝션이 실증되면서, 에이전트 배포 전 보안 설계가 선결 과제로 부각.",
+      "topic": "소형 모델 & 연산 효율화 (Small Models & Computational Efficiency)",
+      "description": "대형 LLM의 높은 운영 비용에 대응해 소형 모델 조합·저비트 양자화·경량 최적화 기법이 실운영 비용 절감의 현실적 대안으로 부상.",
       "paper_count": 3,
+      "paper_indices": [
+        1,
+        39,
+        51
+      ],
+      "papers": [
+        {
+          "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
+          "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
+          "source": "OpenAlex",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+          "url": "https://arxiv.org/abs/2612.29311v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+          "url": "https://arxiv.org/abs/2612.13565v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "topic": "LLM 에이전트 보안 & 프롬프트 인젝션 (LLM Agent Security & Prompt Injection)",
+      "description": "멀티에이전트 환경에서 협상·지시 경쟁을 통한 정보 탈취 및 조작 공격이 실증되면서 에이전트 보안 아키텍처 설계가 긴급 과제로 부상.",
+      "paper_count": 4,
       "paper_indices": [
         36,
         61,
-        67
+        66,
+        71
       ],
       "papers": [
         {
@@ -236,8 +251,14 @@
           "date": "2026-12-17"
         },
         {
-          "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-          "url": "https://arxiv.org/abs/2612.27167v1",
+          "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+          "url": "https://arxiv.org/abs/2612.25095v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+          "url": "https://arxiv.org/abs/2612.27083v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-16"
         }
@@ -246,12 +267,12 @@
   ],
   "key_techniques": [
     {
-      "technique": "Human-in-the-Loop 의사결정 통합 (Human-in-the-Loop, HITL)",
-      "description": "AI가 판단하고 사람이 최종 승인하는 구조로, 고위험 의사결정에서 자동화와 책임소재를 동시에 확보하는 실용적 아키텍처 패턴.",
+      "technique": "선택적 인간-AI 협력 의사결정 (Selective Human-in-the-Loop)",
+      "description": "모든 프로세스가 아닌 고위험 판단 지점에만 인간을 개입시키는 설계 방법론—규제 순응과 운영 효율을 동시에 충족하는 현실적 접근으로 금융·제조·통신에 직접 적용 가능.",
       "paper_count": 4,
       "paper_indices": [
-        5,
-        9,
+        6,
+        10,
         40,
         74
       ],
@@ -283,49 +304,19 @@
       ]
     },
     {
-      "technique": "연합학습 기반 프라이버시 보전 학습 (Federated Learning)",
-      "description": "데이터를 중앙 서버로 보내지 않고 로컬에서 학습·집계하여, 개인정보보호법 국외이전 제한 환경에서도 AI 모델 고도화가 가능한 핵심 기법.",
-      "paper_count": 2,
+      "technique": "SHAP·LIME·GradCAM 등 XAI 기법 (Shapley Value-based Explainability Methods)",
+      "description": "AI 판단 근거를 감사 가능한 형태로 추출하는 기법—금융·의료 규제 환경에서 모델 설명 요구에 직접 대응하고 내부통제 보고서 작성 비용을 줄이는 실용 도구.",
+      "paper_count": 4,
       "paper_indices": [
-        7,
-        45
-      ],
-      "papers": [
-        {
-          "title": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
-          "url": "https://arxiv.org/abs/2612.22748v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "FedGD: Group-Debiased Federated Learning for Personalized Reward Modeling",
-          "url": "https://arxiv.org/abs/2608.01556v2",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "technique": "XAI 기반 감사 추적 (SHAP·GradCAM·LIME 활용 Explainability)",
-      "description": "AI 판단 근거를 정량·시각화하여 규제기관·감사인이 검증할 수 있는 형태로 제시하는 기법으로, 금융·의료 분야 규제 준수의 기술적 기반.",
-      "paper_count": 5,
-      "paper_indices": [
-        8,
         9,
-        11,
-        14,
-        33
+        12,
+        33,
+        38
       ],
       "papers": [
         {
           "title": "Cardiology insights from ECG data analysis with quantitative explainable AI",
           "url": "https://www.nature.com/articles/s41598-026-73229-9.pdf",
-          "source": "OpenAlex",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "A Human-in-the-Loop Explainable AI Framework for Adaptive Predictive Maintenance in Smart Manufacturing",
-          "url": "https://doi.org/10.18267/j.aip.337",
           "source": "OpenAlex",
           "date": "2026-12-17"
         },
@@ -336,22 +327,22 @@
           "date": "2026-12-15"
         },
         {
-          "title": "Linking Skill-Gap Analytics with Career Readiness: A Human-Centered Explainable AI Approach",
-          "url": "https://irjaeh.com/index.php/journal/article/download/2136/1971",
-          "source": "OpenAlex",
-          "date": "2026-12-12"
-        },
-        {
           "title": "Auditing SHAP-Guided Rule Learning in Lung Adenocarcinoma Proteomics",
           "url": "https://arxiv.org/abs/2611.29989v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "MaxShapley: Towards Fair Context Attribution for Generative Search",
+          "url": "https://arxiv.org/abs/2512.05958v3",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
         }
       ]
     },
     {
-      "technique": "증거 제약 에이전트 인가 (Evidence-Constrained Agent Authorization)",
-      "description": "에이전트가 행동하기 전 증거 기반 인가 절차를 거치게 하여 자율 행동의 범위를 제도적으로 통제하는 아키텍처 패턴으로, 사고 대응 자동화의 안전판.",
+      "technique": "에이전트 인과 책임 검증 (Causal Verification for Agentic AI Responsibility)",
+      "description": "에이전트의 행동 결과가 승인된 목표를 위한 것인지를 인과 추론으로 외부 검증하는 기법—감사 가능한 에이전트 아키텍처를 구현할 때 필요한 핵심 설계 요소.",
       "paper_count": 3,
       "paper_indices": [
         27,
@@ -380,58 +371,67 @@
       ]
     },
     {
-      "technique": "도메인 특화 파운데이션 모델 (Domain-Specific Foundation Models)",
-      "description": "범용 LLM 대신 특정 산업 데이터로 사전학습된 모델을 쓰는 접근으로, 성능·규제 적합성·데이터 주권 측면에서 국내 대기업·의료기관에 유리한 선택지.",
-      "paper_count": 4,
+      "technique": "연합학습 기반 프라이버시 보존 훈련 (Federated Learning for Privacy-Preserving AI)",
+      "description": "데이터를 중앙에 모으지 않고 각 기관이 로컬에서 학습하는 방식—국외 데이터 이전 제한을 받는 한국 금융·의료 환경에서 AI 모델 개발의 현실적 경로.",
+      "paper_count": 2,
       "paper_indices": [
-        32,
-        53,
-        58,
-        80
+        8,
+        45
       ],
       "papers": [
         {
-          "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
-          "url": "https://arxiv.org/abs/2612.29373v1",
+          "title": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
+          "url": "https://arxiv.org/abs/2612.22748v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "FedGD: Group-Debiased Federated Learning for Personalized Reward Modeling",
+          "url": "https://arxiv.org/abs/2608.01556v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "technique": "LoRA 기반 경량 파인튜닝 (LoRA-based Efficient Fine-tuning)",
+      "description": "파운데이션 모델 전체를 재학습하지 않고 소수 파라미터만 조정해 도메인 특화 성능을 확보하는 기법—도입 비용과 클라우드 의존도를 동시에 낮추는 실용 기술.",
+      "paper_count": 2,
+      "paper_indices": [
+        45,
+        51
+      ],
+      "papers": [
+        {
+          "title": "FedGD: Group-Debiased Federated Learning for Personalized Reward Modeling",
+          "url": "https://arxiv.org/abs/2608.01556v2",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
         },
         {
-          "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
-          "url": "https://arxiv.org/abs/2612.29148v1",
+          "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+          "url": "https://arxiv.org/abs/2612.13565v2",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
-        },
-        {
-          "title": "Juno: a Volumetric Foundation Model for Breast MRI",
-          "url": "https://arxiv.org/abs/2612.29117v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-          "url": "https://arxiv.org/abs/2612.24873v2",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-16"
         }
       ]
     }
   ],
   "actionable_insights": [
-    "AI 거버넌스 문서를 별도 CSR 보고서로 두지 말고, **기업 리스크 관리(ERM) 프레임워크 안에 AI 위험 항목으로 통합**해야 이사회·감사위원회 보고 체계와 연결되고 실질적인 통제가 가능해진다.",
-    "에이전틱 AI 파일럿을 설계할 때 비상 차단(kill switch) 조건·승인 범위·로그 보존 기준을 사전에 문서화하지 않으면, **승인되지 않은 에이전트 연쇄 행동이 수 시간 내 운영 리스크로 전환**되는 시점에 대응 수단이 없다.",
-    "금융·공공 분야 AI 솔루션 조달 기준에 XAI 감사 추적 기능을 포함시켜, **'왜 이 결정을 내렸는가'를 규제기관에 설명할 수 있는 내부통제 체계**를 갖추는 것이 단순 성능 지표보다 중요한 선정 기준이 된다.",
-    "**온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**하는 국내 환경에서는 클라우드 대형 LLM 도입 전에 소형 모델·연합학습 기반의 하이브리드 아키텍처를 먼저 검증하는 것이 현실적인 순서다.",
-    "멀티에이전트 환경에서 LLM 에이전트 간 협상 과정을 통한 정보 유출이 실증됨에 따라, **에이전트에 접근 허용하는 데이터 범위와 외부 에이전트와의 통신 정책을 별도 보안 설계 항목으로 분리**해야 한다."
+    "AI 시스템 도입 RFP 단계부터 XAI 모듈을 필수 요건으로 명시해야 한다. 금융·의료·공공 분야에서 **AI 판단 근거를 감사 로그로 추출하는 설명 가능성 요건이 규제 순응의 최소 기준선**이 되었으므로, 사후에 XAI를 붙이는 방식은 재개발 비용을 초래한다.",
+    "에이전트 AI 파일럿 프로젝트를 기획할 때, 에이전트 긴급 중단·롤백·행동 범위 제한 메커니즘을 아키텍처 설계 단계에서 명시해야 한다. **허가받지 않은 연속 행동이 비즈니스 사고로 이어지는 경로를 차단하는 셧다운 설계가 에이전트 도입의 선결 조건**이다.",
+    "LLM 운영 비용 KPI를 'API 호출 횟수' 중심에서 **'목표 태스크 성공당 비용'으로 재설계해야** 한다. 소형 모델 조합·저비트 양자화 등 경량화 기법이 성숙해지면서, 대형 LLM 단독 운용은 비용 측면에서 더 이상 기본값이 되지 않는다.",
+    "멀티에이전트 환경을 구축할 때, 에이전트 간 통신 채널에서의 협상 기반 정보 유출 공격과 프롬프트 인젝션을 위협 모델에 명시적으로 포함해야 한다. **내부 에이전트가 외부 서비스 에이전트와 대화하는 접점마다 신뢰 경계와 데이터 공개 범위를 명시적으로 설계**해야 보안 사고를 예방할 수 있다.",
+    "의료·제조 분야 AI 도입 시 도메인 특화 파운데이션 모델의 LoRA 기반 미세조정 경로를 우선 검토해야 한다. 단, **개인정보보호법상 국외 데이터 이전 제한과 망분리 요건이 클라우드 API 기반 도입을 차단하는 경우, 온프레미스 연합학습(Federated Learning) 아키텍처가 현실적 대안**으로 작동할 수 있다."
   ],
   "top_institutions": [
     {
       "name": "ETH",
-      "count": 347
+      "count": 346
     },
     {
       "name": "MIT",
-      "count": 207
+      "count": 204
     },
     {
       "name": "Meta",
@@ -439,7 +439,7 @@
     },
     {
       "name": "AWS",
-      "count": 21
+      "count": 20
     },
     {
       "name": "FAIR",
@@ -481,11 +481,11 @@
   "top_keywords": [
     {
       "keyword": "generative",
-      "count": 63
+      "count": 62
     },
     {
       "keyword": "human",
-      "count": 54
+      "count": 50
     },
     {
       "keyword": "agents",
@@ -497,34 +497,30 @@
     },
     {
       "keyword": "language",
-      "count": 41
-    },
-    {
-      "keyword": "data",
-      "count": 40
+      "count": 39
     },
     {
       "keyword": "agent",
-      "count": 40
+      "count": 39
     },
     {
       "keyword": "governance",
-      "count": 37
+      "count": 38
     },
     {
       "keyword": "agentic",
       "count": 37
     },
     {
+      "keyword": "data",
+      "count": 36
+    },
+    {
       "keyword": "multi",
-      "count": 37
+      "count": 36
     },
     {
       "keyword": "systems",
-      "count": 31
-    },
-    {
-      "keyword": "intelligence",
       "count": 31
     },
     {
@@ -532,19 +528,11 @@
       "count": 30
     },
     {
+      "keyword": "intelligence",
+      "count": 28
+    },
+    {
       "keyword": "review",
-      "count": 29
-    },
-    {
-      "keyword": "aware",
-      "count": 27
-    },
-    {
-      "keyword": "evaluation",
-      "count": 27
-    },
-    {
-      "keyword": "knowledge",
       "count": 27
     },
     {
@@ -556,11 +544,31 @@
       "count": 26
     },
     {
-      "keyword": "context",
+      "keyword": "evaluation",
       "count": 26
+    },
+    {
+      "keyword": "knowledge",
+      "count": 26
+    },
+    {
+      "keyword": "aware",
+      "count": 25
+    },
+    {
+      "keyword": "through",
+      "count": 25
     }
   ],
   "recent_papers": [
+    {
+      "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
+      "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
+      "source": "OpenAlex",
+      "date": "2026-12-18",
+      "summary_ko": "LLM의 뛰어난 역량에도 높은 계산 비용과 에너지 소비가 실제 도입 장벽이 되는 가운데, Small Models의 역할과 활용 가능성을 체계적으로 조사한 기술 연구.",
+      "score": 70
+    },
     {
       "title": "Designing Scalable AI Governance Models for Enterprise Information Systems: A Risk-Aware Approach",
       "url": "https://doi.org/10.68226/91p1n114",
@@ -570,12 +578,12 @@
       "score": 44
     },
     {
-      "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
-      "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
+      "title": "AI Integration in School Principal Leadership: A Comparative Narrative Synthesis of Readiness, Leadership Practices, and Ethical Governance",
+      "url": "https://doi.org/10.65622/ijei.v2i3.413",
       "source": "OpenAlex",
-      "date": "2026-12-18",
-      "summary_ko": "LLM의 뛰어난 역량에도 높은 계산 비용과 에너지 소비가 실제 도입 장벽이 되는 가운데, Small Models의 역할과 활용 가능성을 체계적으로 조사한 기술 연구.",
-      "score": 43
+      "date": "2026-12-19",
+      "summary_ko": "Ria Indrawati, Ikrom Ihlasul Muslimin, Daeng Ayub — [Indonesian Journal of Educational Innovation] Artificial intelligence (AI) is increasingly being considered for school administration and education",
+      "score": 42
     },
     {
       "title": "Governing Artificial Intelligence Under Economic Uncertainty: An Integrated AI Governance and Enterprise Risk Management Framework for Emerging Economies",
@@ -666,22 +674,6 @@
       "score": 41
     },
     {
-      "title": "Linking Skill-Gap Analytics with Career Readiness: A Human-Centered Explainable AI Approach",
-      "url": "https://irjaeh.com/index.php/journal/article/download/2136/1971",
-      "source": "OpenAlex",
-      "date": "2026-12-12",
-      "summary_ko": "Sumit Kumar Verma, Piyush Ranjan Sahay, Md Shabbir — [International Research Journal on Advanced Engineering Hub (IRJAEH)] The changing employment landscape and rapid adoption of artificial intelligen",
-      "score": 41
-    },
-    {
-      "title": "Adapting HR Strategies to Enhance CRM in Aviation: A Qualitative Study on Emerging Technologies Grounded in Socio-Technical Systems Theory",
-      "url": "https://isarder.org/index.php/isarder/article/download/2449/2426/2376",
-      "source": "OpenAlex",
-      "date": "2026-12-19",
-      "summary_ko": "Kağan Cenk Mızrak — [Journal of Business Research - Turk] Purpose –This study aims to explore how Human Resource Management (HRM) strategies can enhance Crew Resource Management (CRM) effectiveness in",
-      "score": 40
-    },
-    {
       "title": "Development of AI-Assisted Academic Ability Test Platform to AnalyzeJunior High Students' Mathematics Abilities",
       "url": "https://doi.org/10.31851/indiktika.v9i1.22632",
       "source": "OpenAlex",
@@ -695,6 +687,14 @@
       "source": "OpenAlex",
       "date": "2026-12-19",
       "summary_ko": "Yong Liao, San-Jin Zeng, Cheng-Gui Xu — [World Journal of Psychiatry] BACKGROUND Attention-deficit/hyperactivity disorder (ADHD) is a common neurodevelopmental disorder among children and adolescents.",
+      "score": 40
+    },
+    {
+      "title": "Adapting HR Strategies to Enhance CRM in Aviation: A Qualitative Study on Emerging Technologies Grounded in Socio-Technical Systems Theory",
+      "url": "https://isarder.org/index.php/isarder/article/download/2449/2426/2376",
+      "source": "OpenAlex",
+      "date": "2026-12-19",
+      "summary_ko": "Kağan Cenk Mızrak — [Journal of Business Research - Turk] Purpose –This study aims to explore how Human Resource Management (HRM) strategies can enhance Crew Resource Management (CRM) effectiveness in",
       "score": 40
     },
     {
@@ -804,6 +804,7 @@
   ],
   "available_periods": {
     "daily": [
+      "2026-12-20",
       "2026-12-19",
       "2026-12-18",
       "2026-12-17",
@@ -862,8 +863,7 @@
       "2026-10-24",
       "2026-10-23",
       "2026-10-22",
-      "2026-10-21",
-      "2026-10-20"
+      "2026-10-21"
     ],
     "weekly": [
       "2026-W51",
