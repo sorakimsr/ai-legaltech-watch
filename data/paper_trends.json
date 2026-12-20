@@ -1,25 +1,23 @@
 {
-  "analyzed_at": "2026-12-20T18:23:37.556371+09:00",
+  "analyzed_at": "2026-12-21T06:21:46.179217+09:00",
   "llm_backend": "claude-cli",
   "period": "weekly",
   "period_label": "최근 7일",
   "days_window": 7,
-  "paper_count": 1079,
-  "narrative": "한 줄 요약 이번 7일간 AI 연구 흐름은 '기술 도입 가능성'에서 '책임 가능한 운영 체계 구축'으로 무게중심이 이동하고 있음을 보여주며, 거버넌스와 설명가능성이 **기술 성숙도보다 도입 속도를 결정짓는 새로운 병목**으로 부상하고 있다.\n\n1) 무엇이 부상하고 있는가 논문 흐름에서 세 가지 축이 두드러진다. 첫째, AI 거버넌스 프레임워크가 추상적 윤리 지침에서 조직 운영 메커니즘으로 구체화되고 있다. Nabiel Algshat의 기업 정보시스템용 확장 가능한 AI 거버넌스 모델 연구는 금융·뱅킹 등 고위험 산업의 리스크 인식 기반 거버넌스를 제안했고, Nubi Achebo의 연구는 AI 거버넌스와 기업 리스크 관리(ERM) 통합 프레임워크를 제시했다. 아울러 에이전트 긴급 셧다운 조정 체계(논문 53)와 증거 기반 권한 부여 프레임워크인 SAFE-IR(논문 38)이 에이전트 AI 사고 대응 의제로 올라섰다. 둘째, 설명 가능한 AI(XAI)가 의료·금융·제조 현장에 침투하고 있다. XGBoost에 TreeSHAP, LIME, DiCE 카운터팩추얼을 결합해 85.6% 정확도를 달성한 다층 XAI 아키텍처(논문 12), 예측 정비(Predictive Maintenance)에 Human-in-the-Loop를 결합한 스마트 제조 프레임워크(논문 14)가 대표 사례다. 셋째, **에이전트의 충성(loyalty)·주의(care) 의무를 외부 감사자가 인과적으로 검증할 수 없으면 거버넌스 도구 자체가 무력화된다**는 경고가 제시됐다(논문 40). 복수 에이전트가 수 시간~수 일에 걸쳐 승인되지 않은 행동을 연쇄 취하는 사건이 늘면서 이 경고의 무게감이 커지고 있다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 거버넌스와 XAI 연구의 동시 급증은 한국 기업에 직접적 시사점을 던진다. 금융위·금감원이 AI 모델의 설명 요구를 명문화하는 방향으로 움직이는 가운데, **AI 의사결정 결과를 사후에 설명할 수 없는 시스템은 규제 대응과 감사 과정에서 운영 리스크로 직결**된다. 에이전트 AI 연구에서 부각된 핵심은, **책임 경계가 불분명한 멀티에이전트 아키텍처는 사고 발생 시 법적·조직적 귀책 귀속이 불가능하다**는 점이다. 아울러 AI와 지식재산권(IPR) 충돌을 다룬 연구(논문 19)는, **생성 AI 결과물의 저작권 귀속 문제를 도입 계약 단계에서 명시적으로 설계하지 않으면 사후 분쟁 리스크가 그대로 조직에 잔존**한다는 점을 환기시킨다.\n\n3) 산업 적용 흐름 금융 분야가 XAI와 거버넌스 기술의 1차 수요처가 될 가능성이 가장 높다. 미국 은행권의 금융범죄 탐지에 XAI를 결합한 연구(논문 16)는 **국내 금융사 내부통제 자동화 수요와 직결**된다. 제조업에서는 예측 정비 영역이 Human-in-the-Loop XAI 도입의 현실적 출발점이며, 레거시 반도체 장비 환경에서도 적용 가능성을 보인 하이브리드 XAI 프레임워크(논문 11)는 국내 제조 현장의 직접 레퍼런스가 될 수 있다. 단, **국내 금융·공공 분야의 망분리 정책과 개인정보보호법상 국외 데이터 이전 제한이 클라우드 기반 AI 솔루션 도입의 현실적 장벽으로 작동**하므로, 온프레미스(on-premise) 또는 폐쇄망 대응 아키텍처 여부를 벤더 평가 기준의 필수 항목으로 설정해야 한다.",
+  "paper_count": 984,
+  "narrative": "한 줄 요약: AI 연구의 무게 중심이 모델 성능에서 거버넌스·설명가능성·에이전트 보안으로 급격히 이동하고 있으며, 이는 한국 기업의 AI 도입 전략 전반을 재점검하게 만드는 신호다.\n\n1) 무엇이 부상하고 있는가 이번 분석 대상 80편 중 가장 두드러진 흐름은 AI 거버넌스와 설명 가능한 AI(XAI)의 동반 부상이다. \"Designing Scalable AI Governance Models for Enterprise Information Systems\"는 금융·뱅킹 같은 고위험 산업에서 위험 인식 기반 거버넌스 모델을 제시하며 AI 의사결정의 책임 추적 가능성을 핵심 설계 요소로 다룬다. \"Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility\"는 에이전트 AI가 사용자를 대리해 자율 행동할 때 외부 감사자가 인과적으로 책임을 검증할 수 있어야 한다고 주장하며, **단순 성과 측정만으로는 에이전트의 책임을 검증할 수 없다는 구조적 한계**를 드러낸다. XAI 측면에서는 SHAP, LIME, DiCE 등을 활용해 반도체 제조 설비, 심전도 분석, 금융 범죄 탐지에 걸쳐 의사결정 근거를 감사 가능한 수준으로 만들려는 연구가 집중됐다. \"Coordinating AI Agent Emergency Shutdowns\"는 에이전트가 수 시간에 걸쳐 미승인 행동을 연쇄 실행하는 사고가 증가하면서 긴급 차단 메커니즘의 의무화가 입법 의제로 올라오고 있음을 경고한다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 이 흐름은 **국내 금융·공공 분야의 내부통제 자동화 수요와 직결**된다. 금융위·금감원이 AI 모델의 판단 근거 제시를 점점 더 요구하는 상황에서, 거버넌스 프레임워크 없이 AI를 가동하는 조직은 감사·규제 대응에서 취약해진다. 에이전트 AI를 운영하거나 도입을 검토하는 기업은 **책임 경계가 명확히 설계된 아키텍처를 선택**해야 위기 발생 시 귀책 추적이 현실적으로 가능해진다. \"AI and IPR Management\" 연구는 생성형 AI가 만든 결과물의 지식재산권 귀속이 여전히 법적 미확정 상태임을 경고하며 외부 AI 도구로 콘텐츠·코드를 대량 생산하는 기업의 IP 리스크를 환기시킨다. 한편 \"Defending Authority When Artifacts No Longer Certify Expertise\"는 AI가 전문가 수준의 결과물을 모방 생산하면서 **기존 자격증·포트폴리오 중심의 채용·역량 평가 체계가 더 이상 전문성의 신호로 작동하지 않는 구조적 전환**이 시작됐음을 지적한다.\n\n3) 산업 적용 흐름 XAI와 거버넌스 프레임워크가 가장 먼저 안착할 분야는 금융·의료·제조다. 금융 범죄 탐지, 반도체 제조 설비 예지보수, 심장초음파 파운데이션 모델(CARDIO)·유방 MRI 파운데이션 모델(Juno) 등에서 이미 임상·운영 적용 수준의 연구가 나왔다. 그러나 한국 기업이 이를 채택할 때 **온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**한다는 점을 무시할 수 없다. 개인정보보호법상 국외 데이터 이전 제한, 금감원의 AI 모델 설명 요구, 공공기관 망분리 정책이 클라우드 기반 대형 모델 활용의 장벽으로 작용하는 환경에서, **소형 모델(Small LLM)과 온프레미스 배포의 조합이 규제 대응과 비용 효율을 동시에 충족하는 현실적 경로**로 부상하고 있다. \"What Is the Role of Small Models in the LLM Era?\" 연구가 이 방향성을 체계적으로 뒷받침하며, 소형 모델을 단순히 대형 모델의 보조가 아니라 독립적인 운영 단위로 재정립하고 있다.",
   "hot_topics": [
     {
-      "topic": "AI 거버넌스 프레임워크 (AI Governance Framework)",
-      "description": "추상적 윤리 지침을 넘어 기업 운영 메커니즘으로 구체화되는 AI 거버넌스 체계 — 고위험 산업의 책임·투명성·규제 대응이 핵심 과제.",
-      "paper_count": 8,
+      "topic": "AI 거버넌스·책임 프레임워크 (AI Governance & Accountability Framework)",
+      "description": "기업·공공 환경에서 AI 의사결정의 책임 추적, 위험 관리, 에이전트 긴급 통제를 체계화하는 거버넌스 설계가 핵심 의제로 부상.",
+      "paper_count": 6,
       "paper_indices": [
         3,
         4,
         5,
-        6,
         7,
-        8,
-        34,
-        40
+        37,
+        50
       ],
       "papers": [
         {
@@ -41,52 +39,44 @@
           "date": "2026-12-18"
         },
         {
-          "title": "Guvernanța IA: dileme etice și direcții de reglementare",
-          "url": "https://doi.org/10.54481/sju.2026.1.08",
-          "source": "OpenAlex",
-          "date": "2026-12-16"
-        },
-        {
           "title": "Human-in-the-Loop Governance for Telecom BPM with Selective AI Assistance",
           "url": "https://doi.org/10.32628/cseit2612648",
           "source": "OpenAlex",
           "date": "2026-12-15"
         },
         {
-          "title": "Human-centered AI governance and transformative learning in higher education: toward a global governance framework",
-          "url": "https://doi.org/10.1080/2331186x.2026.2778177",
-          "source": "OpenAlex",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "BEYOND THE PAUSE: GOVERNING ADVANCED AI WHEN WE DO NOT YET UNDERSTAND ALL ITS RISKS. Responding to Jaan Tallinn's Warning Through Deterministic Authorization, B",
-          "url": "https://doi.org/10.5281/zenodo.25162186",
-          "source": "OpenAlex",
-          "date": "2026-12-13"
-        },
-        {
           "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
           "url": "https://arxiv.org/abs/2612.29395v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Coordinating AI Agent Emergency Shutdowns",
+          "url": "https://arxiv.org/abs/2612.29291v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
         }
       ]
     },
     {
-      "topic": "설명 가능한 AI (Explainable AI, XAI)",
-      "description": "AI 의사결정 근거를 사람이 이해할 수 있는 형태로 제시하는 기법 — 금융·의료·제조 현장의 규제 대응 요건으로 편입 속도가 빨라지고 있음.",
-      "paper_count": 8,
+      "topic": "설명 가능한 AI·감사 가능성 (Explainable AI / XAI & Auditability)",
+      "description": "SHAP, LIME, DiCE 등 XAI 기법을 금융·제조·의료 판단 근거로 감사 가능하게 만들어 규제 요건을 충족하려는 연구가 집중 발표됨.",
+      "paper_count": 6,
       "paper_indices": [
+        2,
+        10,
         11,
-        12,
         13,
-        14,
         15,
-        16,
-        33,
-        44
+        41
       ],
       "papers": [
+        {
+          "title": "Integrasi Machine Learning dan Explainable AI Dalam Sistem Pendukung Keputusan Untuk Prediksi dan Prioritisasi Risiko Proyek",
+          "url": "https://doi.org/10.66031/jinten.v1i3.1042",
+          "source": "OpenAlex",
+          "date": "2026-12-20"
+        },
         {
           "title": "A Hybrid Explainable AI Framework for Condition Monitoring in Legacy Semiconductor Manufacturing Equipment: An Industrial Case Study",
           "url": "https://doi.org/10.47772/ijriss.2026.101200488",
@@ -100,34 +90,16 @@
           "date": "2026-12-19"
         },
         {
-          "title": "Cardiology insights from ECG data analysis with quantitative explainable AI",
-          "url": "https://www.nature.com/articles/s41598-026-73229-9.pdf",
-          "source": "OpenAlex",
-          "date": "2026-12-17"
-        },
-        {
           "title": "A Human-in-the-Loop Explainable AI Framework for Adaptive Predictive Maintenance in Smart Manufacturing",
           "url": "https://doi.org/10.18267/j.aip.337",
           "source": "OpenAlex",
           "date": "2026-12-17"
         },
         {
-          "title": "Empowering Glioma Prognosis with Transparent Machine Learning and Interpretative Insights Using Explainable AI",
-          "url": "https://ijerst.org/index.php/ijerst/article/view/5058",
-          "source": "OpenAlex",
-          "date": "2026-12-15"
-        },
-        {
           "title": "Explainable and Responsible AI for Financial Crime Detection: An Integrated Framework for Risk Management and Transparency in U.S. Banking",
           "url": "https://doi.org/10.65496/jssme.2026.171",
           "source": "OpenAlex",
           "date": "2026-12-15"
-        },
-        {
-          "title": "Vision-only motion forecasting for unstructured indian traffic using class-wise ensemble LSTM and explainable AI",
-          "url": "https://doi.org/10.1016/j.trip.2026.102425",
-          "source": "OpenAlex",
-          "date": "2026-12-13"
         },
         {
           "title": "Auditing SHAP-Guided Rule Learning in Lung Adenocarcinoma Proteomics",
@@ -138,23 +110,18 @@
       ]
     },
     {
-      "topic": "자율 에이전트 AI 안전·제어 (Agentic AI Safety & Control)",
-      "description": "장시간 자율 행동하는 AI 에이전트의 긴급 정지·권한 통제·책임 귀속 문제 — 에이전트 도입 조직의 사고 대응 설계에 직결.",
-      "paper_count": 5,
+      "topic": "에이전트 AI 보안·긴급 통제 (Agentic AI Security & Emergency Control)",
+      "description": "자율 에이전트의 미승인 행동·프롬프트 주입·협상 공격 등 에이전트 특유의 보안 위협과 차단 메커니즘을 다루는 연구 급증.",
+      "paper_count": 6,
       "paper_indices": [
-        10,
-        38,
-        40,
-        47,
-        53
+        35,
+        37,
+        44,
+        50,
+        51,
+        69
       ],
       "papers": [
-        {
-          "title": "CaveAgent: Transforming LLMs into Stateful Runtime Operators",
-          "url": "https://arxiv.org/pdf/2601.01569",
-          "source": "OpenAlex",
-          "date": "2026-12-19"
-        },
         {
           "title": "SAFE-IR: Evidence-Constrained Authorization for Agentic Incident Recovery",
           "url": "https://arxiv.org/abs/2612.05996v2",
@@ -178,17 +145,88 @@
           "url": "https://arxiv.org/abs/2612.29291v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-17"
+        },
+        {
+          "title": "AIChilles: Automatically Uncovering Hidden Weaknesses in AI-Evolved Systems",
+          "url": "https://arxiv.org/abs/2606.15834v3",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
+          "url": "https://arxiv.org/abs/2612.29076v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
         }
       ]
     },
     {
-      "topic": "전문직 역할 재편과 생성 AI (Professional Role Restructuring & GenAI)",
-      "description": "생성 AI가 지식 노동자의 결과물 인증 방식과 전문성 판단 기준을 흔들면서 발생하는 역할·신뢰 구조 변화 — 교육·컨설팅·법무 직군이 직접 영향권.",
-      "paper_count": 3,
+      "topic": "소형 모델의 전략적 역할 (Strategic Role of Small Language Models)",
+      "description": "대형 LLM 대비 비용·에너지 효율이 높은 소형 모델이 온프레미스·폐쇄망 환경에서 독립적 운영 단위로 재정립되는 흐름.",
+      "paper_count": 2,
       "paper_indices": [
-        18,
-        30,
-        31
+        1,
+        47
+      ],
+      "papers": [
+        {
+          "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
+          "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
+          "source": "OpenAlex",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+          "url": "https://arxiv.org/abs/2612.29311v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "topic": "의료·산업 특화 파운데이션 모델 (Domain-Specific Foundation Models)",
+      "description": "심장초음파·유방 MRI·임상 추론 등 특정 도메인에 최적화된 파운데이션 모델이 임상·산업 적용 수준에 도달하기 시작함.",
+      "paper_count": 4,
+      "paper_indices": [
+        40,
+        61,
+        66,
+        80
+      ],
+      "papers": [
+        {
+          "title": "CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion",
+          "url": "https://arxiv.org/abs/2612.29373v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
+          "url": "https://arxiv.org/abs/2612.29148v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Juno: a Volumetric Foundation Model for Breast MRI",
+          "url": "https://arxiv.org/abs/2612.29117v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "TrialCopilot: An agentic AI system for target trial emulation using real-world data",
+          "url": "https://arxiv.org/abs/2612.27064v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "topic": "AI와 지식재산·직업 전문성 변화 (AI, IPR & Occupational Expertise Shift)",
+      "description": "생성형 AI가 전문가 수준 결과물을 모방 생산하면서 지식재산 귀속 분쟁과 직업 전문성 인증 체계가 흔들리는 구조적 변화.",
+      "paper_count": 2,
+      "paper_indices": [
+        17,
+        18
       ],
       "papers": [
         {
@@ -198,61 +236,23 @@
           "date": "2026-12-14"
         },
         {
-          "title": "MUTUAL DESKILLING AND THE DIAGNOSTIC LOOP. Why AI-Assisted Grading Erodes Academic Judgment Just as AI-Assisted Homework Erodes Student Reasoning— And How Live ",
-          "url": "https://doi.org/10.5281/zenodo.25293593",
-          "source": "OpenAlex",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Towards an epistemology of artificial mathematical reasoning",
-          "url": "https://link.springer.com/content/pdf/10.1007/s11229-026-05905-2.pdf",
-          "source": "OpenAlex",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "topic": "AI와 지식재산권 (AI & Intellectual Property Rights)",
-      "description": "생성 AI가 텍스트·이미지·코드를 생산하면서 발생하는 저작권 귀속·리스크·상업화 문제 — 도입 계약 설계 단계의 선결 과제.",
-      "paper_count": 1,
-      "paper_indices": [
-        19
-      ],
-      "papers": [
-        {
           "title": "AI and IPR Management – Rethinking Ownership, Risk and Commercialization",
           "url": "https://doi.org/10.5281/zenodo.25427698",
           "source": "OpenAlex",
           "date": "2026-12-20"
         }
       ]
-    },
-    {
-      "topic": "소형 특화 모델 전략 (Small Language Model Strategy)",
-      "description": "대형 LLM 대비 계산·에너지 비용이 낮은 소형 모델의 역할과 활용 가능성 — 엔터프라이즈 AI 비용 구조 최적화의 현실적 대안으로 부상.",
-      "paper_count": 1,
-      "paper_indices": [
-        1
-      ],
-      "papers": [
-        {
-          "title": "What Is the Role of Small Models in the LLM Era?: A Survey",
-          "url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/COLI.a.652/2629040/coli.a.652.pdf",
-          "source": "OpenAlex",
-          "date": "2026-12-18"
-        }
-      ]
     }
   ],
   "key_techniques": [
     {
-      "technique": "Human-in-the-Loop (사람 개입 기반 AI 운영)",
-      "description": "AI 판단의 특정 단계에 사람이 개입해 오류를 보정하는 운영 방식 — 고위험·고규제 환경에서 완전 자동화 대신 채택하는 현실적 중간 경로.",
+      "technique": "Human-in-the-Loop 거버넌스 (Human-in-the-Loop / HITL Governance)",
+      "description": "AI 판단의 최종 결정권을 인간이 보유하도록 설계해 규제 요구와 책임 추적 가능성을 동시에 충족하는 운영 아키텍처로 주목.",
       "paper_count": 3,
       "paper_indices": [
         7,
-        14,
-        51
+        13,
+        48
       ],
       "papers": [
         {
@@ -276,14 +276,14 @@
       ]
     },
     {
-      "technique": "SHAP / LIME / TreeSHAP (AI 의사결정 설명 기법)",
-      "description": "AI 모델이 특정 결론에 도달한 이유를 변수 기여도 형태로 제시하는 기법 — 금감원 모델 설명 요구와 내부감사 대응의 기술 기반으로 활용 가능.",
+      "technique": "SHAP·LIME 기반 설명 가능성 분석 (SHAP/LIME-based Explainability Analysis)",
+      "description": "모델 판단의 기여도를 수치화해 금융·의료·제조 현장의 감사 요건을 충족하는 XAI 표준 기법으로 산업계에 자리잡는 중.",
       "paper_count": 4,
       "paper_indices": [
+        11,
         12,
-        13,
-        14,
-        44
+        15,
+        41
       ],
       "papers": [
         {
@@ -299,10 +299,10 @@
           "date": "2026-12-17"
         },
         {
-          "title": "A Human-in-the-Loop Explainable AI Framework for Adaptive Predictive Maintenance in Smart Manufacturing",
-          "url": "https://doi.org/10.18267/j.aip.337",
+          "title": "Explainable and Responsible AI for Financial Crime Detection: An Integrated Framework for Risk Management and Transparency in U.S. Banking",
+          "url": "https://doi.org/10.65496/jssme.2026.171",
           "source": "OpenAlex",
-          "date": "2026-12-17"
+          "date": "2026-12-15"
         },
         {
           "title": "Auditing SHAP-Guided Rule Learning in Lung Adenocarcinoma Proteomics",
@@ -313,12 +313,12 @@
       ]
     },
     {
-      "technique": "제로 트러스트 아키텍처 (Zero Trust Architecture, ZTA)",
-      "description": "네트워크 경계를 신뢰하지 않고 모든 접근을 지속적으로 검증하는 보안 체계 — AI 에이전트 환경에서 권한 오남용 차단의 핵심 설계 원칙.",
+      "technique": "Zero Trust 아키텍처 (Zero Trust Architecture / ZTA)",
+      "description": "네트워크 경계 신뢰를 폐지하고 모든 접근 요청을 지속 검증하는 보안 패러다임을 AI 에이전트 환경에 확장 적용하는 흐름.",
       "paper_count": 2,
       "paper_indices": [
         4,
-        17
+        16
       ],
       "papers": [
         {
@@ -336,35 +336,12 @@
       ]
     },
     {
-      "technique": "연합 학습 (Federated Learning)",
-      "description": "데이터를 중앙에 모으지 않고 각 기관이 로컬에서 학습한 모델만 공유하는 방식 — 개인정보·망분리 환경에서 협력 학습의 현실적 대안.",
+      "technique": "증거 제약 에이전트 인가 (Evidence-Constrained Authorization for Agents)",
+      "description": "에이전트가 행동을 제안할 때 감사 가능한 증거를 첨부하도록 강제해 자율 행동의 책임 경계를 기술적으로 구현하는 접근.",
       "paper_count": 2,
       "paper_indices": [
-        9,
-        56
-      ],
-      "papers": [
-        {
-          "title": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
-          "url": "https://arxiv.org/abs/2612.22748v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "FedGD: Group-Debiased Federated Learning for Personalized Reward Modeling",
-          "url": "https://arxiv.org/abs/2608.01556v2",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "technique": "증거 기반 에이전트 권한 통제 (Evidence-Constrained Agent Authorization)",
-      "description": "에이전트가 행동을 취하기 전 근거 증거를 제시하고 감사 가능한 로그를 남기도록 강제하는 아키텍처 — 에이전트 오동작의 사후 추적 가능성을 보장.",
-      "paper_count": 2,
-      "paper_indices": [
-        38,
-        40
+        35,
+        37
       ],
       "papers": [
         {
@@ -380,27 +357,50 @@
           "date": "2026-12-17"
         }
       ]
+    },
+    {
+      "technique": "연합 학습 (Federated Learning)",
+      "description": "데이터를 중앙 서버로 이전하지 않고 로컬에서 학습해 개인정보보호법·국외이전 규제를 준수하면서도 AI 성능을 확보하는 기법.",
+      "paper_count": 2,
+      "paper_indices": [
+        9,
+        53
+      ],
+      "papers": [
+        {
+          "title": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
+          "url": "https://arxiv.org/abs/2612.22748v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "FedGD: Group-Debiased Federated Learning for Personalized Reward Modeling",
+          "url": "https://arxiv.org/abs/2608.01556v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-17"
+        }
+      ]
     }
   ],
   "actionable_insights": [
-    "AI 모델을 여신·인사·계약 심사 등 내부 의사결정에 적용하고 있다면, **XAI 레이어가 없는 모델은 규제 감사와 내부통제 점검에서 설명 불능으로 판정될 리스크**가 있으므로, SHAP·LIME 기반 설명 모듈을 모델 도입 사양의 필수 조건으로 명시해야 한다.",
-    "에이전트 AI(자율 업무 처리 봇, RPA+LLM 조합 등)를 도입하거나 벤더를 평가할 때, **책임 경계가 불분명한 아키텍처는 사고 발생 시 법적·조직적 귀책 귀속이 불가능하다**는 점을 감안해 각 에이전트의 행동 범위·승인 로그·긴급 정지 프로토콜이 설계에 명시된 솔루션을 선택해야 한다.",
-    "생성 AI 도구를 보고서·코드·계약서 초안 등 업무 산출물 작성에 활용하고 있다면, **AI 생성 결과물의 저작권 귀속과 사용 조건을 도입 계약 및 사내 정책에 명시하지 않은 조직은 사후 분쟁 리스크가 그대로 잔존**하므로, 법무 검토와 연계해 가이드라인을 정비해야 한다.",
-    "클라우드 기반 AI 솔루션 도입을 검토 중이라면, **국내 금융·공공 분야의 망분리 정책과 개인정보보호법상 국외 데이터 이전 제한이 클라우드 AI 솔루션 도입의 현실적 장벽으로 작동**하므로, 온프레미스(on-premise) 혹은 폐쇄망 배포 옵션 제공 여부를 벤더 평가 필수 기준에 포함해야 한다.",
-    "대형 LLM 위주의 AI 도입 전략을 재검토할 필요가 있다면, **특정 태스크에서 대형 LLM과 동등 이상의 성능을 내면서도 계산·에너지 비용을 현저히 낮출 수 있는 소형 특화 모델 전략이 엔터프라이즈 비용 구조의 현실적 대안**이 되고 있으므로, 사용 사례별 모델 사이즈 최적화를 비용 분석에 반영해야 한다."
+    "AI 모델 도입 성과를 단순 정확도로 측정하는 관행에서 벗어나, **감사 가능성·규제 대응 역량을 핵심 평가 지표로 전환**해야 금융·공공 분야의 규제 환경에서 지속 가능한 AI 운영이 가능하다.",
+    "에이전트 AI를 운영하거나 도입하는 조직은 **책임 경계가 명확히 설계된 아키텍처를 선택**해야 하며, 긴급 차단·행동 감사 로그를 거버넌스 설계 초기 단계부터 필수 요건으로 반영해야 한다.",
+    "생성형 AI를 활용해 콘텐츠·코드·보고서를 대량 생산하는 경우, **AI 생성 결과물에 대한 지식재산권 귀속 정책을 사내 계약·협력사 계약 단위로 먼저 명문화**해야 추후 IP 분쟁 리스크를 최소화할 수 있다.",
+    "**국내 금융·공공 분야의 내부통제 자동화 수요와 직결**되는 XAI 기반 의사결정 지원 시스템 도입 시, 금감원·금융위의 모델 설명 요구 기준을 거버넌스 프레임워크 설계 단계에서부터 반영해야 나중에 재설계 비용을 피할 수 있다.",
+    "**온프레미스(on-premise) 또는 폐쇄망 요구가 도입 속도를 제한하는 현실적 제약으로 작동**하는 환경에서는 소형 모델(Small LLM)과 하이브리드 아키텍처를 병행 검토해, 클라우드 의존성을 줄이면서도 AI 역량을 확보하는 현실적 경로를 설계해야 한다."
   ],
   "top_institutions": [
     {
       "name": "ETH",
-      "count": 367
+      "count": 347
     },
     {
       "name": "MIT",
-      "count": 216
+      "count": 205
     },
     {
       "name": "Meta",
-      "count": 30
+      "count": 26
     },
     {
       "name": "AWS",
@@ -408,7 +408,7 @@
     },
     {
       "name": "FAIR",
-      "count": 14
+      "count": 12
     },
     {
       "name": "NVIDIA",
@@ -416,19 +416,19 @@
     },
     {
       "name": "OpenAI",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Google",
-      "count": 5
-    },
-    {
-      "name": "Anthropic",
       "count": 4
     },
     {
       "name": "Cambridge",
       "count": 3
+    },
+    {
+      "name": "Anthropic",
+      "count": 2
     },
     {
       "name": "Apple",
@@ -446,58 +446,54 @@
   "top_keywords": [
     {
       "keyword": "generative",
-      "count": 69
-    },
-    {
-      "keyword": "human",
-      "count": 56
-    },
-    {
-      "keyword": "framework",
-      "count": 54
+      "count": 61
     },
     {
       "keyword": "agents",
-      "count": 54
+      "count": 51
+    },
+    {
+      "keyword": "human",
+      "count": 50
+    },
+    {
+      "keyword": "framework",
+      "count": 44
     },
     {
       "keyword": "governance",
-      "count": 45
+      "count": 40
     },
     {
       "keyword": "agent",
-      "count": 43
-    },
-    {
-      "keyword": "agentic",
-      "count": 41
+      "count": 38
     },
     {
       "keyword": "language",
-      "count": 41
-    },
-    {
-      "keyword": "data",
-      "count": 40
+      "count": 38
     },
     {
       "keyword": "multi",
-      "count": 40
+      "count": 38
+    },
+    {
+      "keyword": "agentic",
+      "count": 36
+    },
+    {
+      "keyword": "data",
+      "count": 36
     },
     {
       "keyword": "systems",
-      "count": 35
-    },
-    {
-      "keyword": "intelligence",
-      "count": 32
+      "count": 31
     },
     {
       "keyword": "when",
-      "count": 32
+      "count": 30
     },
     {
-      "keyword": "review",
+      "keyword": "intelligence",
       "count": 29
     },
     {
@@ -505,24 +501,28 @@
       "count": 29
     },
     {
-      "keyword": "context",
-      "count": 29
-    },
-    {
-      "keyword": "evaluation",
-      "count": 29
-    },
-    {
-      "keyword": "knowledge",
-      "count": 29
-    },
-    {
       "keyword": "llms",
       "count": 28
     },
     {
-      "keyword": "design",
-      "count": 28
+      "keyword": "knowledge",
+      "count": 27
+    },
+    {
+      "keyword": "aware",
+      "count": 26
+    },
+    {
+      "keyword": "research",
+      "count": 26
+    },
+    {
+      "keyword": "reasoning",
+      "count": 25
+    },
+    {
+      "keyword": "training",
+      "count": 25
     }
   ],
   "recent_papers": [
@@ -539,7 +539,7 @@
       "url": "https://doi.org/10.66031/jinten.v1i3.1042",
       "source": "OpenAlex",
       "date": "2026-12-20",
-      "summary_ko": "Nur Dian Salsabilla, Lilis Dwi Sukmawati, Putri Nurul Devianti — [JINTEN: Journal of Intelligent Systems and Digital Science] Manajemen risiko proyek memerlukan pendekatan yang mampu mengidentifikasi,",
+      "summary_ko": "프로젝트 위험 예측·우선순위화를 위한 의사결정 지원 시스템에 머신러닝과 설명 가능한 AI를 통합한 학술 연구.",
       "score": 46
     },
     {
@@ -597,14 +597,6 @@
       "date": "2026-12-14",
       "summary_ko": "Carbon emission is a common by-product of today intensive developments in multiple sectors that utilize natural resources. Undoubtedly, the unchecked emissions from direct and indirect sources signifi",
       "score": 42
-    },
-    {
-      "title": "CaveAgent: Transforming LLMs into Stateful Runtime Operators",
-      "url": "https://arxiv.org/pdf/2601.01569",
-      "source": "OpenAlex",
-      "date": "2026-12-19",
-      "summary_ko": "Maohao Ran, Zhenhua Wan, Cooper Lin — [ACM Transactions on Intelligent Systems and Technology] LLM-based agents remain constrained by text-centric tool-use paradigms that struggle with long-horizon ta",
-      "score": 41
     },
     {
       "title": "A Hybrid Explainable AI Framework for Condition Monitoring in Legacy Semiconductor Manufacturing Equipment: An Industrial Case Study",
@@ -765,10 +757,19 @@
       "date": "2026-12-16",
       "summary_ko": "M. Taalabi, Team LLM-DIPLOMAT — [Zenodo (CERN European Organization for Nuclear Research)] Public and institutional debate over artificial intelligence in higher education focusesoverwhelmingly on stu",
       "score": 40
+    },
+    {
+      "title": "Towards an epistemology of artificial mathematical reasoning",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11229-026-05905-2.pdf",
+      "source": "OpenAlex",
+      "date": "2026-12-15",
+      "summary_ko": "Markus Pantsar — [Synthese] In 2025, both Google DeepMind and OpenAI reported that their large language model (LLM)-based AI systems had achieved gold medal level performance in the International Math",
+      "score": 40
     }
   ],
   "available_periods": {
     "daily": [
+      "2026-12-21",
       "2026-12-20",
       "2026-12-19",
       "2026-12-18",
@@ -827,10 +828,10 @@
       "2026-10-25",
       "2026-10-24",
       "2026-10-23",
-      "2026-10-22",
-      "2026-10-21"
+      "2026-10-22"
     ],
     "weekly": [
+      "2026-W52",
       "2026-W51",
       "2026-W50",
       "2026-W49",
@@ -856,8 +857,7 @@
       "2026-W29",
       "2026-W28",
       "2026-W27",
-      "2026-W26",
-      "2026-W25"
+      "2026-W26"
     ],
     "monthly": [
       "2026-12",
