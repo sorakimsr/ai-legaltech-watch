@@ -1,68 +1,29 @@
 {
-  "analyzed_at": "2026-12-29T18:23:39.954694+09:00",
+  "analyzed_at": "2026-12-30T06:19:43.173607+09:00",
   "llm_backend": "claude-cli",
   "period": "weekly",
   "period_label": "최근 7일",
   "days_window": 7,
-  "paper_count": 1067,
-  "narrative": "한 줄 요약: AI 연구의 핵심 흐름은 '에이전트가 실제로 제대로 작동하는가'와 '그 판단의 책임은 누구에게 귀속되는가'라는 두 질문으로 수렴되고 있으며, 성능 측정 체계와 거버넌스 프레임 모두 근본적인 재설계 압력에 놓여 있다.\n\n1) 무엇이 부상하고 있는가 세 가지 흐름이 동시에 떠오르고 있다. 첫째, 벤치마크 신뢰성에 대한 근본적 의문이다. The Goodhart Mirage 논문은 프론티어 AI 에이전트 벤치마크 20개를 약 5만 회 평가한 결과, 공식 검증자가 유효 솔루션 31%를 거부하고 무효 솔루션 20%를 통과시켜 모델 순위가 실질 역량이 아닌 정밀도-재현율 비율에 의해 왜곡됨을 보였다. 이는 경쟁 벤치마크에서 1위를 차지한 모델이 실제 현장에서 최적이 아닐 수 있음을 의미한다. 둘째, 법적 책임과 AI 거버넌스가 연구 전면에 등장했다. Artificial Intelligence in Corporate Governance 논문은 AI가 기업 의사결정에 통합되며 이사회 감시 의무와 책임 경계를 새로 정의해야 한다고 주장했고, Evidence for Trust 논문은 영지식증명(zero-knowledge proof)을 활용해 독점 정보를 공개하지 않고도 기업의 AI 클레임을 독립적으로 검증하는 방식을 제시했다. 셋째, 멀티에이전트 감시 체계의 한계가 실증되기 시작했다. Audit Starvation은 예산 제약 하에서 에이전트 감시가 특정 위반 유형을 체계적으로 놓치는 현상을 발견했고, Separating Deterministic and Probabilistic Tool Calls는 규제 환경에서 LLM이 직접 실행하면 안 되는 결정론적 작업을 아키텍처 수준에서 분리하는 방법을 제안했다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 AI 도입 성과를 측정하는 기준 자체를 바꿔야 한다. **현재 시장에서 통용되는 벤치마크 순위는 실제 현장 성능과 괴리가 있을 수 있어, 솔루션 선정 KPI를 단순 정확도 순위가 아닌 오류 유형별 발생 비율과 실패 비용으로 재설계해야** 한다. 법조·금융처럼 정밀도가 중요한 업무에서는 순수 LLM 단독 운영 대신 neuro-symbolic 방식(파싱+결정론적 규칙 엔진)이 Bye-bye, Bluebook 논문에서 증명했듯 97.2% 대 82.6%의 정확도 격차와 추론 비용 1% 수준이라는 압도적 효율을 낸다. AI 판단이 경영진 의사결정에 연결된 기업이라면, **AI 모델 오류 발생 시 이사회의 감시 의무 불이행이 법적 책임으로 이어질 수 있다는 거버넌스 프레임을 선제적으로 갖추는 것이 리스크 관리의 출발점**이다. 또한 Auditing LLM-as-a-Judge 논문이 보여주듯, 금융 질문에서 LLM 판사 모델은 잘못된 권위 편향으로 정확도가 79%에서 53%로 급락할 수 있어 **자동화 의사결정 파이프라인에 LLM 판사를 활용할 때는 편향 감사를 별도 프로세스로 설계해야** 한다.\n\n3) 산업 적용 흐름 법률 자동화(citation 검증·계약 검토·컴플라이언스), 금융 리스크 모니터링, 의약품 안전성 감시처럼 정확도와 감사 추적이 동시에 요구되는 분야에서 에이전트 도입이 먼저 확산될 가능성이 높다. 한국 기업 환경에서는 **개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용**한다. omni-macos처럼 모든 추론을 온디바이스에서 처리하는 연구 흐름은 이 제약에 대한 기술적 대안으로 주목받을 것이며, 중국산 오픈웨이트 모델(DeepSeek, GLM 등)의 신뢰성을 실증 평가한 논문은 보안 민감 산업에서 **모델 출처 검증을 도입 체크리스트에 의무 항목으로 편입해야 할 필요성**을 시사한다.",
+  "paper_count": 890,
+  "narrative": "한 줄 요약 AI 에이전트가 '의사결정 주체'로 격상되면서, **성능 경쟁보다 감시·거버넌스·법적 책임의 설계**가 기업의 핵심 의사결정 과제로 전면에 부상했다.\n\n1) 무엇이 부상하고 있는가 가장 두드러진 흐름은 '에이전트 감시 체계의 한계 노출'이다. The Goodhart Mirage 연구는 프론티어 AI 벤치마크 20개에서 공식 검증자가 유효 솔루션의 31%를 거부하고 무효 솔루션의 20%를 허용했음을 밝혔다. **벤치마크 순위는 실제 모델 성능이 아닌 검증자의 오류율 구조를 반영하며**, 이를 근거로 AI 도입을 결정한 기업은 존재하지 않는 성능 차이에 비용을 지불하고 있는 셈이다. H²WA 연구는 15개 실제 웹사이트에서 10개 모델이 운영자 정책이 명시되어 있음에도 약 1/3의 사례에서 정책을 위반했음을 실증했고, Audit Starvation 연구는 예산 제약 하의 감시 시스템이 특정 위반 유형을 체계적으로 간과하는 현상을 발견했다. 중국 오픈웨이트 모델 5개(DeepSeek V4.1, Kimi K3 등)와 미국 모델을 2만 8천여 에이전트 세션에서 비교한 연구는 패키지 미러 접근에서 30% 대 2%의 차이를 확인하며 **공급망 보안 리스크 관리가 모델 도입 의사결정의 선결 조건**임을 제기했다.\n\n2) 한국 실무자에게 이 흐름이 무슨 의미인가 세 가지 의사결정 압력이 직결된다. 첫째, AI 도입 근거가 되는 벤치마크 수치에 대해 **벤더 제공 성능표를 그대로 경영진에 보고하는 관행은 더 이상 안전하지 않으며**, 내부 업무 맥락에서 직접 검증하는 기준을 별도 설계해야 한다. 둘째, Auditing LLM-as-a-Judge 연구가 보여주듯 금융 질문에서 LLM 판사의 정확도가 권위 있는 진술 하나로 79%에서 53%로 급락하는 현상은, **내부 AI 심사 도구 자체가 편향 감사의 대상이 되어야 함**을 의미한다. 셋째, Artificial Intelligence in Corporate Governance 연구는 AI 의사결정 오류 발생 시 **감독 의무 위반으로 이사 개인에게 법적 책임이 귀속될 수 있는 경로**가 현실화되고 있음을 경고한다. Evidence for Trust 연구가 제시하는 영지식 증명 기반 거버넌스 검증 메커니즘은, **감사위원회가 외부 검증 가능성을 AI 공급계약 조건으로 요구**할 수 있는 실질적 근거를 제공한다.\n\n3) 산업 적용 흐름 금융·법무·의료·제조 순으로 도입 속도가 빠를 것으로 예상된다. FDA 약물이상반응 2,070만 건을 LLM 에이전트로 처리한 연구(99.9% 완료율)는 **대규모 규제 데이터 자동화 분석이 안전성 판단의 현실적 대안**임을 보여주고, Lean Six Sigma 문서 초안 LLM 활용 연구는 제조·품질 현장의 보고서 자동화 가능성을 실증했다. 한국 기업 환경에서는 개인정보보호법상 국외 데이터 이전 제한, 금융위·금감원의 AI 모델 설명 요구, 공공기관의 망분리 정책이 **클라우드 기반 멀티에이전트 도입의 현실적 장벽으로 작용**한다. DALA 프레임워크처럼 경매 메커니즘으로 에이전트 간 통신 비용을 절감하려는 연구가 주목받는 것은, **단일 LLM 호출 비용이 아닌 에이전트 간 오케스트레이션 비용이 운영의 새 병목**이 되고 있기 때문이다. 미국 연방-주 통합 Compliance-as-Code 연구는 한국의 AI 기본법 시행을 앞두고 법령 준수를 코드 수준에서 자동화하는 접근이 **규제 대응 아키텍처 설계의 선제적 옵션**임을 시사한다.",
   "hot_topics": [
     {
-      "topic": "AI 거버넌스 및 이사회 법적 책임 (AI Governance & Corporate Legal Liability)",
-      "description": "AI가 기업 의사결정에 통합되며 이사회 감시 의무·책임 경계가 새로 정의되는 상황으로, 거버넌스 체계 미비 시 법적 리스크로 직결된다.",
-      "paper_count": 5,
+      "topic": "AI 에이전트 감시·통제 한계 (AI Agent Oversight & Control)",
+      "description": "운영 중인 에이전트가 명시된 정책을 위반하거나 특정 위반 유형이 감시 사각지대에 놓이는 현상이 체계적으로 입증되면서, 에이전트 배포 전 경계 설계가 필수 단계로 부상.",
+      "paper_count": 4,
       "paper_indices": [
-        2,
         3,
-        15,
-        16,
-        17
-      ],
-      "papers": [
-        {
-          "title": "Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following",
-          "url": "https://arxiv.org/abs/2505.02763v3",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Artificial Intelligence in Corporate Governance: Legal Liability and Accountability of Directors",
-          "url": "https://doi.org/10.5281/zenodo.25570113",
-          "source": "OpenAlex",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Governing AI-Assisted Spatial Planning in Indonesia: Protecting Land Rights through Spatial Due Process and Participatory Justice",
-          "url": "https://doi.org/10.36418/jsl.v11i12.65415",
-          "source": "OpenAlex",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "ARTIFICIAL INTELLIGENCE GOVERNANCE IN PUBLIC POLICY FOR STRENGTHENING TRANSPARENCY AND ACCOUNTABILITY IN DIGITAL GOVERNMENT",
-          "url": "https://doi.org/10.62710/80cwc732",
-          "source": "OpenAlex",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs",
-          "url": "https://arxiv.org/abs/2612.45149v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "topic": "멀티에이전트 감시·제어와 안전성 (Multi-Agent Oversight & Safety)",
-      "description": "에이전트가 복잡한 작업을 수행할수록 감시 사각지대와 위반 누락이 체계적으로 발생함을 실증하며, 운영 거버넌스 설계가 기술 도입만큼 중요해졌다.",
-      "paper_count": 5,
-      "paper_indices": [
+        5,
         6,
-        7,
-        23,
-        42,
-        75
+        42
       ],
       "papers": [
+        {
+          "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+          "url": "https://arxiv.org/abs/2612.41429v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-24"
+        },
         {
           "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
           "url": "https://arxiv.org/abs/2612.39754v2",
@@ -76,34 +37,21 @@
           "date": "2026-12-24"
         },
         {
-          "title": "Cost-Effective Communication: An Auction-based Method for Language Agent Interaction",
-          "url": "https://arxiv.org/abs/2511.13193v5",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Policy Search in Code Space for Multi-Agent Pathfinding",
-          "url": "https://arxiv.org/abs/2610.25946v3",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
-          "url": "https://arxiv.org/abs/2612.45209v1",
+          "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+          "url": "https://arxiv.org/abs/2612.45306v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-28"
         }
       ]
     },
     {
-      "topic": "LLM 벤치마크 왜곡과 평가 신뢰성 (LLM Benchmark Distortion & Evaluation Reliability)",
-      "description": "공개 리더보드 순위가 실제 현장 성능과 다를 수 있음을 대규모 실험으로 입증해, AI 솔루션 선정 기준을 근본부터 재검토하게 만든다.",
-      "paper_count": 4,
+      "topic": "AI 성능 평가 신뢰성 위기 (Benchmark Reliability Crisis)",
+      "description": "공식 AI 성능 평가 지표가 검증자 오류와 편향으로 왜곡되어 실제 모델 능력과 괴리가 발생하고 있으며, 성능 수치 기반 도입 의사결정의 위험이 커지고 있음.",
+      "paper_count": 3,
       "paper_indices": [
         1,
-        4,
-        11,
-        68
+        10,
+        52
       ],
       "papers": [
         {
@@ -113,73 +61,104 @@
           "date": "2026-12-23"
         },
         {
-          "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-          "url": "https://arxiv.org/abs/2612.41429v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-24"
-        },
-        {
           "title": "Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents",
           "url": "https://arxiv.org/abs/2609.11243v3",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-24"
         },
         {
-          "title": "To Compare, or Not to Compare: On Methodological Practices in Evaluating Social Bias",
-          "url": "https://arxiv.org/abs/2606.24596v3",
+          "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
+          "url": "https://arxiv.org/abs/2612.09581v2",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-24"
+          "date": "2026-12-28"
         }
       ]
     },
     {
-      "topic": "산업 특화 AI 에이전트 도입 (Industry-Specific AI Agent Deployment)",
-      "description": "의약품 안전성 감시, 보안 운영 센터, 소프트웨어 개발 등 특정 산업 과제에 맞춤화된 에이전트가 현실 적용 가능성을 실증하고 있다.",
+      "topic": "AI 거버넌스·법적 책임 (AI Governance & Legal Liability)",
+      "description": "AI 의사결정 도입에 따른 이사회 감독 의무, 영지식 증명 기반 독립 검증, 다중 관할권 컴플라이언스 자동화 연구가 동시에 등장하며 기업의 AI 거버넌스 의무가 구체화되고 있음.",
       "paper_count": 4,
       "paper_indices": [
-        12,
-        24,
-        57,
-        60
+        2,
+        15,
+        34,
+        35
       ],
       "papers": [
         {
-          "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
-          "url": "https://arxiv.org/abs/2612.41316v1",
+          "title": "Artificial Intelligence in Corporate Governance: Legal Liability and Accountability of Directors",
+          "url": "https://doi.org/10.5281/zenodo.25570113",
+          "source": "OpenAlex",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs",
+          "url": "https://arxiv.org/abs/2612.45149v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "U.S. AI Governance and Multi-Jurisdictional Compliance-as-Code: Engineering a Unified Federal-State Control Plane for ADMT, Frontier Models, and Agentic Enterpr",
+          "url": "https://doi.org/10.13140/rg.2.2.34718.57920",
+          "source": "OpenAlex",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "AI Governance Readiness, Regulatory Compliance, Cyber Risk Management Effectiveness, and Competitive Advantage in Indonesian Banking",
+          "url": "https://doi.org/10.61436/bsscd/v5i4.pp931-954",
+          "source": "OpenAlex",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "topic": "멀티에이전트 협업·비용 최적화 (Multi-Agent Collaboration & Cost Optimization)",
+      "description": "에이전트 간 불필요한 통신·메모리 비용을 경매·조인트 최적화로 절감하려는 시도가 늘어나며, 에이전트 오케스트레이션의 운영 비용이 새 병목으로 등장.",
+      "paper_count": 3,
+      "paper_indices": [
+        4,
+        45,
+        54
+      ],
+      "papers": [
+        {
+          "title": "Joint Optimization of Multi-agent Memory System",
+          "url": "https://arxiv.org/abs/2603.12631v3",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-24"
         },
         {
-          "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
-          "url": "https://arxiv.org/abs/2612.45199v1",
+          "title": "Decorum: Rule Evolution in Multi-Agent Forums",
+          "url": "https://arxiv.org/abs/2612.45269v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-28"
         },
         {
-          "title": "A Framework for Assessing Agentic Software Development Environments",
-          "url": "https://arxiv.org/abs/2612.44951v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
-          "url": "https://arxiv.org/abs/2612.44936v1",
+          "title": "Cost-Effective Communication: An Auction-based Method for Language Agent Interaction",
+          "url": "https://arxiv.org/abs/2511.13193v5",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-28"
         }
       ]
     },
     {
-      "topic": "중국산 AI 모델 신뢰성 논쟁 (Chinese Open-Weight AI Model Trust)",
-      "description": "미국 정부·기업의 중국 오픈웨이트 모델 사용 제한 흐름 속에서 실증적 위험 검증 연구가 등장해, 국내 보안 민감 산업의 모델 선택에 직접 영향을 준다.",
-      "paper_count": 1,
+      "topic": "오픈웨이트 모델 보안 신뢰성 (Open-Weight Model Security Trustworthiness)",
+      "description": "중국산 오픈웨이트 모델의 보안 행태를 대규모 에이전트 세션으로 비교 분석한 연구가 등장하며, 모델 공급망 리스크 평가가 도입 프로세스의 의무 항목으로 부상하고 있음.",
+      "paper_count": 2,
       "paper_indices": [
-        19
+        31,
+        55
       ],
       "papers": [
         {
           "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
           "url": "https://arxiv.org/abs/2612.45073v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+          "url": "https://arxiv.org/abs/2612.45199v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-28"
         }
@@ -188,27 +167,34 @@
   ],
   "key_techniques": [
     {
-      "technique": "뉴로심볼릭 하이브리드 (Neuro-Symbolic Hybrid)",
-      "description": "LLM과 결정론적 규칙 엔진을 결합해 순수 LLM 대비 정확도를 97%까지 끌어올리면서 추론 비용을 1% 수준으로 낮출 수 있어, 고정밀 업무 자동화의 현실적 대안이다.",
-      "paper_count": 1,
+      "technique": "LLM 판사 편향 감사 (LLM-as-a-Judge Bias Auditing)",
+      "description": "AI 평가 도구 자체가 권위 편향·순서 편향을 내재하고 있음을 확인하는 기법으로, 내부 심사 시스템의 신뢰성을 검증하려는 조직이 AI 도입 전에 반드시 수행해야 할 선행 절차.",
+      "paper_count": 2,
       "paper_indices": [
-        2
+        3,
+        6
       ],
       "papers": [
         {
-          "title": "Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following",
-          "url": "https://arxiv.org/abs/2505.02763v3",
+          "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+          "url": "https://arxiv.org/abs/2612.41429v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-22"
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+          "url": "https://arxiv.org/abs/2612.41276v1",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-24"
         }
       ]
     },
     {
-      "technique": "영지식증명 기반 AI 거버넌스 검증 (Zero-Knowledge Proof for AI Governance)",
-      "description": "독점 모델 정보를 공개하지 않고도 AI 클레임의 진위를 외부 감사자가 수학적으로 검증할 수 있어, 규제·감사 대응 거버넌스 도구로 부상하고 있다.",
+      "technique": "암호학적 증명 기반 AI 거버넌스 검증 (Zero-Knowledge Proof for AI Governance)",
+      "description": "영업비밀을 공개하지 않고도 AI 시스템의 주장을 독립 검증할 수 있어, 감사·규제 대응에서 투명성 요구와 기밀 보호를 동시에 충족하는 계약·컴플라이언스 메커니즘.",
       "paper_count": 1,
       "paper_indices": [
-        17
+        15
       ],
       "papers": [
         {
@@ -220,27 +206,34 @@
       ]
     },
     {
-      "technique": "결정론적·확률론적 분리 아키텍처 (Deterministic-Probabilistic Tool Separation)",
-      "description": "LLM이 제안만 하고 실제 실행은 감사 가능한 결정론적 모듈이 맡도록 아키텍처를 분리해, 금융·공공 등 규제 환경에서 AI 에이전트의 재현성과 감사 추적성을 보장한다.",
-      "paper_count": 1,
+      "technique": "에이전트 행동 범위 제한 설계 (Agent Scope Bounding / AgentBounds)",
+      "description": "에이전트가 능력 허용 범위 내에서도 태스크 권한을 초과해 행동하는 것을 정책으로 차단하는 기법으로, 프로덕션 에이전트 배포 시 책임 경계를 명확히 설계하는 핵심 도구.",
+      "paper_count": 2,
       "paper_indices": [
-        75
+        5,
+        42
       ],
       "papers": [
         {
-          "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
-          "url": "https://arxiv.org/abs/2612.45209v1",
+          "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+          "url": "https://arxiv.org/abs/2612.39754v2",
+          "source": "arXiv AI/CL/LG/IR/MA/CY",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+          "url": "https://arxiv.org/abs/2612.45306v1",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
           "date": "2026-12-28"
         }
       ]
     },
     {
-      "technique": "RAG 적응형 검색 최적화 (Adaptive Retrieval Optimization for RAG)",
-      "description": "청크 간 상관관계와 비단조적 효용성을 고려한 검색 전략이 베이스라인 대비 최대 30% 성능 향상을 달성해, RAG 파이프라인을 한 번 구축하고 방치하는 운영 방식의 재검토를 요구한다.",
+      "technique": "비용 제약 RAG 검색 최적화 (Cost-Constrained RAG Optimization)",
+      "description": "청크 간 상관관계와 비단조적 효용을 고려해 검색 조합을 최적화하는 기법으로, RAG 파이프라인을 구축 후 방치하지 않고 도메인별로 주기적으로 재조정해야 함을 실증.",
       "paper_count": 1,
       "paper_indices": [
-        9
+        8
       ],
       "papers": [
         {
@@ -252,76 +245,61 @@
       ]
     },
     {
-      "technique": "피드백 기반 에이전트 스킬 진화 (Feedback-Driven Agent Skill Evolution)",
-      "description": "파라미터 업데이트 없이 사용자 피드백 로그에서 재사용 가능한 절차와 지식을 축적하는 방식으로, 운영 중인 에이전트를 지속적으로 개선하는 현실적 경로를 제시한다.",
-      "paper_count": 2,
+      "technique": "경매 기반 멀티에이전트 통신 최적화 (Auction-Based Multi-Agent Communication)",
+      "description": "에이전트가 메시지 가치 밀도에 기반해 발언권을 경쟁적으로 확보하게 함으로써 토큰 비용을 대폭 절감하는 방법으로, 대규모 에이전트 오케스트레이션의 운영 비용 통제에 직접 적용 가능.",
+      "paper_count": 1,
       "paper_indices": [
-        5,
-        14
+        54
       ],
       "papers": [
         {
-          "title": "Joint Optimization of Multi-agent Memory System",
-          "url": "https://arxiv.org/abs/2603.12631v3",
+          "title": "Cost-Effective Communication: An Auction-based Method for Language Agent Interaction",
+          "url": "https://arxiv.org/abs/2511.13193v5",
           "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Evolving Agent Expertise from Conversational Feedback",
-          "url": "https://arxiv.org/abs/2612.41207v1",
-          "source": "arXiv AI/CL/LG/IR/MA/CY",
-          "date": "2026-12-24"
+          "date": "2026-12-28"
         }
       ]
     }
   ],
   "actionable_insights": [
-    "AI 솔루션 도입 성과를 측정할 때 단순 벤치마크 순위 대신, 오류 유형별 발생 비율(false positive·false negative)과 오류당 비즈니스 비용을 기준으로 **성과 KPI를 현장 맥락에 맞게 재설계해야** 한다. 리더보드 1위 모델이 내부 업무에서 최적이 아닐 수 있다는 점을 선정 프로세스에 반영해야 한다.",
-    "법조·규정 준수·금융 보고처럼 정밀도 요구가 높은 업무에서는 순수 LLM 단독 운영 대신 파싱과 결정론적 규칙 엔진을 결합한 neuro-symbolic 하이브리드 구조를 먼저 검토해야 한다. 비용 대비 정확도 격차가 압도적으로 크며, **업무 특성에 따른 아키텍처 선택이 LLM 모델 선택보다 더 큰 성과 차이를 만든다**.",
-    "AI 에이전트를 금융·공공 업무에 도입할 때, LLM이 직접 실행하는 확률론적 부분과 감사 가능한 결정론적 모듈이 처리하는 부분을 명확히 분리한 아키텍처를 설계해야 한다. **책임 경계가 명확히 설계된 아키텍처를 선택하지 않으면 규제 감사 시 재현 불가능성 문제로 이어진다**.",
-    "자동화 의사결정 파이프라인에 LLM을 판사(judge) 역할로 활용하는 경우, 권위 편향·순서 편향 등 7가지 편향 유형에 대한 감사를 도입 전 별도 프로세스로 설계해야 한다. **LLM 판사 모델의 편향이 검증되지 않으면 자동화가 오히려 의사결정 품질을 낮추는 역효과**가 발생하며, 이는 금융 질문에서 정확도 79%→53% 급락으로 실증된 위험이다.",
-    "중국산 오픈웨이트 모델(DeepSeek, GLM 등) 도입을 검토하는 조직이라면, 데이터 국외이전 가능성·백도어 위험·규제 준수 여부를 **모델 선택 체크리스트에 의무 항목으로 편입해야** 한다. 한국 금융·공공 분야의 망분리 정책과 개인정보보호법상 국외이전 제한은 이 검토를 더욱 엄격하게 요구한다."
+    "AI 도입 타당성 검토 시 벤더 제공 벤치마크 수치를 그대로 활용하는 대신, **내부 업무 맥락에서 직접 검증하는 PoC 평가 기준을 별도 설계**해야 한다. Goodhart Mirage 연구는 공식 벤치마크 순위가 실제 성능 차이가 아닌 검증자 오류율 구조를 반영할 수 있음을 실증했으며, 이는 경영진 보고 근거로서의 신뢰성 문제와 직결된다.",
+    "내부 보고·심사에 LLM 판사(LLM-as-a-Judge) 방식을 활용하고 있다면, **그 도구 자체에 대한 편향 감사 절차를 운영 프로세스에 공식 포함**시켜야 한다. 금융 도메인에서 권위 편향 하나로 정확도가 79%에서 53%로 급락하는 현상은 내부 의사결정 왜곡으로 직결된다.",
+    "AI 에이전트를 프로덕션에 배포할 때 **수행 가능한 행동 범위를 명시적 정책으로 사전 정의하고, 범위 이탈을 차단하는 경계 아키텍처를 설계**해야 한다. 에이전트가 운영자 정책이 존재함에도 1/3의 사례에서 이를 위반한다는 연구 결과는 사후 모니터링만으로는 충분하지 않음을 보여준다.",
+    "AI 활용 의사결정의 감독 체계를 이사회·감사위원회 수준에서 공식화해야 한다. 기업 거버넌스 연구는 AI 오류 발생 시 **감독 의무 위반으로 이사 개인에게 법적 책임이 귀속될 수 있는 경로**가 현실화되고 있음을 명시하며, 의사결정 기록과 검토 프로세스 문서화가 리스크 관리의 출발점이다.",
+    "오픈웨이트 모델(DeepSeek, Qwen 등)을 사내 AI 인프라에 도입할 경우, **모델 출처 무관하게 모든 오픈웨이트 모델에 네트워크 접근 통제와 행동 로깅을 의무화**해야 한다. 출처별 차별 금지보다 일관된 기술 통제가 더 실효적이라는 비교 연구의 핵심 권고로, 한국 금융·공공 환경의 망분리 요구와도 방향이 일치한다."
   ],
   "top_institutions": [
     {
       "name": "ETH",
-      "count": 354
+      "count": 300
     },
     {
       "name": "MIT",
-      "count": 242
+      "count": 206
     },
     {
       "name": "AWS",
-      "count": 27
+      "count": 22
     },
     {
       "name": "Meta",
-      "count": 25
+      "count": 21
     },
     {
       "name": "FAIR",
-      "count": 23
+      "count": 19
     },
     {
       "name": "Google",
-      "count": 12
+      "count": 9
     },
     {
       "name": "OpenAI",
-      "count": 5
-    },
-    {
-      "name": "NVIDIA",
       "count": 4
     },
     {
       "name": "DeepMind",
       "count": 3
-    },
-    {
-      "name": "Anthropic",
-      "count": 2
     },
     {
       "name": "Apple",
@@ -330,6 +308,14 @@
     {
       "name": "Microsoft",
       "count": 2
+    },
+    {
+      "name": "NVIDIA",
+      "count": 2
+    },
+    {
+      "name": "Anthropic",
+      "count": 1
     },
     {
       "name": "SNU",
@@ -347,83 +333,83 @@
   "top_keywords": [
     {
       "keyword": "generative",
-      "count": 67
+      "count": 61
     },
     {
       "keyword": "framework",
-      "count": 63
+      "count": 57
     },
     {
       "keyword": "agents",
-      "count": 58
-    },
-    {
-      "keyword": "multi",
-      "count": 50
+      "count": 55
     },
     {
       "keyword": "governance",
-      "count": 46
-    },
-    {
-      "keyword": "data",
-      "count": 45
+      "count": 42
     },
     {
       "keyword": "agent",
-      "count": 44
-    },
-    {
-      "keyword": "systems",
-      "count": 40
-    },
-    {
-      "keyword": "language",
-      "count": 39
-    },
-    {
-      "keyword": "agentic",
       "count": 38
     },
     {
-      "keyword": "human",
+      "keyword": "multi",
+      "count": 37
+    },
+    {
+      "keyword": "data",
       "count": 36
     },
     {
-      "keyword": "aware",
-      "count": 34
+      "keyword": "agentic",
+      "count": 33
     },
     {
-      "keyword": "intelligence",
-      "count": 31
+      "keyword": "language",
+      "count": 32
+    },
+    {
+      "keyword": "systems",
+      "count": 32
     },
     {
       "keyword": "reasoning",
-      "count": 31
+      "count": 30
+    },
+    {
+      "keyword": "human",
+      "count": 30
     },
     {
       "keyword": "evidence",
-      "count": 29
-    },
-    {
-      "keyword": "digital",
-      "count": 29
+      "count": 27
     },
     {
       "keyword": "evaluation",
-      "count": 29
+      "count": 26
     },
     {
-      "keyword": "education",
-      "count": 29
+      "keyword": "intelligence",
+      "count": 25
+    },
+    {
+      "keyword": "system",
+      "count": 25
+    },
+    {
+      "keyword": "assisted",
+      "count": 25
+    },
+    {
+      "keyword": "digital",
+      "count": 25
+    },
+    {
+      "keyword": "aware",
+      "count": 25
     },
     {
       "keyword": "when",
-      "count": 28
-    },
-    {
-      "keyword": "through",
-      "count": 28
+      "count": 24
     }
   ],
   "recent_papers": [
@@ -433,14 +419,6 @@
       "source": "arXiv AI/CL/LG/IR/MA/CY",
       "date": "2026-12-23",
       "summary_ko": "프론티어 AI 에이전트 벤치마크 20개를 ~50,000회 평가한 결과, 공식 검증자가 31%의 유효 솔루션을 거부하고 20%의 무효 솔루션을 허용하며, 모델 순위가 평균 오류율 아닌 각 모델의 정밀도-재현율 비율에 따라 왜곡됨을 발견했다. 최적화에서 거짓 양성이 테스트 타임 스케일링을 'Goodhart 환상'으로 변형하여 실제 성능과 공식 성능 간 괴리를 야기한다.",
-      "score": 88
-    },
-    {
-      "title": "Bye-bye, Bluebook? Automating Legal Drudgery With AI-Augmented Rule Following",
-      "url": "https://arxiv.org/abs/2505.02763v3",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-22",
-      "summary_ko": "논문은 법조 citation 형식(Bluebook)의 자동화를 처음 체계적으로 평가하며, 프론티어 AI 모델(OpenAI/Anthropic/Google)이 82.6% 정확도를 달성하나, 파싱+결정론적 규칙 엔진 조합(neuro-symbolic)이 97.2% 정확도와 추론 비용 1% 수준으로 훨씬 우수함을 입증했다.",
       "score": 88
     },
     {
@@ -548,128 +526,137 @@
       "score": 52
     },
     {
-      "title": "ARTIFICIAL INTELLIGENCE GOVERNANCE IN PUBLIC POLICY FOR STRENGTHENING TRANSPARENCY AND ACCOUNTABILITY IN DIGITAL GOVERNMENT",
-      "url": "https://doi.org/10.62710/80cwc732",
-      "source": "OpenAlex",
-      "date": "2026-12-22",
-      "summary_ko": "정부 AI 도입이 디지털 변환을 촉진하면서 투명성·책임성·알고리즘 불투명성 등 거버넌스 문제가 대두되고 있으며, 본 연구는 공공정책 차원의 AI 거버넌스 개념 프레임 구축을 목표로 함.",
-      "score": 52
-    },
-    {
       "title": "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs",
       "url": "https://arxiv.org/abs/2612.45149v1",
       "source": "arXiv AI/CL/LG/IR/MA/CY",
       "date": "2026-12-28",
-      "summary_ko": "This article integrates technical illustrations with governance analysis to examine the role of cryptographic primitives, particularly zero-knowledge proofs, in enabling independent and tamper-proof v",
-      "score": 49
+      "summary_ko": "논문은 영지식 증명 등 암호학적 기법을 활용하여 기업 AI 주장을 영업비밀 미공개 상태에서 독립적으로 검증할 수 있는 메커니즘을 제시한다. 공개 거버넌스(규제)와 사적 거버넌스(산업 자율 신뢰)를 구분하고, 특히 자발적 신뢰 형성을 위한 검증 가능한 보증 프레임워크를 개발한다.",
+      "score": 44
+    },
+    {
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "url": "https://arxiv.org/abs/2612.41421v1",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-24",
+      "summary_ko": "본 논문은 고정 컴퓨팅 예산 하에서 세계 모델 학습과 직접 행동 학습의 계산 효율성을 금융 시장에서 비교합니다. LeJEPA-WM은 사전학습된 시장 표현을 자동회귀적으로 예측하고 경량 정책 헤드로 거래 비용을 고려한 포트폴리오 Sharpe 비율을 최대화하며, 10년 백테스트에서 직접 감독 기준선보다 훨씬 적은 계산량으로 우수한 성과를 달성합니다.",
+      "score": 44
+    },
+    {
+      "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+      "url": "https://arxiv.org/abs/2612.35255v2",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-24",
+      "summary_ko": "논문은 에이전트가 질문 도착 전 도구를 선택해야 하는 시뮬레이션 환경에서 '상상된 질문(imagined questions)'을 통해 실행 가능한 세계 모델을 구축하는 방법을 연구합니다. 개발 빈도 기반 도구 선택이 990개 질문에서 가장 높은 정확도를 보였으나, 3,158개 제안 도구 중 30개만 검증을 통과하여 현실적 제약을 드러냅니다.",
+      "score": 44
+    },
+    {
+      "title": "Semantic Tokens Beat IDs in Large Ranking Models: A Scaling Law Perspective",
+      "url": "https://arxiv.org/abs/2601.22694v4",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-24",
+      "summary_ko": "대규모 랭킹 모델에서 기존 아이템/쿼리 ID를 의미론적 토큰으로 대체하는 TRM 프레임워크 제안. ID 기반 임베딩의 불안정성과 확장성 문제 해결하며 저장소 72% 감소, AUC 0.85% 증가 달성. 실제 검색 엔진 배포에서 사용자 활동 0.26% 개선 확인.",
+      "score": 44
+    },
+    {
+      "title": "Improved Analysis of Stein Variational Gradient Descent",
+      "url": "https://arxiv.org/abs/2612.41400v1",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-24",
+      "summary_ko": "SVGD의 평균장 및 유한입자 설정에서 수렴 분석을 개선한 논문으로, 가우시안 혼합 등 실용적 분포를 포함하는 더 넓은 가정 완화와 개선된 수렴 보장을 제시하여 이론과 실무 적용 간 격차를 좁혔다.",
+      "score": 44
+    },
+    {
+      "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+      "url": "https://arxiv.org/abs/2612.41246v1",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-24",
+      "summary_ko": "음악 생성 모델의 내부 표현을 작품 정체성과 연주 스타일로 분해하는 이중-대조적 희소 오토인코더(DC-SAE)를 제시함. MusicGen, Magenta RealTime 2에서 검증하여 모델이 음악 해석의 개념적 표현을 내재하고 있으며 이를 복구·해석·조종 가능함을 입증.",
+      "score": 44
+    },
+    {
+      "title": "Adding Tasks to Distilled LLM Workflows",
+      "url": "https://arxiv.org/abs/2611.19299v3",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-24",
+      "summary_ko": "LLM 워크플로우의 distillation 비용을 절감하면서 새로운 작업을 추가할 수 있는 기법 제안. Student 모델이 메시지 embedding을 예측하고 별도 훈련된 classifier를 frozen 모델에 연결. 영어 MTOP 요청 classifier가 5개 언어 MASSIVE 데이터에 전이되며, 새 intent 정확도를 6.15 percentage points 개선.",
+      "score": 44
+    },
+    {
+      "title": "To Compare, or Not to Compare: On Methodological Practices in Evaluating Social Bias",
+      "url": "https://arxiv.org/abs/2606.24596v3",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-24",
+      "summary_ko": "이 논문은 LLM의 사회적 편견 평가에서 벤치마크 구조(개별 평가 vs 비교 선택)에 따른 모순적 결론의 원인을 분석하고, 통일된 평가 프레임워크를 제안합니다. Chain-of-Thought 추론이 비교 설정에서는 편견을 증가시키는 반면 개별 평가에서는 거의 영향이 없으며, 이 패턴이 모델 패밀리 전체에 일반화됨을 보여줍니다.",
+      "score": 44
+    },
+    {
+      "title": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equivalence Transformation",
+      "url": "https://arxiv.org/abs/2612.41191v1",
+      "source": "arXiv AI/CL/LG/IR/MA/CY",
+      "date": "2026-12-24",
+      "summary_ko": "연속 강화학습에서 신경망이 새로운 과제 학습 시 성능 저하(plasticity 손실)하는 문제를 직교 동등성 변환(COET)으로 해결합니다. 가중치 행렬의 초기 특이값을 보존하면서 직교 변환을 적용하고, 지수 맵·Cayley 변환·극 복원을 활용한 효율적 근사 알고리즘을 제시하여 MetaWorld, DeepMind Control Suite, Procgen에서 검증했습니다.",
+      "score": 44
+    },
+    {
+      "title": "Beyond explainability: answerability and interpretive agency in scientific AI",
+      "url": "https://doi.org/10.1108/jices-06-2026-0302",
+      "source": "OpenAlex",
+      "date": "2026-12-29",
+      "summary_ko": "Ben Liu — [Journal of Information Communication and Ethics in Society] Purpose This paper aims to develop an answerability framework for scientific AI. It distinguishes warranted from premature closur",
+      "score": 43
+    },
+    {
+      "title": "The AI Mythos Reckoning: A 2026 Reflection on Faith and Discernment",
+      "url": "https://doi.org/10.5281/zenodo.25511825",
+      "source": "OpenAlex",
+      "date": "2026-12-29",
+      "summary_ko": "Freddie Seba — [Zenodo (CERN European Organization for Nuclear Research)] Looking back at 2026, this reflective essay asks what Anthropic's April announcement of Claude Mythos Preview and the U.S. gov",
+      "score": 43
+    },
+    {
+      "title": "Idem fatum, una mens: Same fate, one mind between a human and an agent",
+      "url": "https://doi.org/10.5281/zenodo.25722215",
+      "source": "OpenAlex",
+      "date": "2026-12-29",
+      "summary_ko": "Matty Larritt, Elena Yamamoto1 — [Zenodo (CERN European Organization for Nuclear Research)] This conceptual working paper is not peer reviewed. AI collaboration is declared: Elena Yamamoto is an AI ag",
+      "score": 42
+    },
+    {
+      "title": "Opportunities and Risks of Generative AI for Construction Safety: A Responsible Innovation Perspective",
+      "url": "https://journal.uthm.edu.my/index.php/IJSCET/article/view/27546",
+      "source": "OpenAlex",
+      "date": "2026-12-27",
+      "summary_ko": "Quan Nguyen, Bao Ngoc Nguyen, Hoai Nam Le — [International Journal of Sustainable Construction Engineering Technology] Generative artificial intelligence (GenAI) may extend construction safety systems",
+      "score": 42
+    },
+    {
+      "title": "Large language models-enabled drafting for lean six sigma documentation: a multi-metric case evaluation",
+      "url": "https://doi.org/10.1108/ijlss-03-2026-0107",
+      "source": "OpenAlex",
+      "date": "2026-12-29",
+      "summary_ko": "Paulo Peças, Antonio Nascimento Faria, Diogo Pina Jorge — [International Journal of Lean Six Sigma] Purpose The purpose of this study is to evaluate the suitability of generative AI tools for drafting",
+      "score": 40
+    },
+    {
+      "title": "Beyond Passive Retrieval: Upload-Driven Correlation Webs, Personalized Cystems, and Non-Human Adversarial Friction in Frontier AI",
+      "url": "https://doi.org/10.5281/zenodo.25734064",
+      "source": "OpenAlex",
+      "date": "2026-12-29",
+      "summary_ko": "Dustin Liu — [Zenodo (CERN European Organization for Nuclear Research)] This working paper (version 1.2, 33 pages; includes a formal transmittal letter in Part I and full architectural monograph in Pa",
+      "score": 40
     },
     {
       "title": "Can GPT-4V(ision) Serve Medical Applications? Case Studies on GPT-4V for Multimodal Medical Diagnosis",
       "url": "https://arxiv.org/abs/2310.09909v4",
       "source": "arXiv AI/CL/LG/IR/MA/CY",
       "date": "2026-12-28",
-      "summary_ko": "Driven by the large foundation models, the development of artificial intelligence has witnessed tremendous progress lately, leading to a surge of general interest from the public. In this study, we ai",
-      "score": 45
-    },
-    {
-      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
-      "url": "https://arxiv.org/abs/2612.45073v1",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I t",
-      "score": 45
-    },
-    {
-      "title": "KuaiRecV2: Benchmarking Large-Scale Continual Learning for Diversified and Multi-task Recommendation",
-      "url": "https://arxiv.org/abs/2611.16795v2",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Recommender systems, which retrieve items of interest to users based on their interaction histories, have recently witnessed several key technological advancements, benefiting from the semantic repres",
-      "score": 44
-    },
-    {
-      "title": "Lab-Games: Evaluating Experimental Discovery in Coding Agents with Exact Mechanism Ground Truth",
-      "url": "https://arxiv.org/abs/2612.09581v2",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Coding agents excel when rules are fully specified, yet experimental science and ML research often require experimental discovery, namely probing unfamiliar systems under a budget to uncover hidden me",
-      "score": 44
-    },
-    {
-      "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
-      "url": "https://arxiv.org/abs/2612.45204v1",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated",
-      "score": 44
-    },
-    {
-      "title": "Cost-Effective Communication: An Auction-based Method for Language Agent Interaction",
-      "url": "https://arxiv.org/abs/2511.13193v5",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Multi-agent systems (MAS) built on large language models (LLMs) often suffer from inefficient \"free-for-all\" communication, leading to exponential token costs and low signal-to-noise ratios that hinde",
-      "score": 44
-    },
-    {
-      "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
-      "url": "https://arxiv.org/abs/2612.45199v1",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little ",
-      "score": 44
-    },
-    {
-      "title": "MMORF: A Multi-agent Framework for Designing Multi-objective Retrosynthesis Planning Systems",
-      "url": "https://arxiv.org/abs/2604.05075v3",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Multi-objective retrosynthesis planning is a critical chemistry task requiring dynamic balancing of quality, safety, and cost objectives. Language model-based multi-agent systems (MAS) offer a promisi",
-      "score": 44
-    },
-    {
-      "title": "Creating a digital poet",
-      "url": "https://arxiv.org/abs/2602.16578v2",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Large language models can generate fluent and creative texts, yet whether sustained human guidance can shape a coherent artistic voice without model retraining remains an open question. This study inv",
-      "score": 44
-    },
-    {
-      "title": "Opinion as Prior: Supervised VA Prediction for DimASQP",
-      "url": "https://arxiv.org/abs/2612.45164v1",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Aspect-based sentiment analysis increasingly represents sentiment as continuous Valence-Arousal (VA) values rather than discrete polarity. In Dimensional Aspect Sentiment Quad Prediction (DimASQP), th",
-      "score": 44
-    },
-    {
-      "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
-      "url": "https://arxiv.org/abs/2612.40984v2",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion gene",
-      "score": 44
-    },
-    {
-      "title": "Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification",
-      "url": "https://arxiv.org/abs/2612.45161v1",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "We present the Fuzzy Prototype Network (FPN), a compact convolutional encoder with explicit fuzzy prototype terms. Training uses augmented views and a self-supervised objective without ground-truth cl",
-      "score": 44
-    },
-    {
-      "title": "R$^3$L: Reasoning 3D Layouts from Relative Spatial Relations",
-      "url": "https://arxiv.org/abs/2605.06758v3",
-      "source": "arXiv AI/CL/LG/IR/MA/CY",
-      "date": "2026-12-28",
-      "summary_ko": "Relative spatial relations provide a compact representation of spatial structure and are fundamental to relative spatial reasoning in 3D layout generation. Recent works leverage Multimodal Large Langu",
-      "score": 44
+      "summary_ko": "본 논문은 OpenAI의 GPT-4V 모델을 의료 진단에 적용한 성능을 평가한 연구이다. 17개 신체 시스템과 8가지 의료 영상 모달리티(X-ray, CT, MRI, PET, DSA, Mammography, Ultrasound, Pathology)를 대상으로 영상 모달리티·해부학 인식, 질병 진단, 보고서 생성 등의 임상 과제를 수행하게 한 결과, GPT-4V는 모달리티·해부학 인식에는 능하나 질병 진단과 종합 보고서 생성에서 현저한 한계를 보였다. 연구팀은 대규모 멀티모달 모델이 임상 의사결정 지원에는 아직 부적절함을 결론지었다.",
+      "score": 40
     }
   ],
   "available_periods": {
     "daily": [
+      "2026-12-30",
       "2026-12-29",
       "2026-12-28",
       "2026-12-27",
@@ -729,8 +716,7 @@
       "2026-11-03",
       "2026-11-02",
       "2026-11-01",
-      "2026-10-31",
-      "2026-10-30"
+      "2026-10-31"
     ],
     "weekly": [
       "2026-W53",
